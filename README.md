@@ -69,6 +69,8 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 | 만화형 캐릭터 채색 | [Stylized 채색](docs/PAINTER_STYLIZED_CHARACTER.md) |
 | 피부 색·거칠기·투과광 | [피부 레이어](docs/PAINTER_SKIN_LAYERS.md) |
 | Painter 텍스처 → Blender | [내보내기와 연결](docs/PAINTER_TO_BLENDER.md) |
+| Painter를 스크립트로 움직이기(원격 실행·굽기·층·Roblox 내보내기) | [원격 스크립트 실기 매뉴얼](docs/PAINTER_REMOTE_SCRIPTING.md) · [12.1 실기 기록](reports/ToolInventory/20261203_PAINTER_REMOTE_SCRIPTING_RUNTIME.json) |
+| 만화풍 게임 소품 텍스처·굽기·Painter 나무/쇠·Roblox SurfaceAppearance | [4개 영상 학습 매뉴얼](docs/STYLIZED_GAME_TEXTURE.md) · [자막 학습 범위](reports/ExternalLearning/20261203_STYLIZED_GAME_TEXTURE_STUDY.json) |
 | 모듈러 맵 전체 흐름 | [제작과 검수 시작점](docs/MODULAR_MAP_WORKFLOW.md) |
 | 단위·원점·스냅·직선/코너 | [그리드와 키트](docs/MODULAR_MAP_GRID_KIT.md) |
 | 지형·LOD·절벽·해안 | [지형 연결과 시험](docs/MODULAR_MAP_TERRAIN.md) |

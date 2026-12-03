@@ -1,0 +1,21 @@
+{
+  "date_kst": "2026-12-03",
+  "author": "Claude",
+  "status": "VIDEO_TRANSCRIPTS_STUDIED_MANUAL_READY_NOT_REPRODUCED",
+  "topic": "Stylized/anime look from PBR materials, baking stylized colour to textures for game engines, layered stylized wood and metal in Substance Painter, Painter textures into Roblox SurfaceAppearance",
+  "trigger": "User direct instruction 2026-12-03: make a manual in the shared repository for the given video, then find similar videos on game textures and Painter and write study manuals",
+  "role_note": "Written by Claude under the 2026-11-13 rule (manifest export_changes) that lets Claude study three distinct sources and author manuals, plus the user's direct instruction of 2026-12-03",
+  "manual": "docs/STYLIZED_GAME_TEXTURE.md",
+  "reading_method": "Aside browser agent opened each YouTube page, opened 'Show transcript' and read the English auto-generated captions in full; some on-screen values read from paused frames (B, C, D). Claude did not play the videos itself. No sign-in, likes, comments or setting changes.",
+  "sources": [
+    {"id": "A", "title": "Turning Photo Realistic Textures into Anime Style Shaders in Blender [EEVEE] - Comfee Tutorial", "channel": "Comfee Mug", "url": "https://youtu.be/5ajQHT6SIqM", "length": "8:45", "published": "2024-06-15", "read": "auto captions 0:00-8:46 complete", "not_captured": ["node wiring", "colour ramp stop positions", "exact colours", "outline settings"]},
+    {"id": "B", "title": "Creating Low Poly Cartoon Textures In Blender For Godot - Beginner Tutorial", "channel": "NoPoly", "url": "https://www.youtube.com/watch?v=bTUG7N9pfs4", "length": "11:04", "published": "2025-05-03", "read": "auto captions 0:01-11:04 complete; paused frames for threshold, mix factor, ramp, noise detail, bake margin", "not_captured": ["sculpt strokes", "gradient and ramp colours", "Godot outline mesh size"]},
+    {"id": "C", "title": "HOW I texture STYLIZED WOOD in SUBSTANCE PAINTER", "channel": "Stylized Schools", "url": "https://www.youtube.com/watch?v=HG1DQttYT54", "length": "9:46", "published": "2023-07-09", "read": "auto captions 0:00-9:40 complete; frames show Painter 2019.3.3", "not_captured": ["colours", "grunge names", "Levels, Blur and opacity values", "plank-end painting details"]},
+    {"id": "D", "title": "How to get textures from Substance Painter into Roblox Studio!", "channel": "Smallhat 3d", "url": "https://www.youtube.com/watch?v=Sgom579jF-o", "length": "6:26", "published": "2026-02-03", "read": "auto captions 0:01-6:27 complete; frames show Painter 11.1.2, Blender 4.5.2, export file list", "not_captured": ["FBX export settings", "Painter new-project dialog", "Studio scaling step"]}
+  ],
+  "candidates_seen_not_studied": ["CG DASH - Master Anime Textures: PBR Conversion & Compositing in Blender", "Bott Brothers - HACK to Texture 3D Anime props", "jaidensleeps - How to Export Emissive Maps into Roblox Studio with Substance Painter!"],
+  "cross_check": "A builds tone from lighting (not bakeable without baking light); B and C build tone from shape data (pointiness, curvature, AO) which suits baked game textures; D confirms the Roblox SurfaceAppearance preset output matching the Claude runtime record of the same day",
+  "reproduced": false,
+  "not_verified": ["Any course reproduced step by step", "Stylized prop viewed under Roblox Studio lighting", "Inverted-hull outline cost in Roblox"],
+  "excluded_from_publication": ["transcripts", "frames", "screenshots", "local paths"]
+}

@@ -1,0 +1,34 @@
+{
+  "date_kst": "2026-12-03",
+  "author": "Claude",
+  "status": "SCOPED_RUNTIME_VERIFIED",
+  "manual": "docs/PAINTER_REMOTE_SCRIPTING.md",
+  "tool": "Adobe Substance 3D Painter 12.1.0 (Windows), existing install and existing user sign-in",
+  "helper_tools": ["Blender 5.2 headless (UV copy, FBX export, region bake, preview render)", "Python 3 urllib (HTTP POST)"],
+  "reading_method": "Installed public Python modules and automated_tests under resources/python/modules read locally; online API documentation not opened",
+  "asset": "Stylized game prop (pickaxe), single mesh, 556 triangles, vertex colours only, 6 palette colours",
+  "verified": [
+    "--enable-remote-scripting listens on [::1]:60041; POST /run.json with {python: base64} executes; reply is null",
+    "Code must be wrapped in one function with imports inside; traceback line numbers were offset by +1",
+    "project.create with Settings(default_texture_resolution=2048, OpenGL normals)",
+    "GPU bake of Normal, WorldSpaceNormal, ID (vertex colour), AO, Curvature, Position, Thickness with LowAsHigh",
+    "Uniform Color sources rejected in this legacy colour-managed project; 8x8 image sources accepted",
+    "Image masks via fill effect inside the mask stack; curvature and AO generator parameters set by script",
+    "Material, smart material and generator sources found with resource.search",
+    "Export with preset 'Roblox (SurfaceAppearance)' produced ColorMap, NormalMap, MetalnessMap, RoughnessMap PNGs at 1024",
+    "project.save_as Full saved .spp",
+    "Blender preview with exported maps compared against the original vertex-colour preview under the same camera and light"
+  ],
+  "failures_recorded": [
+    "Baked ID map used as BaseColor came out brighter (read as linear)",
+    "Colour selection mask selected wrong parts with raw and with sRGB-encoded keys",
+    "Curvature mask with default balance lit the whole surface"
+  ],
+  "not_verified": [
+    "Roblox Studio import, SurfaceAppearance look, grip placement",
+    "Mobile device",
+    "Non-legacy (OCIO/ACE) colour-managed projects",
+    "Other Painter versions"
+  ],
+  "excluded_from_publication": ["local paths", "project files", "exported textures", "screenshots"]
+}

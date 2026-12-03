@@ -89,7 +89,8 @@
     "2026-11-10: Added saved-reviewer evidence for one separately tested Android phone using validated cellular transport to register one synthetic PNG in an explicit product folder and deduplicate a repeat. Existing app5/r18-photo1 reused, build/install/server/network configuration changes0; prior WiFi history preserved; other carriers, roaming, long transfers and cellular JPEG/WebP remain unverified; no private source values published.",
     "Added a scoped two-photo native multi-selection and one-confirmation cellular registration followup; existing code maximum ten is separate from the actual two-photo test. Prior runtime receipts preserved; no code/build/install changes.",
     "Added r19 scoped actual fifty-small-PNG cellular registration, bounded original staging and per-photo atomicity versus partial batch completion; prior runtime receipts preserved.",
-    "2026-11-13: Both Codex and Claude may now research, study three distinct sources, and author or improve manuals. Until the Codex subscription ends, Codex retains Blender production and Claude independent review/relay; after it ends Claude safely takes over the former Codex work. Preserve three-source procedures, single-writer publication, pre/post remote SHA records and remote body/hash verification; supersede the 2026-11-03 education restriction."
+    "2026-11-13: Both Codex and Claude may now research, study three distinct sources, and author or improve manuals. Until the Codex subscription ends, Codex retains Blender production and Claude independent review/relay; after it ends Claude safely takes over the former Codex work. Preserve three-source procedures, single-writer publication, pre/post remote SHA records and remote body/hash verification; supersede the 2026-11-03 education restriction.",
+    "Added Claude batch 2026-12-03 on user direct instruction: Painter 12.1 remote-scripting runtime manual with scoped runtime record, and stylized game texture manual from four YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames, project files or local paths published; courses not reproduced."
   ],
   "files": [
     {
@@ -99,8 +100,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 28524,
-      "sha256": "f538488252a92f60dd82df64fb7715da2c1686db16d3eff288973f132e9bceb2"
+      "bytes": 29036,
+      "sha256": "9f2643d525218fa97d32d93facba1103af8d2ad5c3537ebd3dd87c15c6b43df1"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1306,6 +1307,26 @@
       "path": "docs/PRODUCT_PROP_GAME_READY_BAKE.md",
       "bytes": 11887,
       "sha256": "0c10f57084ec5f22e8bc14802832cd4c141e6e3dbfb4f99bcf8ae8aa1d3d3262"
+    },
+    {
+      "path": "docs/PAINTER_REMOTE_SCRIPTING.md",
+      "bytes": 8277,
+      "sha256": "c05072882eab47cf451a9f791308efb961e6a0d75f15b3b49a12ecf4a1a8aa6a"
+    },
+    {
+      "path": "docs/STYLIZED_GAME_TEXTURE.md",
+      "bytes": 8455,
+      "sha256": "071e73d247352be6440d95836065e87d33f8a83013120a5e35b48c374f0b9543"
+    },
+    {
+      "path": "reports/ToolInventory/20261203_PAINTER_REMOTE_SCRIPTING_RUNTIME.json",
+      "bytes": 2213,
+      "sha256": "374f5b7134fd4e2fa4d63454d317936b0862408adebadcd3a58d1a47ceed1409"
+    },
+    {
+      "path": "reports/ExternalLearning/20261203_STYLIZED_GAME_TEXTURE_STUDY.json",
+      "bytes": 3499,
+      "sha256": "08a7db9a4ddd0d4564385ecdb024311b038ccc5cfeb2f19392881e4da8ce0ca7"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
