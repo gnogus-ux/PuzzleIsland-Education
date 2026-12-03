@@ -1,0 +1,20 @@
+{
+  "date_kst": "2026-12-03",
+  "author": "Claude",
+  "status": "VIDEO_TRANSCRIPTS_STUDIED_MANUAL_READY_NOT_REPRODUCED",
+  "topic": "Low-poly stylized game prop modeling in Blender, gradient atlas texturing, triangle and normal management, Blender to Roblox MeshPart import",
+  "trigger": "User direct instruction 2026-12-03: study game modeling courses and write a manual",
+  "role_note": "Written by Claude under the 2026-11-13 rule (manifest export_changes) that lets Claude study three distinct sources and author manuals, plus the user's direct instruction",
+  "existing_manual_gap": "No manual covered low-poly stylized prop modeling, shared gradient atlas texturing, or Blender to Roblox MeshPart import settings",
+  "manual": "docs/GAME_PROP_LOWPOLY_MODELING.md",
+  "reading_method": "Aside browser agent opened each YouTube page, opened 'Show transcript' and read the English auto-generated captions in full; some on-screen values read from paused frames. Claude did not play the videos itself. No sign-in, likes, comments or setting changes.",
+  "sources": [
+    {"id": "A", "title": "Blender Game Assets Tutorial (low-poly props: pickaxe, barrel, cactus)", "channel": "Polygon Runway", "url": "https://www.youtube.com/watch?v=424SR79NN-g", "length": "26:47", "published": "2025-07-23", "software": "Blender 4.5.0 (status bar)", "read": "auto captions 0:00-26:43 complete; paused frames for resize value, sharpness angle, bake and FBX settings, triangle count", "not_captured": ["colour ramp colours and stop positions"]},
+    {"id": "B", "title": "Blender to Roblox Studio: #2/2 Optimise your builds with blender (Unions into meshes)", "channel": "Kaiwala", "url": "https://www.youtube.com/watch?v=bcUWUVTZzTA", "length": "1:15:58", "published": "2025-06-27", "software": "Blender 3.3 (spoken only)", "read": "auto captions 0:00-1:15:46 complete; paused frames for statistics, MeshPart properties", "not_captured": ["Edge Split angle field cut off", "triangle limit never given", "Import 3D pivot options not used"]},
+    {"id": "C", "title": "Low Poly Modeling & Shading Tricks", "channel": "PzThree", "url": "https://www.youtube.com/watch?v=8neKCSNG3HA", "length": "46:02", "published": "2024-12-17", "software": "Blender 3.6.18 (on screen)", "read": "auto captions 0:00-46:03 complete; paused frames for Screw, Weighted Normal, Data Transfer and Triangulate settings and triangle counts", "not_captured": ["polycount budget numbers", "LOD export"], "paid_addons_not_transferred": ["MESHmachine", "Machine Tools"]}
+  ],
+  "cross_check": "A and B both drop unseen faces, B adds the reuse exception; A and C agree on even cylinder side counts and normals over geometry for roundness; triangle limits conflict between Roblox videos (10k vs about 50k) and are left to official docs",
+  "reproduced": false,
+  "not_verified": ["Any course reproduced step by step", "Roblox MeshPart triangle limit", "Vertex colour display in Roblox", "Import 3D pivot options"],
+  "excluded_from_publication": ["transcripts", "frames", "screenshots", "local paths"]
+}

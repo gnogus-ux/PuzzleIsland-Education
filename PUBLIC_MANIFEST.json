@@ -90,7 +90,8 @@
     "Added a scoped two-photo native multi-selection and one-confirmation cellular registration followup; existing code maximum ten is separate from the actual two-photo test. Prior runtime receipts preserved; no code/build/install changes.",
     "Added r19 scoped actual fifty-small-PNG cellular registration, bounded original staging and per-photo atomicity versus partial batch completion; prior runtime receipts preserved.",
     "2026-11-13: Both Codex and Claude may now research, study three distinct sources, and author or improve manuals. Until the Codex subscription ends, Codex retains Blender production and Claude independent review/relay; after it ends Claude safely takes over the former Codex work. Preserve three-source procedures, single-writer publication, pre/post remote SHA records and remote body/hash verification; supersede the 2026-11-03 education restriction.",
-    "Added Claude batch 2026-12-03 on user direct instruction: Painter 12.1 remote-scripting runtime manual with scoped runtime record, and stylized game texture manual from four YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames, project files or local paths published; courses not reproduced."
+    "Added Claude batch 2026-12-03 on user direct instruction: Painter 12.1 remote-scripting runtime manual with scoped runtime record, and stylized game texture manual from four YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames, project files or local paths published; courses not reproduced.",
+    "Added Claude batch 2026-12-03 (second) on user direct instruction: low-poly game prop modeling and Blender to Roblox MeshPart manual from three YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames or local paths published; courses not reproduced."
   ],
   "files": [
     {
@@ -100,8 +101,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 29036,
-      "sha256": "9f2643d525218fa97d32d93facba1103af8d2ad5c3537ebd3dd87c15c6b43df1"
+      "bytes": 29308,
+      "sha256": "926fee816c81bc75bf7e2a814019dda7f9842bd7fd9d0897ec5b0625f2f4972b"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1327,6 +1328,16 @@
       "path": "reports/ExternalLearning/20261203_STYLIZED_GAME_TEXTURE_STUDY.json",
       "bytes": 3499,
       "sha256": "08a7db9a4ddd0d4564385ecdb024311b038ccc5cfeb2f19392881e4da8ce0ca7"
+    },
+    {
+      "path": "docs/GAME_PROP_LOWPOLY_MODELING.md",
+      "bytes": 10121,
+      "sha256": "7b21568ba9098beca78c35d4a1767640584ce681f4066f6d9dfbf2a0b3e350ed"
+    },
+    {
+      "path": "reports/ExternalLearning/20261203_GAME_PROP_LOWPOLY_MODELING_STUDY.json",
+      "bytes": 3059,
+      "sha256": "fbbea0967a5f0c6e82ed07a8258514cbe7a4eeeffdd03d9f1ce8b132237b5e74"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
