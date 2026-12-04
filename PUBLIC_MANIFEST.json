@@ -93,7 +93,8 @@
     "Added Claude batch 2026-12-03 on user direct instruction: Painter 12.1 remote-scripting runtime manual with scoped runtime record, and stylized game texture manual from four YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames, project files or local paths published; courses not reproduced.",
     "Added Claude batch 2026-12-03 (second) on user direct instruction: low-poly game prop modeling and Blender to Roblox MeshPart manual from three YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames or local paths published; courses not reproduced.",
     "Added Claude batch 2026-12-04 on user direct instruction: Roblox 2D side-view and 2.5D sprite-character manual from six YouTube tutorials (auto captions read as text via yt-dlp, one source via the ego browser earlier), plus a scoped note on the author's own Studio trial. No transcripts, frames, local paths or project ids published; courses not reproduced.",
-    "Added Claude batch 2026-12-04 on user direct instruction: game character setting manual (personality, backstory, silent protagonist, colour and shape, 12+ checklist) from seven YouTube videos (captions read as text via yt-dlp) and web search summaries. No transcripts, local paths, project names or ids published."
+    "Added Claude batch 2026-12-04 on user direct instruction: game character setting manual (personality, backstory, silent protagonist, colour and shape, 12+ checklist) from seven YouTube videos (captions read as text via yt-dlp) and web search summaries. No transcripts, local paths, project names or ids published.",
+    "Added Claude batch 2026-12-04 on user direct instruction: game production process manual (explore vs production phases, prototype to beta, MVP, finishing, Roblox notes) from seven YouTube videos (captions read as text via yt-dlp). No transcripts, local paths, project names or ids published."
   ],
   "files": [
     {
@@ -103,8 +104,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 29855,
-      "sha256": "0bde271856fb2633d30e8d873666b7fe91664fae6672a6975746a922ff886516"
+      "bytes": 30164,
+      "sha256": "55c39900f61410cb23eaf0d502bf002ad880ebe3e5036a07ea5568094089744d"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1360,6 +1361,16 @@
       "path": "reports/ExternalLearning/20261204_GAME_CHARACTER_SETTING_STUDY.json",
       "bytes": 5184,
       "sha256": "b835d16a95b12fe89101c5efdb919481fbba400c20c33eb2d7d2bcbf0cc44aac"
+    },
+    {
+      "path": "docs/GAME_PRODUCTION_PROCESS.md",
+      "bytes": 9179,
+      "sha256": "32eac596ef8e605004843587f55d2154eb0b1c04f773156a5882f2c409a960e9"
+    },
+    {
+      "path": "reports/ExternalLearning/20261204_GAME_PRODUCTION_PROCESS_STUDY.json",
+      "bytes": 4227,
+      "sha256": "bae6832e9e539ece492566c72e7862882c2c9f12efa050ec89f8aaba5f6e4075"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",

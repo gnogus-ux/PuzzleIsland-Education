@@ -1,0 +1,40 @@
+{
+  "date_kst": "2026-12-04",
+  "author": "Claude",
+  "status": "VIDEO_TRANSCRIPTS_STUDIED_MANUAL_READY_NOT_APPLIED",
+  "topic": "Game production process: explore vs production phases, test rooms, prototype, beautiful corner, vertical and horizontal slices, alpha, beta, ship, patches; minimum viable product; finishing as a small team; Roblox application notes",
+  "trigger": "User direct instruction 2026-12-04: study how to proceed with making a game and write a manual",
+  "role_note": "Written by Claude under the 2026-11-13 rule (manifest export_changes) that lets Claude study three distinct sources and author manuals, plus the user's direct instruction",
+  "existing_manual_gap": "No manual covered the overall order of game production from idea to ship",
+  "manual": "docs/GAME_PRODUCTION_PROCESS.md",
+  "reading_method": "YouTube captions downloaded with yt-dlp (no sign-in) and read by Claude as text, start to end. English videos used English auto captions; Korean videos used Korean auto captions with many transcription errors, so only clearly readable parts were used. Claude did not watch the videos. No likes, comments or setting changes.",
+  "sources": [
+    {"id": "A", "title": "Game Production Stages", "channel": "Timothy Cain", "url": "https://www.youtube.com/watch?v=IADSh_P05As", "length": "14:21", "read": "English captions complete"},
+    {"id": "B", "title": "Prototyping, Vertical Slices, and Planning a Complex Game", "channel": "Indie Game Clinic", "url": "https://www.youtube.com/watch?v=atUsa3BE7t0", "length": "22:26", "read": "English captions complete"},
+    {"id": "C", "title": "Making Your First Game: Minimum Viable Product - Scope Small, Start Right", "channel": "Extra Credits", "url": "https://www.youtube.com/watch?v=UvCri1tqIxQ", "length": "7:39", "read": "English captions complete"},
+    {"id": "D", "title": "How to PLAN Your Game as a Solo Developer", "channel": "Heartbeast", "url": "https://www.youtube.com/watch?v=NsMHicoZTzQ", "length": "16:26", "read": "English captions complete"},
+    {"id": "E", "title": "10 Stages of Roblox Game Development", "channel": "Zilar", "url": "https://www.youtube.com/watch?v=ASr_I6inrzI", "length": "6:13", "read": "English captions complete; satirical, only lessons used"},
+    {"id": "F", "title": "게임을 기획할 때 꼭 필요한 7단계 과정!", "channel": "Bawky", "url": "https://www.youtube.com/watch?v=UxE7nesuvUM", "length": "7:51", "read": "Korean auto captions complete, transcription errors"},
+    {"id": "G", "title": "게임을 완성 못하는 이유 - 잭 프로스트 Devlog #6", "channel": "윤농 Yunnong", "url": "https://www.youtube.com/watch?v=jAlKuJgRs4I", "length": "4:07", "read": "Korean auto captions complete, transcription errors"}
+  ],
+  "excluded": [
+    {"url": "https://www.youtube.com/watch?v=QoP6S0bOoaI", "reason": "tool tutorial, not production process"},
+    {"url": "https://www.youtube.com/watch?v=6_cqj13abyI", "reason": "40-minute interview; outside the usage budget"}
+  ],
+  "observed": [
+    "Production stages: test rooms, prototype, beautiful corner, vertical slice, horizontal slice, alpha, beta, ship, patch, DLC (A)",
+    "Gameplay prototype stays ugly; art style is developed separately; both meet in the vertical slice (B)",
+    "Vertical slice mixes roughly 60% genre standards and 40% innovations (B)",
+    "Minimum viable product: the smallest playable thing that gives useful data; one of each content type at most (C)",
+    "Separate an explore phase (systems, scope by doing, frequent small feedback) from a production phase (content, deadlines, late large feedback) (D)",
+    "Planning steps: core concept, constraints, sharp fun, idea detail, proof of concept, plan adjustment, production (F)",
+    "Projects stall when results look the same for months and systems keep being rebuilt (G)"
+  ],
+  "inferred_or_proposed": [
+    "Roblox application notes in section 8 (Studio-only test switches, playtest save names, server authority from the prototype, early performance caps for crowded genres, age review in the release plan)"
+  ],
+  "not_verified": [
+    "Taking one Roblox game through every stage with this manual",
+    "Korean caption passages that were unclear"
+  ]
+}
