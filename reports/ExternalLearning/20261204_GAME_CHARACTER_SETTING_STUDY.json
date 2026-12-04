@@ -1,0 +1,47 @@
+{
+  "date_kst": "2026-12-04",
+  "author": "Claude",
+  "status": "VIDEO_TRANSCRIPTS_STUDIED_MANUAL_READY_NOT_APPLIED",
+  "topic": "Setting up game characters: three pillars of game writing, personality, non-tragic backstories, silent protagonists, colour psychology, shape language, and a 12+ content checklist for Roblox",
+  "trigger": "User direct instruction 2026-12-04: the game will be for ages 12 and up; search the web or YouTube, study how to set up characters, and write a manual",
+  "role_note": "Written by Claude under the 2026-11-13 rule (manifest export_changes) that lets Claude study three distinct sources and author manuals, plus the user's direct instruction",
+  "existing_manual_gap": "No manual covered character personality, backstory, silent protagonists or colour/shape language for game characters",
+  "manual": "docs/GAME_CHARACTER_SETTING.md",
+  "reading_method": "YouTube captions downloaded with yt-dlp (no sign-in) and read by Claude as text, start to end. English videos used English captions; Korean videos used Korean auto captions, which contain many transcription errors, so only clearly readable parts were used. Claude did not watch the videos. Web: search result summaries only; Roblox official pages were not opened. No likes, comments or setting changes.",
+  "sources": [
+    {"id": "A", "title": "The Three Pillars of Game Writing - Plot, Character, Lore", "channel": "Extra Credits", "url": "https://www.youtube.com/watch?v=wNNXdoj7cCQ", "length": "7:46", "read": "English captions complete"},
+    {"id": "B", "title": "Backstories don't have to be tragic to be interesting", "channel": "Ginny Di", "url": "https://www.youtube.com/watch?v=kwZEc21lyTY", "length": "9:40", "read": "English captions complete"},
+    {"id": "C", "title": "Creating Believable Backstories for Characters", "channel": "Brandon Sanderson", "url": "https://www.youtube.com/watch?v=cL0aUTE6CH8", "length": "5:12", "read": "English captions complete"},
+    {"id": "D", "title": "Silent Protagonists and Game Design", "channel": "Archenlander", "url": "https://www.youtube.com/watch?v=WIKzEPuGC3M", "length": "8:24", "read": "English captions complete"},
+    {"id": "E", "title": "Colour Psychology in Character Design", "channel": "Bapathon", "url": "https://www.youtube.com/watch?v=suCX7iXzbik", "length": "19:15", "read": "English captions complete"},
+    {"id": "F", "title": "매력적인 캐릭터의 비밀, 매력있는 캐릭터 만드는 다섯가지 방법", "channel": "우동이즘 스토리텔링", "url": "https://www.youtube.com/watch?v=WSCLl83Vv6U", "length": "4:08", "read": "Korean auto captions complete, transcription errors"},
+    {"id": "G", "title": "주연부터 엑스트라까지! 캐릭터 조형에 관한 모든 것을 알려드립니다", "channel": "작가친구들", "url": "https://www.youtube.com/watch?v=CA1icII-lL8", "length": "14:59", "read": "Korean auto captions complete, transcription errors; a talk about a craft book, the book itself was not read"}
+  ],
+  "web_sources": [
+    {"topic": "Roblox content maturity labels", "urls": ["https://create.roblox.com/docs/production/promotion/content-maturity", "https://en.help.roblox.com/hc/articles/8862768451604"], "read": "search result summary only, official pages not opened"},
+    {"topic": "Shape language in character design", "urls": ["https://rocketbrush.com/blog/shape-language-in-game-character-design-how-to-make-characters-readable-and-consistent", "https://www.creativebloq.com/art/digital-art/how-shape-can-make-or-break-your-character-art"], "read": "search result summary only"}
+  ],
+  "excluded": [
+    {"url": "https://www.youtube.com/watch?v=gf6UfhiWAY0", "reason": "about Roblox R6/R15 rig choice, not character setting"},
+    {"url": "https://www.youtube.com/watch?v=fw5o1j72pCA", "reason": "51 minutes; D covered the same topic within the usage budget"}
+  ],
+  "observed": [
+    "Game writing splits into plot, character and lore; strong games focus on one or two (A)",
+    "Visuals, mechanics and in-play callouts carry character more than text boxes (A)",
+    "A backstory needs something special, a reason to leave home and hooks; tragedy is optional (B)",
+    "Write characters to a personality and motivations, not to a role; reveal backstory through behaviour and word choice (C)",
+    "Silent protagonists suit exploration and atmosphere; rarely taking control away makes those moments strong (D)",
+    "Colour associations: warm and saturated read sociable; each hue has good and bad readings (E)",
+    "Ask the character questions, exaggerate one habit, flip expectations, observe people, give an attractive weakness (F)",
+    "No useless characters; do not make perfect characters; do not kill characters only to make players cry (G)"
+  ],
+  "inferred_or_proposed": [
+    "A 12+ checklist built from the Roblox maturity summary (unrealistic consequences, no blood, mild fear only)",
+    "A ten-step order for making one character"
+  ],
+  "not_verified": [
+    "Roblox maturity questionnaire wording against the official page",
+    "Player reaction to characters made with this manual",
+    "Colour and shape associations as measured psychology"
+  ]
+}

@@ -92,7 +92,8 @@
     "2026-11-13: Both Codex and Claude may now research, study three distinct sources, and author or improve manuals. Until the Codex subscription ends, Codex retains Blender production and Claude independent review/relay; after it ends Claude safely takes over the former Codex work. Preserve three-source procedures, single-writer publication, pre/post remote SHA records and remote body/hash verification; supersede the 2026-11-03 education restriction.",
     "Added Claude batch 2026-12-03 on user direct instruction: Painter 12.1 remote-scripting runtime manual with scoped runtime record, and stylized game texture manual from four YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames, project files or local paths published; courses not reproduced.",
     "Added Claude batch 2026-12-03 (second) on user direct instruction: low-poly game prop modeling and Blender to Roblox MeshPart manual from three YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames or local paths published; courses not reproduced.",
-    "Added Claude batch 2026-12-04 on user direct instruction: Roblox 2D side-view and 2.5D sprite-character manual from six YouTube tutorials (auto captions read as text via yt-dlp, one source via the ego browser earlier), plus a scoped note on the author's own Studio trial. No transcripts, frames, local paths or project ids published; courses not reproduced."
+    "Added Claude batch 2026-12-04 on user direct instruction: Roblox 2D side-view and 2.5D sprite-character manual from six YouTube tutorials (auto captions read as text via yt-dlp, one source via the ego browser earlier), plus a scoped note on the author's own Studio trial. No transcripts, frames, local paths or project ids published; courses not reproduced.",
+    "Added Claude batch 2026-12-04 on user direct instruction: game character setting manual (personality, backstory, silent protagonist, colour and shape, 12+ checklist) from seven YouTube videos (captions read as text via yt-dlp) and web search summaries. No transcripts, local paths, project names or ids published."
   ],
   "files": [
     {
@@ -102,8 +103,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 29574,
-      "sha256": "7e0aadcca98c606492f41c86d66470aad261eace9f18d81a0d220b3fc2976ee7"
+      "bytes": 29855,
+      "sha256": "0bde271856fb2633d30e8d873666b7fe91664fae6672a6975746a922ff886516"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1349,6 +1350,16 @@
       "path": "reports/ExternalLearning/20261204_ROBLOX_2D_25D_GAME_STUDY.json",
       "bytes": 4164,
       "sha256": "ff121e2a02e917c4ae065478a13f4fe333e060542120cedacfc2f07d9515a0af"
+    },
+    {
+      "path": "docs/GAME_CHARACTER_SETTING.md",
+      "bytes": 11399,
+      "sha256": "2e3aaa115a07634aa67945e925cba39575afea71fd8fbc6cfa1e0c56e173ca06"
+    },
+    {
+      "path": "reports/ExternalLearning/20261204_GAME_CHARACTER_SETTING_STUDY.json",
+      "bytes": 5184,
+      "sha256": "b835d16a95b12fe89101c5efdb919481fbba400c20c33eb2d7d2bcbf0cc44aac"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
