@@ -94,7 +94,8 @@
     "Added Claude batch 2026-12-03 (second) on user direct instruction: low-poly game prop modeling and Blender to Roblox MeshPart manual from three YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames or local paths published; courses not reproduced.",
     "Added Claude batch 2026-12-04 on user direct instruction: Roblox 2D side-view and 2.5D sprite-character manual from six YouTube tutorials (auto captions read as text via yt-dlp, one source via the ego browser earlier), plus a scoped note on the author's own Studio trial. No transcripts, frames, local paths or project ids published; courses not reproduced.",
     "Added Claude batch 2026-12-04 on user direct instruction: game character setting manual (personality, backstory, silent protagonist, colour and shape, 12+ checklist) from seven YouTube videos (captions read as text via yt-dlp) and web search summaries. No transcripts, local paths, project names or ids published.",
-    "Added Claude batch 2026-12-04 on user direct instruction: game production process manual (explore vs production phases, prototype to beta, MVP, finishing, Roblox notes) from seven YouTube videos (captions read as text via yt-dlp). No transcripts, local paths, project names or ids published."
+    "Added Claude batch 2026-12-04 on user direct instruction: game production process manual (explore vs production phases, prototype to beta, MVP, finishing, Roblox notes) from seven YouTube videos (captions read as text via yt-dlp). No transcripts, local paths, project names or ids published.",
+    "Added Claude batch 2026-12-04 on user direct instruction: survivors-like game manual (build order, off-screen spawning, auto-aim layers, data tables, crowd performance, feedback, chunk map, Roblox notes) from three YouTube videos (captions read as text via yt-dlp, one partially) and one free blog article. No transcripts, local paths, project names or ids published; courses not reproduced."
   ],
   "files": [
     {
@@ -104,8 +105,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 30164,
-      "sha256": "55c39900f61410cb23eaf0d502bf002ad880ebe3e5036a07ea5568094089744d"
+      "bytes": 30492,
+      "sha256": "1936aaadd8c42a6041cc3b8d9c7695d897707497c6d85474711bf10dcec4f446"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1371,6 +1372,16 @@
       "path": "reports/ExternalLearning/20261204_GAME_PRODUCTION_PROCESS_STUDY.json",
       "bytes": 4227,
       "sha256": "bae6832e9e539ece492566c72e7862882c2c9f12efa050ec89f8aaba5f6e4075"
+    },
+    {
+      "path": "docs/SURVIVORS_LIKE_GAME.md",
+      "bytes": 9261,
+      "sha256": "d81e347bd21c1e8754ed01b5c98d9f441da6f55e0b52099821e9a8ce28b2a84d"
+    },
+    {
+      "path": "reports/ExternalLearning/20261204_SURVIVORS_LIKE_GAME_STUDY.json",
+      "bytes": 3891,
+      "sha256": "d86d216e3ced2811d5b20d823f5343194d9fa0011406610d28de7b05fbd3b196"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",

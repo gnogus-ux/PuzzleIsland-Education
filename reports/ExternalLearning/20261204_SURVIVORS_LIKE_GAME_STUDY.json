@@ -1,0 +1,40 @@
+{
+  "date_kst": "2026-12-04",
+  "author": "Claude",
+  "status": "VIDEO_TRANSCRIPTS_STUDIED_MANUAL_READY_NOT_APPLIED",
+  "topic": "Survivors-like (auto-attack horde roguelite) game construction: build order, off-screen spawning, auto-aim and collision layers, data tables for weapons and spawns, crowd performance (spatial partitioning, batched updates), feedback, infinite chunk map; Roblox application notes",
+  "trigger": "User direct instruction 2026-12-04: many YouTube survivors-like tutorials, make a learning manual",
+  "role_note": "Written by Claude under the 2026-11-13 rule (manifest export_changes) that lets Claude study three distinct sources and author manuals, plus the user's direct instruction",
+  "existing_manual_gap": "No manual covered the survivors-like genre structure",
+  "manual": "docs/SURVIVORS_LIKE_GAME.md",
+  "reading_method": "YouTube captions downloaded with yt-dlp (no sign-in) and read by Claude as text. Claude did not watch the videos or see code on screen. One free blog article read in a browser. No likes, comments or setting changes.",
+  "sources": [
+    {"id": "A", "title": "Your First 2D GAME From Zero in Godot 4 (Vampire Survivor Style)", "channel": "GDQuest", "url": "https://www.youtube.com/watch?v=GwCiGixlqiU", "length": "2:13:16", "read": "English captions: chapter list, 0-4 min, 68-75 min, 116-126 min only"},
+    {"id": "B", "title": "Make Your Own Vampire Survivors-Like in Unity (No DOTS)", "channel": "Ziberian", "url": "https://www.youtube.com/watch?v=p47_LeMEFlY", "length": "6:28", "read": "English auto captions complete"},
+    {"id": "C", "title": "I Made A Survivors Clone In Godot", "channel": "Cakez", "url": "https://www.youtube.com/watch?v=9Mxgdyt3PI4", "length": "31:26", "read": "English auto captions complete"},
+    {"id": "D", "title": "Creating a Rogue-like Shoot 'Em Up (like Vampire Survivors) series", "channel": "Terresquall blog", "url": "https://blog.terresquall.com/series/creating-a-rogue-like-vampire-survivors/", "length": "about 28 parts", "read": "table of contents; free part 2 (map generation) first half"}
+  ],
+  "excluded": [
+    {"url": "https://www.youtube.com/watch?v=R_ZFRA1_ZGc", "reason": "no captions available"},
+    {"url": "https://www.youtube.com/watch?v=SSHdoGSLsOA", "reason": "5-hour course; outside the usage budget"},
+    {"url": "https://blog.terresquall.com/series/creating-a-rogue-like-vampire-survivors/", "reason": "paid parts not read"}
+  ],
+  "observed": [
+    "Build order in both courses starts with movement, enemies, weapon, health, then spawning (A, D)",
+    "Enemies spawn on a path larger than the view that follows the player, about every 0.3 s (A)",
+    "Auto-aim picked the player until enemies were moved to their own collision layer; enemies masking each other stop stacking (A)",
+    "Spatial partitioning plus updating enemies in 50 batches per second avoids per-frame all-pairs checks and spikes (B)",
+    "Weapons as data entries (scene, icon, timer, level, upgrade list) and a spawn table with frequency and start/end time (C)",
+    "Feedback: hit flash, damage numbers, enemy attack cooldown, one hit per attack animation; gold card when no upgrades remain (C)",
+    "Mistakes: never-freed attacks leaked memory, unnormalised direction, a projectile that never despawned became overpowered (C)",
+    "Infinite map from chunks with random props at preset points (D)"
+  ],
+  "inferred_or_proposed": [
+    "Roblox application table in section 4 (server-side ring spawning, ModuleScript data tables, CollisionGroup and tags, BulkMoveTo with an enemy cap, Debris cleanup, Highlight and BillboardGui feedback, Device Simulator check)"
+  ],
+  "not_verified": [
+    "Unread parts of source A and paid parts of source D",
+    "Whether the crowd-performance techniques give the same gains on Roblox servers",
+    "Building a Roblox survivors-like with this manual"
+  ]
+}
