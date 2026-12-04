@@ -1,0 +1,30 @@
+{
+  "date_kst": "2026-12-04",
+  "author": "Claude",
+  "status": "VIDEO_TRANSCRIPTS_STUDIED_MANUAL_READY_PARTLY_APPLIED",
+  "topic": "Making 2D side-view and 2.5D sprite-character games on Roblox: camera lock, movement feel, sprite sheets with ImageRect, flipbooks, BillboardGui sprites, lighting and game flow",
+  "trigger": "User direct instruction 2026-12-04: study how to make 2D or 2.5D games from YouTube and write a manual",
+  "role_note": "Written by Claude under the 2026-11-13 rule (manifest export_changes) that lets Claude study three distinct sources and author manuals, plus the user's direct instruction",
+  "existing_manual_gap": "No manual covered Roblox 2D/2.5D camera, sprite sheet animation or BillboardGui sprite characters",
+  "manual": "docs/ROBLOX_2D_25D_GAME.md",
+  "reading_method": "YouTube English auto captions downloaded with yt-dlp (no sign-in) and read by Claude as text; source A was read on 2026-12-03 through the ego browser (description, 72 caption lines) with an 8-second frame table. Claude did not watch the other videos. No likes, comments or setting changes.",
+  "sources": [
+    {"id": "A", "title": "How to make a 2.5D game on Roblox", "channel": "Roblox Creators", "url": "https://www.youtube.com/watch?v=FsLTH64iWPw", "length": "9:22", "published": "2026-12-02", "read": "description, full captions and 8-second frame table (2026-12-03)", "not_captured": ["uncopylocked demo place not opened"]},
+    {"id": "B", "title": "I Turned Roblox Into a 2D Game", "channel": "Develuper", "url": "https://www.youtube.com/watch?v=vlrcLQV96Ss", "length": "6:41", "published": "2026-02-28", "read": "auto captions complete", "not_captured": ["script shown on screen"]},
+    {"id": "C", "title": "I Turned Roblox Into a 2D Game... Again", "channel": "Develuper", "url": "https://www.youtube.com/watch?v=5Emx1BOKaZI", "length": "8:07", "published": "2026-08-06", "read": "auto captions complete", "not_captured": ["how the Z axis lock is implemented"]},
+    {"id": "D", "title": "Building a 2.5D Roblox game from scratch (Part 1)", "channel": "Stafilo", "url": "https://www.youtube.com/watch?v=J_5BmSOXAqI", "length": "5:37", "published": "2026-05-19", "read": "auto captions complete", "not_captured": ["camera code"]},
+    {"id": "E", "title": "roblox flipbooks (sprite sheets) tutorial in under 3 minutes", "channel": "Dogmath", "url": "https://www.youtube.com/watch?v=QKuk_Mau09I", "length": "2:34", "published": "2022-03-19", "read": "auto captions complete", "not_captured": ["current flipbook layout support (video is from 2022)"]},
+    {"id": "F", "title": "The Roblox Sprite Sheet Tutorial You've Been Waiting For", "channel": "Kek", "url": "https://www.youtube.com/watch?v=ihbM-LOUyrM", "length": "50:15", "published": "2026-08-30", "read": "chapter list; auto captions 0:00-19:00 and 39:00-47:59", "not_captured": ["19:00-39:00 plugin showcase and second sheet drawing", "48:00-50:15"]}
+  ],
+  "excluded_sources": [
+    {"url": "https://www.youtube.com/watch?v=_JFlL8szHHI", "reason": "captions contain only music"},
+    {"url": "https://www.youtube.com/watch?v=s3iIfrrIflc", "reason": "captions contain only music"},
+    {"url": "https://www.youtube.com/watch?v=r2LwIwvro5Q", "reason": "captions contain only music"},
+    {"url": "https://www.youtube.com/watch?v=DiZ5jzsoWgw", "reason": "no captions"}
+  ],
+  "cross_check": "B, C and D agree on a fixed camera following only X and Y with smoothing; E and F agree on the 1024 image limit and grid sheets; A and the project trial agree on BillboardGui sprites with ImageRect frames and pixelated resampling",
+  "reproduced": false,
+  "applied": "Own 2.5D trial in a private Studio project (2026-12-02/03): hidden 3D body, BillboardGui sprite with ImageRect frames, 4-direction choice from camera, 40-degree fixed camera with 90-degree rotation; Studio Play only, not published",
+  "not_verified": ["Any course reproduced step by step", "AnimatedImage and AnimationPlayer properties", "Current particle flipbook layouts", "Character Z-axis lock method", "Phone screens"],
+  "excluded_from_publication": ["transcripts", "frames", "screenshots", "local paths", "project ids"]
+}

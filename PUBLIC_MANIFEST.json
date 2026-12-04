@@ -91,7 +91,8 @@
     "Added r19 scoped actual fifty-small-PNG cellular registration, bounded original staging and per-photo atomicity versus partial batch completion; prior runtime receipts preserved.",
     "2026-11-13: Both Codex and Claude may now research, study three distinct sources, and author or improve manuals. Until the Codex subscription ends, Codex retains Blender production and Claude independent review/relay; after it ends Claude safely takes over the former Codex work. Preserve three-source procedures, single-writer publication, pre/post remote SHA records and remote body/hash verification; supersede the 2026-11-03 education restriction.",
     "Added Claude batch 2026-12-03 on user direct instruction: Painter 12.1 remote-scripting runtime manual with scoped runtime record, and stylized game texture manual from four YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames, project files or local paths published; courses not reproduced.",
-    "Added Claude batch 2026-12-03 (second) on user direct instruction: low-poly game prop modeling and Blender to Roblox MeshPart manual from three YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames or local paths published; courses not reproduced."
+    "Added Claude batch 2026-12-03 (second) on user direct instruction: low-poly game prop modeling and Blender to Roblox MeshPart manual from three YouTube tutorials (auto captions read in full via the Aside browser agent, some paused frames). No transcripts, frames or local paths published; courses not reproduced.",
+    "Added Claude batch 2026-12-04 on user direct instruction: Roblox 2D side-view and 2.5D sprite-character manual from six YouTube tutorials (auto captions read as text via yt-dlp, one source via the ego browser earlier), plus a scoped note on the author's own Studio trial. No transcripts, frames, local paths or project ids published; courses not reproduced."
   ],
   "files": [
     {
@@ -101,8 +102,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 29308,
-      "sha256": "926fee816c81bc75bf7e2a814019dda7f9842bd7fd9d0897ec5b0625f2f4972b"
+      "bytes": 29574,
+      "sha256": "7e0aadcca98c606492f41c86d66470aad261eace9f18d81a0d220b3fc2976ee7"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1338,6 +1339,16 @@
       "path": "reports/ExternalLearning/20261203_GAME_PROP_LOWPOLY_MODELING_STUDY.json",
       "bytes": 3059,
       "sha256": "fbbea0967a5f0c6e82ed07a8258514cbe7a4eeeffdd03d9f1ce8b132237b5e74"
+    },
+    {
+      "path": "docs/ROBLOX_2D_25D_GAME.md",
+      "bytes": 11620,
+      "sha256": "5c037b8af348b860e98db9f898b54c4709b4d29b6142cc92d64a7d05becad615"
+    },
+    {
+      "path": "reports/ExternalLearning/20261204_ROBLOX_2D_25D_GAME_STUDY.json",
+      "bytes": 4164,
+      "sha256": "ff121e2a02e917c4ae065478a13f4fe333e060542120cedacfc2f07d9515a0af"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",

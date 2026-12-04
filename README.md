@@ -70,6 +70,7 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 | 피부 색·거칠기·투과광 | [피부 레이어](docs/PAINTER_SKIN_LAYERS.md) |
 | Painter 텍스처 → Blender | [내보내기와 연결](docs/PAINTER_TO_BLENDER.md) |
 | Painter를 스크립트로 움직이기(원격 실행·굽기·층·Roblox 내보내기) | [원격 스크립트 실기 매뉴얼](docs/PAINTER_REMOTE_SCRIPTING.md) · [12.1 실기 기록](reports/ToolInventory/20261203_PAINTER_REMOTE_SCRIPTING_RUNTIME.json) |
+| Roblox 2D 옆보기·2.5D 그림 캐릭터(카메라 잠금·스프라이트 시트·플립북·BillboardGui) | [6개 영상 학습 매뉴얼](docs/ROBLOX_2D_25D_GAME.md) · [자막 학습 범위](reports/ExternalLearning/20261204_ROBLOX_2D_25D_GAME_STUDY.json) |
 | 로우폴리 게임 소품 모델링·아틀라스 색·삼각형/노멀·Blender→Roblox MeshPart | [3개 영상 학습 매뉴얼](docs/GAME_PROP_LOWPOLY_MODELING.md) · [자막 학습 범위](reports/ExternalLearning/20261203_GAME_PROP_LOWPOLY_MODELING_STUDY.json) |
 | 만화풍 게임 소품 텍스처·굽기·Painter 나무/쇠·Roblox SurfaceAppearance | [4개 영상 학습 매뉴얼](docs/STYLIZED_GAME_TEXTURE.md) · [자막 학습 범위](reports/ExternalLearning/20261203_STYLIZED_GAME_TEXTURE_STUDY.json) |
 | 모듈러 맵 전체 흐름 | [제작과 검수 시작점](docs/MODULAR_MAP_WORKFLOW.md) |
