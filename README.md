@@ -74,6 +74,7 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 | 게임 캐릭터 설정(성격·배경 이야기·말 없는 주인공·색과 모양·12세 이상 점검표) | [7개 영상 + 웹 학습 매뉴얼](docs/GAME_CHARACTER_SETTING.md) · [자막 학습 범위](reports/ExternalLearning/20261204_GAME_CHARACTER_SETTING_STUDY.json) |
 | 게임 제작 진행 방법(탐색·생산 시기, 프로토타입·수직 조각·알파·베타, 최소 기능 제품, 끝까지 가는 법) | [7개 영상 학습 매뉴얼](docs/GAME_PRODUCTION_PROCESS.md) · [자막 학습 범위](reports/ExternalLearning/20261204_GAME_PRODUCTION_PROCESS_STUDY.json) |
 | 뱀서류(서바이버 라이크) 만들기(만드는 순서·화면 밖 적 생성·자동 조준·무기/생성 표·많은 적 성능·손맛·무한 맵) | [3개 영상 + 블로그 학습 매뉴얼](docs/SURVIVORS_LIKE_GAME.md) · [자막 학습 범위](reports/ExternalLearning/20261204_SURVIVORS_LIKE_GAME_STUDY.json) |
+| 옥시즌 노트 인클루디드 직접 플레이 기록(시작 화면 순서·복제체 우선순위 표·칼로리/스트레스 변화·실패 신호) | [직접 플레이 매뉴얼](docs/ONI_PLAY_MANUAL.md) |
 | 로우폴리 게임 소품 모델링·아틀라스 색·삼각형/노멀·Blender→Roblox MeshPart | [3개 영상 학습 매뉴얼](docs/GAME_PROP_LOWPOLY_MODELING.md) · [자막 학습 범위](reports/ExternalLearning/20261203_GAME_PROP_LOWPOLY_MODELING_STUDY.json) |
 | 만화풍 게임 소품 텍스처·굽기·Painter 나무/쇠·Roblox SurfaceAppearance | [4개 영상 학습 매뉴얼](docs/STYLIZED_GAME_TEXTURE.md) · [자막 학습 범위](reports/ExternalLearning/20261203_STYLIZED_GAME_TEXTURE_STUDY.json) |
 | 모듈러 맵 전체 흐름 | [제작과 검수 시작점](docs/MODULAR_MAP_WORKFLOW.md) |

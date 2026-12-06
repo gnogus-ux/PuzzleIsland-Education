@@ -95,7 +95,8 @@
     "Added Claude batch 2026-12-04 on user direct instruction: Roblox 2D side-view and 2.5D sprite-character manual from six YouTube tutorials (auto captions read as text via yt-dlp, one source via the ego browser earlier), plus a scoped note on the author's own Studio trial. No transcripts, frames, local paths or project ids published; courses not reproduced.",
     "Added Claude batch 2026-12-04 on user direct instruction: game character setting manual (personality, backstory, silent protagonist, colour and shape, 12+ checklist) from seven YouTube videos (captions read as text via yt-dlp) and web search summaries. No transcripts, local paths, project names or ids published.",
     "Added Claude batch 2026-12-04 on user direct instruction: game production process manual (explore vs production phases, prototype to beta, MVP, finishing, Roblox notes) from seven YouTube videos (captions read as text via yt-dlp). No transcripts, local paths, project names or ids published.",
-    "Added Claude batch 2026-12-04 on user direct instruction: survivors-like game manual (build order, off-screen spawning, auto-aim layers, data tables, crowd performance, feedback, chunk map, Roblox notes) from three YouTube videos (captions read as text via yt-dlp, one partially) and one free blog article. No transcripts, local paths, project names or ids published; courses not reproduced."
+    "Added Claude batch 2026-12-04 on user direct instruction: survivors-like game manual (build order, off-screen spawning, auto-aim layers, data tables, crowd performance, feedback, chunk map, Roblox notes) from three YouTube videos (captions read as text via yt-dlp, one partially) and one free blog article. No transcripts, local paths, project names or ids published; courses not reproduced.",
+    "Added Claude batch 2026-12-07 on user direct instruction: hands-on Oxygen Not Included play record manual (start flow, duplicant priority table, calorie and stress timeline over about 30 minutes, failure signs). Own play notes only; no screenshots, local paths, project names or ids published."
   ],
   "files": [
     {
@@ -105,8 +106,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 30492,
-      "sha256": "1936aaadd8c42a6041cc3b8d9c7695d897707497c6d85474711bf10dcec4f446"
+      "bytes": 30705,
+      "sha256": "1a0d0aff796a021cc8404737aa3ef31f0835942171f2c2cc44952f03fa15d90f"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1382,6 +1383,11 @@
       "path": "reports/ExternalLearning/20261204_SURVIVORS_LIKE_GAME_STUDY.json",
       "bytes": 3891,
       "sha256": "d86d216e3ced2811d5b20d823f5343194d9fa0011406610d28de7b05fbd3b196"
+    },
+    {
+      "path": "docs/ONI_PLAY_MANUAL.md",
+      "bytes": 6659,
+      "sha256": "b10deee6376a4c6fc4b3f5dc8d2d63d2ef51f3d29962ae637c04ab797cc8eec1"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
