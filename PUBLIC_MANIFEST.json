@@ -106,8 +106,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 30741,
-      "sha256": "11a532865c15a44d39bfa0ba9e840aecb738da849d86471bb2a98055122c6520"
+      "bytes": 30966,
+      "sha256": "3ca8cb040060f4008e92e3e0b45c373796d6244d80c76e509444777457912ff6"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1386,8 +1386,13 @@
     },
     {
       "path": "docs/ONI_PLAY_MANUAL.md",
-      "bytes": 9797,
-      "sha256": "cebbc9c62f4da2028691b8274b8dd29a259e8745fc2eecf2988695baa17a40c8"
+      "bytes": 9968,
+      "sha256": "9c89d92491daf92ae7b1f50d13a0b5c3e814d84447f2831b9fdc9dbd16c48c6c"
+    },
+    {
+      "path": "docs/ONI_NAMU_WIKI_NOTES.md",
+      "bytes": 5417,
+      "sha256": "c2974fc40e00667ad5b4e4b45417dcda2d300ae31990f5207455c07fecad37d6"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
