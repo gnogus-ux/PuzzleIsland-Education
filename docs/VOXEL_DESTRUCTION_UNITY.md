@@ -1,7 +1,7 @@
 # 잘게 부서지는 복셀과 하중 붕괴 만들기 (Unity)
 
 작성: 2026-12-13 · 작성자: Claude
-상태: **자료 학습 + 시제품 실기.** 벽 하나와, 캐릭터가 걸어 다니는 집 한 채에서 직접 만들어 쟀다. 제작자 자체 확인이며 독립 검수 전이다. 완성 게임에서 검증한 것은 아니다.
+상태: **자료 학습 + 시제품 실기.** 벽 하나와, 캐릭터가 걸어 다니는 집 한 채, 그 집으로 찾아오는 좀비에서 직접 만들어 쟀다. 제작자 자체 확인이며 독립 검수 전이다. 완성 게임에서 검증한 것은 아니다.
 
 대상: 복셀로 된 벽과 건물을 쏘면 잘게 부서지고, 받치는 곳이 사라지면 무너지는 게임.
 환경: Unity 6000.6.12f1, URP 17.6.0, Burst 2.0.0, Collections 6.6.0.
@@ -16,6 +16,9 @@
 | D | Unity 공식 문서 4쪽: `Mesh.AllocateWritableMeshData`, Mesh collider 소개, Compound collider 소개, `Rigidbody.maxDepenetrationVelocity` | 해당 쪽 본문. 첫 번째는 6000.7판, 나머지는 6000.6판 |
 | G | NVIDIA Blast `ext_authoring.rst`, Unity 6000.6 `Collision.impulse`·`OnCollisionEnter` | Blast는 FractureTool 소개 단락만, Unity는 해당 쪽 본문 |
 | H | Unity 6000.6 문서: Character Controller 소개, `CharacterController.Move`·`stepOffset`·`enableOverlapRecovery`, `OnControllerColliderHit` | 소개 쪽은 뒷부분(세부·조정), 나머지는 해당 쪽 본문 |
+| I | Red Blob Games "Flow Field Pathfinding for Tower Defense" | 본문 |
+| J | Leif Erkenbrach "Flow Field Pathfinding" (2013) | 앞부분 약 9000자 |
+| K | howtorts "Basic Flow Fields" (2014) | 본문 |
 | E | Player Assist "7 Days to Die: How Structural Support Works" | 본문. 2차 안내 글이며 공식 문서가 아님 |
 | F | 80 Level "This Real-Time Voxel Building Demolition Is So Satisfying" (2026-09-01) | 본문. 영상은 보지 않음 |
 
@@ -35,6 +38,10 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - 오목한 Mesh Collider는 고정 물체나 키네마틱에만 쓸 수 있다. 움직이는 물체에는 여러 충돌체를 묶은 compound collider를 권한다. (D)
 
 - Character Controller는 힘에 반응하지 않고 물체를 저절로 밀지도 않는다. 계단 높이는 2m 사람 기준 0.1~0.4m, 스킨 폭은 반지름의 10%를 넘게 권한다. 겹침 풀기는 고정 물체에만 작동한다. (H)
+
+- 목표에서 거꾸로 한 번 퍼뜨린 거리표 하나로 모든 적의 길이 나온다. 적마다 따로 찾지 않아도 된다. (I)
+- 비용 칸 → 목표까지의 거리 칸 → 방향 칸 순서로 만든다. 거리가 최댓값으로 남은 칸은 갈 수 없는 곳이다. (J)
+- 여덟 이웃 가운데 거리가 가장 짧은 쪽으로 간다. 막힌 두 칸 사이를 비스듬히 지나지 못하게 막아야 하고, 서로 밀어내는 처리는 따로 필요하다. (K)
 
 ## 3. 만드는 순서
 
@@ -83,7 +90,31 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - **구멍 크기와 몸 크기:** 반지름 0.7m 폭발을 위아래로 두 번씩 쏜 구멍은 높이가 약 1.6m, 턱이 0.2m였다. 키 1.65m 캡슐은 지나가지 못했다. 캡슐을 1.4m, 계단 높이를 0.4m로 하자 통과했다. 보이는 키는 1.65m 그대로라 머리가 살짝 겹칠 수 있다.
 - **다시 만들 청크는 목록으로 모은다.** 바뀐 곳 전체를 감싼 상자로 고르면, 하중으로 집 양 끝이 함께 부서질 때 집 전체를 다시 만들게 된다.
 
-## 6. 실측
+## 6. 부서지는 집으로 찾아오는 좀비
+
+### 길 찾기
+
+- 플레이어에서 퍼뜨린 거리표 하나를 모두가 나눠 쓴다. 플레이어가 다른 칸으로 가거나 집 모양이 바뀐 때만 다시 만든다. 덩어리에 바뀔 때마다 커지는 번호를 두면 쉽게 알 수 있다.
+- **칸은 벽 두께와 몸 너비에서 정한다.** 벽 3칸에 몸 반지름 2칸씩을 더하면 설 수 없는 띠가 70cm다. 길 칸은 이보다 충분히 작아야 벽 양쪽이 이어지지 않는다. 시제품은 20cm, 200×200칸이다.
+- 설 수 있는 칸: 몸 너비 안의 기둥에서 40cm까지는 턱으로 보고, 그 위로 몸 높이만큼 비어 있어야 한다. 그래서 문뿐 아니라 새로 뚫린 구멍도 저절로 길이 된다.
+- 벽에 붙은 좀비나 플레이어는 '설 수 없는 칸' 안에 들어와 있을 수 있다. 시작과 목표 모두 둘레 두 칸까지 찾아야 길이 끊기지 않는다.
+- **거리표만 따르면 모두 한 줄로 선다.** 거의 곧장 갈 수 있고 벽이 사이에 없으면 거리표 대신 플레이어로 바로 가게 하고, 앞이 다른 좀비로 막히면 정해 둔 한쪽으로 돌게 하자 에워쌌다.
+
+### 부위별 절단
+
+- 몸통·머리·팔·다리를 5cm 복셀 덩어리로 따로 만들고, 집과 같은 지우기·연결 찾기를 그대로 쓴다. 다른 것은 **끊겼을 때 남는 쪽**뿐이다. 팔다리는 맨 위, 머리는 맨 아래, 몸통은 가장 큰 쪽이 남는다.
+- **총알은 살갗이 아니라 조금 안쪽을 중심으로 판다.** 맞은 점을 중심으로 파면 구의 절반이 허공이라 표가 적다.
+- **가는 층은 부러뜨린다.** 가운데만 뚫리면 가장자리가 실처럼 남아 다리를 14발 맞아도 끊기지 않았다. 남은 단면이 처음의 절반보다 작은 층을 지우자 5발 안에 끊겼다.
+- 머리는 25%, 몸통은 30%를 잃으면 죽고, 한쪽 발이라도 없으면 기어 온다.
+- **떨어진 살점과 시체는 걷는 캡슐과 부딪히지 않게 한다.** 부딪히게 두었더니 기어가는 좀비가 자기 잘린 다리 위에 올라탔다.
+- 레이어를 셋으로 나눈다. 부위(총알만 맞음), 걷는 캡슐(총알과 조준이 무시), 살점과 시체(바닥과 총알만).
+- 살점 조각의 한계 수는 건물 잔해와 따로 센다. 작은 것부터 없애므로 함께 세면 살점이 늘 먼저 사라진다.
+
+### 과녁 포인터
+
+- 32×32 RGBA 그림을 코드로 그려 `Cursor.SetCursor`에 가운데를 기준점으로 넘겼다. 흰 선에 어두운 테두리를 둘러 밝은 벽과 어두운 바닥에서 모두 보이게 한다. 화면 캡처에는 커서가 찍히지 않으므로 운영체제의 현재 커서를 따로 읽어 확인했다.
+
+## 7. 실측
 
 조건: Ryzen 5 3600, RTX 3060, Windows 빌드 실행, 1280×720 창, 수직동기 끔. 횟수를 적지 않은 줄은 한 번 잰 값이다.
 
@@ -106,6 +137,20 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 | 안에서 사방 벽에 폭발 40번 | 1.9~2.0ms | 13~20ms | 0~1장 |
 | 집이 캐릭터 위로 무너짐 | 1.9~2.2ms | 15~24ms | 0~4장 |
 
+좀비(한 마리가 부위 여섯 덩어리). 100마리 줄은 플레이어가 죽지 않게 해 두고 쟀다. 최종 상태에서 한 번 잰 값이다:
+
+| 상황 | 평균 | 가장 느린 프레임 | 16.7ms 초과 |
+|---|---|---|---|
+| 한 마리와 사격전 | 1.4ms | 13ms | 0장 |
+| 31마리가 다가옴 | 1.7ms | 5.8ms | 0장 |
+| 101마리가 다가옴 | 5.3ms | 8.8ms | 0장 |
+| 약 100마리에 둘러싸여 연사 | 8.4ms | 17.6ms | 714장 중 3장 |
+| 약 95마리가 빽빽이 붙음 | 11.4ms | 16.7ms | 0장 |
+| 그 안에 폭발 24번 | 14.3ms | 35ms | 324장 중 36장 |
+
+- 거리표 다시 만들기: 최대 2.6ms(집이 바뀌지 않으면 더 짧다). 한 번에 10마리 만들기는 13ms 이하였다.
+- 100마리일 때 무엇이 가장 오래 걸리는지는 나눠 재지 않았다.
+
 - 청크를 상자로 고를 때는 무너지는 동안 16.7ms를 넘은 프레임이 10장, 가장 느린 것이 36ms였다(1번 실행).
 - 무너진 뒤 밖으로 나오는 동안 약 30ms 프레임이 한 번씩 나왔다. 큰 조각 하나가 깨진 순간으로 보이나 확인하지 않았다.
 - 하중 계산: 벽 약 0.1ms, 집 약 1.4ms(측정 중 최대 3.4ms).
@@ -114,7 +159,7 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - 10m 집 덩어리를 한 번 쪼개는 데 약 15ms였고, 그중 약 10ms가 새 조각의 메시와 충돌 상자 만들기였다(1회 측정).
 - **집 크기에서 무거운 것은 하중 계산이 아니라 부수기 쪽이었다.** 줄인다면 집을 벽 단위 덩어리로 나누거나, 바뀐 곳 주변만 연결을 찾거나, 충돌 굽기를 다른 스레드로 옮기는 것부터 시도한다(제안, 미검증).
 
-## 7. 검수 기준
+## 8. 검수 기준
 
 자동 검사로 확인할 것:
 - 꽉 찬 덩어리의 면 수가 겉넓이와 같고, 모든 삼각형이 바깥을 본다.
@@ -125,13 +170,16 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - 온전한 집이 스스로 서고, 여유가 남는다.
 - 문으로는 캐릭터 캡슐이 지나가고 벽으로는 못 지나간다.
 - 지붕을 숨기면 벽 윗면이 막혀 있고, 마우스 레이는 통과하되 총알 레이는 막힌다.
+- 팔을 끊으면 어깨 쪽이 남고 손 쪽이 떨어지며, 조각 무게가 복셀 크기에 맞는다.
+- 가늘어진 다리는 부러지고 멀쩡한 다리는 그대로다.
+- 좀비 길이 문으로 돌아가다가, 뒷벽을 뚫으면 짧아진다. 막힌 방과 낮은 구멍으로는 길이 없다.
 - 가는 기둥 하나면 무너지고, 넓은 기둥 둘이면 선다.
 
 눈으로 확인할 것: 무너지는 순서가 보이는지, 조각이 튕기거나 바닥을 뚫지 않는지, 공중에 뜬 부분이 없는지.
 
 속도는 편집기가 아니라 빌드에서 잰다. 평균만 보지 말고 가장 느린 프레임과 16.7ms를 넘은 수를 함께 적는다.
 
-## 8. 한계와 미검증
+## 9. 한계와 미검증
 
 - **휘는 힘을 계산하지 않는다.** 한쪽으로 치우친 무게 때문에 넘어가는 것은 옆 이음새 한계로 어림할 뿐이다. 필요하면 Blast처럼 회전력까지 풀어야 한다.
 - 넘어진 벽이 다섯 번 중 한 번은 깨지지 않고 통째로 누웠다. 넘어지는 벽은 밑동이 받쳐 충격이 나뉘기 때문으로 보인다(추론).
@@ -141,7 +189,10 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - 큰 조각의 충돌체는 어림이라 창이나 문 같은 구멍이 막힐 수 있다.
 - 무너진 지붕에 눌린 캐릭터가 꼼짝 못 한 경우가 한 번 있었다. 그 상태에서 스스로 빠져나올 수 있는지는 확인하지 못했다.
 - 입력은 가상 키보드·마우스 신호로 시험했다. 사람이 직접 조작한 느낌은 포함하지 않는다.
-- 집 여러 채, 좀비와 함께 돌릴 때, 다른 PC, 장시간 실행은 재지 않았다.
+- 길 찾기는 집만 장애물로 본다. 떨어진 큰 잔해가 문을 막으면 좀비가 그 앞에서 걸릴 수 있다. 격자는 40m×40m이고 밖은 장애물 없는 벌판으로 본다.
+- 좀비는 벽을 부수지 못하고, 기어가는 좀비도 선 몸과 같은 길만 쓴다.
+- 무너지는 집 안에 좀비가 많을 때는 재지 않았다.
+- 집 여러 채, 다른 PC, 장시간 실행은 재지 않았다.
 
 ## 출처
 
@@ -151,6 +202,9 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - D: https://docs.unity3d.com/ScriptReference/Mesh.AllocateWritableMeshData.html · https://docs.unity3d.com/6000.6/Documentation/Manual/mesh-colliders-introduction.html · https://docs.unity3d.com/6000.6/Documentation/Manual/compound-colliders-introduction.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/Rigidbody-maxDepenetrationVelocity.html
 - G: https://github.com/NVIDIAGameWorks/Blast/blob/master/docs/api/extensions/ext_authoring.rst · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/Collision-impulse.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/MonoBehaviour.OnCollisionEnter.html
 - H: https://docs.unity3d.com/6000.6/Documentation/Manual/class-CharacterController.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/CharacterController-stepOffset.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/CharacterController-enableOverlapRecovery.html
+- I: https://www.redblobgames.com/pathfinding/tower-defense/
+- J: https://leifnode.com/2013/12/flow-field-pathfinding/
+- K: https://howtorts.github.io/2014/01/04/basic-flow-fields.html
 - E: https://playerassist.com/?p=438726
 - F: https://80.lv/articles/this-real-time-voxel-building-demolition-is-so-satisfying/
 

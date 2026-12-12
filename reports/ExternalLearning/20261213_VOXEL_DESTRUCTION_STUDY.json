@@ -55,11 +55,29 @@
       "title": "Unity 6000.6 Character Controller docs",
       "url": "https://docs.unity3d.com/6000.6/Documentation/Manual/class-CharacterController.html",
       "read": "latter part of the manual page (details, tuning); four script reference pages"
+    },
+    {
+      "id": "I",
+      "title": "Red Blob Games: Flow Field Pathfinding for Tower Defense",
+      "url": "https://www.redblobgames.com/pathfinding/tower-defense/",
+      "read": "body"
+    },
+    {
+      "id": "J",
+      "title": "Leif Erkenbrach: Flow Field Pathfinding",
+      "url": "https://leifnode.com/2013/12/flow-field-pathfinding/",
+      "read": "about the first 9000 characters"
+    },
+    {
+      "id": "K",
+      "title": "howtorts: Basic Flow Fields",
+      "url": "https://howtorts.github.io/2014/01/04/basic-flow-fields.html",
+      "read": "body"
     }
   ],
   "prototype_environment": "Unity 6000.6.12f1, URP 17.6.0, Burst 2.0.0, Ryzen 5 3600, RTX 3060, Windows player 1280x720, vsync off",
   "prototype_checks": {
-    "edit_mode_tests": "14/14 passed",
+    "edit_mode_tests": "18/18 passed",
     "wall_load_ms": 0.1,
     "house_load_ms": 1.4,
     "house_worst_frame_ms": 34,
@@ -67,7 +85,11 @@
     "house_break_worst_frame_ms": "15-39 over 5 runs",
     "toppled_wall_broke": "4 of 5 runs",
     "walkable_house": "4 runs with virtual keyboard and mouse: door, hole and exit passed",
-    "house_collapse_on_player_worst_frame_ms": "15-24 over 4 runs"
+    "house_collapse_on_player_worst_frame_ms": "15-24 over 4 runs",
+    "zombie_paths": "one final run with virtual input: around through the door, then through a breached wall",
+    "zombies_100_crowd_avg_ms": 11.4,
+    "zombies_100_crowd_24_blasts": "avg 14.3 ms, worst 35 ms, 36 of 324 frames over 16.7 ms",
+    "crosshair": "operating system cursor read back over the running game"
   },
   "not_verified": [
     "Independent review",
@@ -76,6 +98,9 @@
     "Cause of the 58 ms and 34 ms frames",
     "Why a toppled wall sometimes stays whole",
     "Escaping when pinned under a roof slab",
-    "Hands-on human play"
+    "Hands-on human play",
+    "Large debris blocking a doorway for zombies",
+    "House collapse with many zombies inside",
+    "Cost breakdown with 100 zombies"
   ]
 }
