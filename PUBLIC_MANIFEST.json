@@ -103,7 +103,8 @@
     "Updated 2026-12-13 voxel destruction manual: shared flow field through doors and breached walls, voxel limb severing, crosshair cursor, 100-zombie measurements.",
     "Updated 2026-12-13 voxel destruction manual: searchable voxel furniture, hunger pacing, day-night lighting and flashlight shadow leak fix.",
     "Updated 2026-12-13 voxel destruction manual: zombie sight, hearing, search states and pooled flow fields.",
-    "Updated 2026-12-13 voxel destruction manual: 2:1 dimetric camera and occluding wall cutaway."
+    "Updated 2026-12-13 voxel destruction manual: 2:1 dimetric camera and occluding wall cutaway.",
+    "Updated 2026-12-13 voxel destruction manual: 2.5cm jointed bodies, wound sizing and measurements."
   ],
   "files": [
     {
@@ -1403,8 +1404,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 29316,
-      "sha256": "c83a5c06da598ec6ab6112c3ab7cc2d0107fcd041a59bb984190e416d8ee81ab"
+      "bytes": 31297,
+      "sha256": "c951864134c5e2b513e193ba33fb3e9f279d4f39fc4eec7544747cc9ab6b352b"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
