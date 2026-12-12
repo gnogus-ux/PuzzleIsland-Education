@@ -1,0 +1,63 @@
+{
+  "date_kst": "2026-12-13",
+  "author": "Claude",
+  "status": "SOURCES_STUDIED_AND_PROTOTYPE_MEASURED_SELF_CHECK_ONLY",
+  "topic": "Fine voxel destruction in Unity: chunk meshing, detached pieces, compound colliders, coarse load solver",
+  "trigger": "User direct instruction 2026-12-13: no manual exists, so study and write the manual while building",
+  "existing_manual_gap": "No manual covered voxel destruction or structural load",
+  "manual": "docs/VOXEL_DESTRUCTION_UNITY.md",
+  "reading_method": "Pages and text files downloaded and read as text. No video watched.",
+  "sources": [
+    {
+      "id": "A",
+      "title": "SED1772 Teardown interview transcript",
+      "url": "https://softwareengineeringdaily.com/wp-content/uploads/2024/12/SED1772-Teardown.txt",
+      "read": "paragraphs on voxels, physics, connectivity, rendering"
+    },
+    {
+      "id": "B",
+      "title": "Meshing in a Minecraft Game",
+      "url": "https://0fps.net/2012/06/30/meshing-in-a-minecraft-game/",
+      "read": "most of the body; part of the introduction and the comments not read"
+    },
+    {
+      "id": "C",
+      "title": "NVIDIA Blast stress solver documentation and header",
+      "url": "https://github.com/NVIDIAGameWorks/Blast/blob/master/docs/api/extensions/ext_stress.rst",
+      "read": "features, tuning, usage; header settings comments; solver source not read"
+    },
+    {
+      "id": "D",
+      "title": "Unity docs: AllocateWritableMeshData, Mesh colliders, Compound colliders, maxDepenetrationVelocity",
+      "url": "https://docs.unity3d.com/6000.6/Documentation/Manual/mesh-colliders-introduction.html",
+      "read": "the four pages"
+    },
+    {
+      "id": "E",
+      "title": "7 Days to Die: How Structural Support Works",
+      "url": "https://playerassist.com/?p=438726",
+      "read": "body; secondary source"
+    },
+    {
+      "id": "F",
+      "title": "This Real-Time Voxel Building Demolition Is So Satisfying",
+      "url": "https://80.lv/articles/this-real-time-voxel-building-demolition-is-so-satisfying/",
+      "read": "body; video not watched"
+    }
+  ],
+  "prototype_environment": "Unity 6000.6.12f1, URP 17.6.0, Burst 2.0.0, Ryzen 5 3600, RTX 3060, Windows player 1280x720, vsync off",
+  "prototype_checks": {
+    "edit_mode_tests": "10/10 passed",
+    "wall_load_ms": 0.1,
+    "house_load_ms": 1.4,
+    "house_worst_frame_ms": 34,
+    "screens_reviewed": true
+  },
+  "not_verified": [
+    "Independent review",
+    "Bending moments",
+    "Break on impact",
+    "Several houses, enemies, long sessions, other PCs",
+    "Cause of the 58 ms and 34 ms frames"
+  ]
+}
