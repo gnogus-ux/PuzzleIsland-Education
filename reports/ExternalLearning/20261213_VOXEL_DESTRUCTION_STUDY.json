@@ -43,21 +43,29 @@
       "title": "This Real-Time Voxel Building Demolition Is So Satisfying",
       "url": "https://80.lv/articles/this-real-time-voxel-building-demolition-is-so-satisfying/",
       "read": "body; video not watched"
+    },
+    {
+      "id": "G",
+      "title": "NVIDIA Blast authoring doc; Unity Collision.impulse and OnCollisionEnter",
+      "url": "https://github.com/NVIDIAGameWorks/Blast/blob/master/docs/api/extensions/ext_authoring.rst",
+      "read": "FractureTool introduction only; two Unity pages"
     }
   ],
   "prototype_environment": "Unity 6000.6.12f1, URP 17.6.0, Burst 2.0.0, Ryzen 5 3600, RTX 3060, Windows player 1280x720, vsync off",
   "prototype_checks": {
-    "edit_mode_tests": "10/10 passed",
+    "edit_mode_tests": "11/11 passed",
     "wall_load_ms": 0.1,
     "house_load_ms": 1.4,
     "house_worst_frame_ms": 34,
-    "screens_reviewed": true
+    "screens_reviewed": true,
+    "house_break_worst_frame_ms": "15-39 over 5 runs",
+    "toppled_wall_broke": "4 of 5 runs"
   },
   "not_verified": [
     "Independent review",
     "Bending moments",
-    "Break on impact",
     "Several houses, enemies, long sessions, other PCs",
-    "Cause of the 58 ms and 34 ms frames"
+    "Cause of the 58 ms and 34 ms frames",
+    "Why a toppled wall sometimes stays whole"
   ]
 }

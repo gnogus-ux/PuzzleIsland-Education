@@ -97,7 +97,8 @@
     "Added Claude batch 2026-12-04 on user direct instruction: game production process manual (explore vs production phases, prototype to beta, MVP, finishing, Roblox notes) from seven YouTube videos (captions read as text via yt-dlp). No transcripts, local paths, project names or ids published.",
     "Added Claude batch 2026-12-04 on user direct instruction: survivors-like game manual (build order, off-screen spawning, auto-aim layers, data tables, crowd performance, feedback, chunk map, Roblox notes) from three YouTube videos (captions read as text via yt-dlp, one partially) and one free blog article. No transcripts, local paths, project names or ids published; courses not reproduced.",
     "Added Claude batch 2026-12-07 on user direct instruction: hands-on Oxygen Not Included play record manual (start flow, duplicant priority table, calorie and stress timeline over about 30 minutes, failure signs). Own play notes only; no screenshots, local paths, project names or ids published.",
-    "Added Claude batch 2026-12-13 on user direct instruction: voxel destruction and structural load manual for Unity from an interview transcript, a meshing article, NVIDIA Blast docs and Unity docs, plus own prototype measurements. No product code, local paths, project names or ids published."
+    "Added Claude batch 2026-12-13 on user direct instruction: voxel destruction and structural load manual for Unity from an interview transcript, a meshing article, NVIDIA Blast docs and Unity docs, plus own prototype measurements. No product code, local paths, project names or ids published.",
+    "Updated 2026-12-13 voxel destruction manual: breaking on impact (accumulated impulse, Voronoi split, staggering, smallest-first culling) with prototype measurements."
   ],
   "files": [
     {
@@ -1397,13 +1398,13 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 9470,
-      "sha256": "7d7a558190803b86f4214d949d1b7e5e0090a28e4c548ebd351fbfd37137cd24"
+      "bytes": 12056,
+      "sha256": "0739102d8932ee4345243d45635da549a36c418febb8a07ccbc6ddf0304961e0"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
-      "bytes": 2597,
-      "sha256": "97d47179cb9b04b5dc849462123da8a9e923f13657ac9f8dcaddb4d2d432fe39"
+      "bytes": 3010,
+      "sha256": "23d75a16d3b58ebc398395d806ee9722ac4a6039ecffa3d70f6556200f64088a"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
