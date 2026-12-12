@@ -49,23 +49,33 @@
       "title": "NVIDIA Blast authoring doc; Unity Collision.impulse and OnCollisionEnter",
       "url": "https://github.com/NVIDIAGameWorks/Blast/blob/master/docs/api/extensions/ext_authoring.rst",
       "read": "FractureTool introduction only; two Unity pages"
+    },
+    {
+      "id": "H",
+      "title": "Unity 6000.6 Character Controller docs",
+      "url": "https://docs.unity3d.com/6000.6/Documentation/Manual/class-CharacterController.html",
+      "read": "latter part of the manual page (details, tuning); four script reference pages"
     }
   ],
   "prototype_environment": "Unity 6000.6.12f1, URP 17.6.0, Burst 2.0.0, Ryzen 5 3600, RTX 3060, Windows player 1280x720, vsync off",
   "prototype_checks": {
-    "edit_mode_tests": "11/11 passed",
+    "edit_mode_tests": "14/14 passed",
     "wall_load_ms": 0.1,
     "house_load_ms": 1.4,
     "house_worst_frame_ms": 34,
     "screens_reviewed": true,
     "house_break_worst_frame_ms": "15-39 over 5 runs",
-    "toppled_wall_broke": "4 of 5 runs"
+    "toppled_wall_broke": "4 of 5 runs",
+    "walkable_house": "4 runs with virtual keyboard and mouse: door, hole and exit passed",
+    "house_collapse_on_player_worst_frame_ms": "15-24 over 4 runs"
   },
   "not_verified": [
     "Independent review",
     "Bending moments",
     "Several houses, enemies, long sessions, other PCs",
     "Cause of the 58 ms and 34 ms frames",
-    "Why a toppled wall sometimes stays whole"
+    "Why a toppled wall sometimes stays whole",
+    "Escaping when pinned under a roof slab",
+    "Hands-on human play"
   ]
 }

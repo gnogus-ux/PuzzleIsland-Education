@@ -1,7 +1,7 @@
 # 잘게 부서지는 복셀과 하중 붕괴 만들기 (Unity)
 
 작성: 2026-12-13 · 작성자: Claude
-상태: **자료 학습 + 시제품 실기.** 벽 하나와 시험용 집 한 채에서 직접 만들어 쟀다. 제작자 자체 확인이며 독립 검수 전이다. 완성 게임에서 검증한 것은 아니다.
+상태: **자료 학습 + 시제품 실기.** 벽 하나와, 캐릭터가 걸어 다니는 집 한 채에서 직접 만들어 쟀다. 제작자 자체 확인이며 독립 검수 전이다. 완성 게임에서 검증한 것은 아니다.
 
 대상: 복셀로 된 벽과 건물을 쏘면 잘게 부서지고, 받치는 곳이 사라지면 무너지는 게임.
 환경: Unity 6000.6.12f1, URP 17.6.0, Burst 2.0.0, Collections 6.6.0.
@@ -15,6 +15,7 @@
 | C | NVIDIA Blast "Stress Solver" 문서와 `NvBlastExtStressSolver.h` | 문서 앞부분(기능·조절·사용법)과 헤더의 설정 설명. 계산 소스는 읽지 않음 |
 | D | Unity 공식 문서 4쪽: `Mesh.AllocateWritableMeshData`, Mesh collider 소개, Compound collider 소개, `Rigidbody.maxDepenetrationVelocity` | 해당 쪽 본문. 첫 번째는 6000.7판, 나머지는 6000.6판 |
 | G | NVIDIA Blast `ext_authoring.rst`, Unity 6000.6 `Collision.impulse`·`OnCollisionEnter` | Blast는 FractureTool 소개 단락만, Unity는 해당 쪽 본문 |
+| H | Unity 6000.6 문서: Character Controller 소개, `CharacterController.Move`·`stepOffset`·`enableOverlapRecovery`, `OnControllerColliderHit` | 소개 쪽은 뒷부분(세부·조정), 나머지는 해당 쪽 본문 |
 | E | Player Assist "7 Days to Die: How Structural Support Works" | 본문. 2차 안내 글이며 공식 문서가 아님 |
 | F | 80 Level "This Real-Time Voxel Building Demolition Is So Satisfying" (2026-09-01) | 본문. 영상은 보지 않음 |
 
@@ -32,6 +33,8 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - `Collision.impulse`는 그 충돌 쌍의 모든 접점에 준 충격의 합이다. (G)
 - 7 Days to Die는 블록마다 무게와 가로 지지력을 두고, 넘으면 무너지게 한다. (E)
 - 오목한 Mesh Collider는 고정 물체나 키네마틱에만 쓸 수 있다. 움직이는 물체에는 여러 충돌체를 묶은 compound collider를 권한다. (D)
+
+- Character Controller는 힘에 반응하지 않고 물체를 저절로 밀지도 않는다. 계단 높이는 2m 사람 기준 0.1~0.4m, 스킨 폭은 반지름의 10%를 넘게 권한다. 겹침 풀기는 고정 물체에만 작동한다. (H)
 
 ## 3. 만드는 순서
 
@@ -71,7 +74,16 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 
 시제품 값은 압축 250kPa, 인장·전단 70kPa다. **실제 벽돌 강도가 아니라 눈에 보이게 무너지도록 정한 게임용 값이다.** 3m 벽의 바닥이 받는 압력은 1800 × 9.81 × 3 ≈ 53kPa이므로, 바닥 단면이 대략 5분의 1로 줄면 무너지기 시작한다. 건물이 높아지면 한계도 다시 정해야 한다.
 
-## 5. 실측
+## 5. 부서지는 집을 걸어 다니기 (위에서 보는 시점)
+
+- **지붕 숨기기:** 지붕 층을 따로 청크 한 층으로 나누면 렌더러만 끄면 된다. 무게와 충돌은 그대로 둔다. 벽 윗면은 지붕에 덮여 면이 빠져 있으므로, 지붕 바로 아래 층의 윗면은 항상 만든다. 안 그러면 벽 속이 뚫려 보인다.
+- **숨긴 지붕과 마우스:** 숨긴 동안 지붕 청크를 Ignore Raycast 레이어로 옮겨 마우스 조준은 통과시키고, 총알 레이는 모든 레이어를 보게 한다.
+- **조준:** 마우스가 바닥을 가리키면 총 높이 평면의 점을, 벽이나 잔해를 가리키면 그 점을 노린다. 총알은 총구가 아니라 가슴에서 쏜다. 총구는 벽을 뚫고 나가 있을 수 있다.
+- **벽에 가린 캐릭터:** 같은 메시를 `ZTest Greater` 단색으로 한 번 더 그린다. 순서는 세상(2000) → 윤곽(2001) → 캐릭터(2002)다. URP Lit 재질은 `renderQueue`만 바꾸면 저장할 때 기본값으로 되돌아갔다. `_QueueOffset`도 함께 정해야 유지됐다.
+- **구멍 크기와 몸 크기:** 반지름 0.7m 폭발을 위아래로 두 번씩 쏜 구멍은 높이가 약 1.6m, 턱이 0.2m였다. 키 1.65m 캡슐은 지나가지 못했다. 캡슐을 1.4m, 계단 높이를 0.4m로 하자 통과했다. 보이는 키는 1.65m 그대로라 머리가 살짝 겹칠 수 있다.
+- **다시 만들 청크는 목록으로 모은다.** 바뀐 곳 전체를 감싼 상자로 고르면, 하중으로 집 양 끝이 함께 부서질 때 집 전체를 다시 만들게 된다.
+
+## 6. 실측
 
 조건: Ryzen 5 3600, RTX 3060, Windows 빌드 실행, 1280×720 창, 수직동기 끔. 횟수를 적지 않은 줄은 한 번 잰 값이다.
 
@@ -85,13 +97,24 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 | 끊긴 집이 떨어져 깨짐(5번) | 2.5~3.0ms | 15~39ms | 0~3장 |
 | 그 뒤 잔해 40개가 자리 잡음(5번) | 2.1~2.4ms | 7.7~13ms | 0장 |
 
+캐릭터가 있는 10m×10m×3m 집(방 셋, 지붕 숨김 포함, 4번 실행):
+
+| 상황 | 평균 | 가장 느린 프레임 | 16.7ms 초과 |
+|---|---|---|---|
+| 3초 연사 | 1.4ms | 13~15ms | 0장 |
+| 구멍 내고 지나가기 | 1.3~1.4ms | 6.0~8.3ms | 0장 |
+| 안에서 사방 벽에 폭발 40번 | 1.9~2.0ms | 13~20ms | 0~1장 |
+| 집이 캐릭터 위로 무너짐 | 1.9~2.2ms | 15~24ms | 0~4장 |
+
+- 청크를 상자로 고를 때는 무너지는 동안 16.7ms를 넘은 프레임이 10장, 가장 느린 것이 36ms였다(1번 실행).
+- 무너진 뒤 밖으로 나오는 동안 약 30ms 프레임이 한 번씩 나왔다. 큰 조각 하나가 깨진 순간으로 보이나 확인하지 않았다.
 - 하중 계산: 벽 약 0.1ms, 집 약 1.4ms(측정 중 최대 3.4ms).
 - 부수기 한 번(지우기·연결 찾기·메시·충돌): 벽 1.3~4ms, 집은 대체로 10ms 이하, 최대 18.5ms.
 - 58ms는 실행 후 첫 파괴에서 나왔다. 첫 사용 준비 비용으로 보이지만 원인을 분석하지는 않았다. 34ms의 원인도 미확인이다.
 - 10m 집 덩어리를 한 번 쪼개는 데 약 15ms였고, 그중 약 10ms가 새 조각의 메시와 충돌 상자 만들기였다(1회 측정).
 - **집 크기에서 무거운 것은 하중 계산이 아니라 부수기 쪽이었다.** 줄인다면 집을 벽 단위 덩어리로 나누거나, 바뀐 곳 주변만 연결을 찾거나, 충돌 굽기를 다른 스레드로 옮기는 것부터 시도한다(제안, 미검증).
 
-## 6. 검수 기준
+## 7. 검수 기준
 
 자동 검사로 확인할 것:
 - 꽉 찬 덩어리의 면 수가 겉넓이와 같고, 모든 삼각형이 바깥을 본다.
@@ -99,13 +122,16 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - 구멍으로 레이가 지나가고, 덩어리를 전부 지워도 오류가 없다.
 - 온전한 벽의 최대 압력이 손 계산(밀도 × 중력 × 높이)과 맞는다.
 - 깨진 조각들의 무게를 더하면 원래 무게와 거의 같다(작은 부스러기만큼만 준다).
+- 온전한 집이 스스로 서고, 여유가 남는다.
+- 문으로는 캐릭터 캡슐이 지나가고 벽으로는 못 지나간다.
+- 지붕을 숨기면 벽 윗면이 막혀 있고, 마우스 레이는 통과하되 총알 레이는 막힌다.
 - 가는 기둥 하나면 무너지고, 넓은 기둥 둘이면 선다.
 
 눈으로 확인할 것: 무너지는 순서가 보이는지, 조각이 튕기거나 바닥을 뚫지 않는지, 공중에 뜬 부분이 없는지.
 
 속도는 편집기가 아니라 빌드에서 잰다. 평균만 보지 말고 가장 느린 프레임과 16.7ms를 넘은 수를 함께 적는다.
 
-## 7. 한계와 미검증
+## 8. 한계와 미검증
 
 - **휘는 힘을 계산하지 않는다.** 한쪽으로 치우친 무게 때문에 넘어가는 것은 옆 이음새 한계로 어림할 뿐이다. 필요하면 Blast처럼 회전력까지 풀어야 한다.
 - 넘어진 벽이 다섯 번 중 한 번은 깨지지 않고 통째로 누웠다. 넘어지는 벽은 밑동이 받쳐 충격이 나뉘기 때문으로 보인다(추론).
@@ -113,6 +139,8 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - 큰 건물이 무너지면 조각 한계 때문에 잔해 양이 실제 부피보다 적다.
 - 떨어진 조각에는 하중을 계산하지 않는다. 조각이 벽 위에 얹혀도 벽은 그 무게를 느끼지 않는다.
 - 큰 조각의 충돌체는 어림이라 창이나 문 같은 구멍이 막힐 수 있다.
+- 무너진 지붕에 눌린 캐릭터가 꼼짝 못 한 경우가 한 번 있었다. 그 상태에서 스스로 빠져나올 수 있는지는 확인하지 못했다.
+- 입력은 가상 키보드·마우스 신호로 시험했다. 사람이 직접 조작한 느낌은 포함하지 않는다.
 - 집 여러 채, 좀비와 함께 돌릴 때, 다른 PC, 장시간 실행은 재지 않았다.
 
 ## 출처
@@ -122,6 +150,7 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - C: https://github.com/NVIDIAGameWorks/Blast/blob/master/docs/api/extensions/ext_stress.rst · https://github.com/NVIDIA-Omniverse/PhysX/blob/main/blast/include/extensions/stress/NvBlastExtStressSolver.h
 - D: https://docs.unity3d.com/ScriptReference/Mesh.AllocateWritableMeshData.html · https://docs.unity3d.com/6000.6/Documentation/Manual/mesh-colliders-introduction.html · https://docs.unity3d.com/6000.6/Documentation/Manual/compound-colliders-introduction.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/Rigidbody-maxDepenetrationVelocity.html
 - G: https://github.com/NVIDIAGameWorks/Blast/blob/master/docs/api/extensions/ext_authoring.rst · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/Collision-impulse.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/MonoBehaviour.OnCollisionEnter.html
+- H: https://docs.unity3d.com/6000.6/Documentation/Manual/class-CharacterController.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/CharacterController-stepOffset.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/CharacterController-enableOverlapRecovery.html
 - E: https://playerassist.com/?p=438726
 - F: https://80.lv/articles/this-real-time-voxel-building-demolition-is-so-satisfying/
 
