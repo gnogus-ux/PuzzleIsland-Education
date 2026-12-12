@@ -22,6 +22,7 @@
 | L | PC Gamer "How survival games get hunger and thirst wrong, and how to fix it" | 본문 대부분. 끝부분은 읽지 않음 |
 | M | Game Developer 블로그 The Long Dark 화면 표시 분석 | 본문 앞부분 약 7000자. 외부 필자의 분석 글 |
 | N | Unity 6000.6 `RenderSettings.ambientMode`·`ambientLight`·`reflectionIntensity` | 해당 쪽 본문 |
+| O | Tom Leonard "Building an AI Sensory System: Examining the Design of Thief" (Game Developer) | 본문. 그림은 보지 않음 |
 | E | Player Assist "7 Days to Die: How Structural Support Works" | 본문. 2차 안내 글이며 공식 문서가 아님 |
 | F | 80 Level "This Real-Time Voxel Building Demolition Is So Satisfying" (2026-09-01) | 본문. 영상은 보지 않음 |
 
@@ -49,6 +50,8 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - 허기는 처음에 너그럽게 두고 나중에 조인다. 끼니를 빠르게 도는 하루에 맞추면 한 번 앉은 자리에서 여러 번 먹게 된다. 배부른 뒤에는 한동안 줄지 않게 하자는 제안도 있다. (L)
 - 살아남는 데 꼭 필요한 상태만 항상 보이고 나머지는 필요할 때 띄운다. 밝고 어두운 배경 모두에서 읽혀야 한다. (M)
 - 주변광은 하늘에서 얻는 방식 말고 한 가지 색으로도 정할 수 있다. (N)
+
+- 감각은 값싼 검사부터 한다: 거리 → 시야각 → 레이. 들킴과 안 들킴 사이의 회색 지대를 넓혀야 숨는 재미가 난다. 놓친 뒤에도 잠깐은 위치를 공짜로 알려 주면 추리하는 것처럼 보인다. 등 뒤의 기척을 느끼는 좁은 범위도 따로 둔다. 감각의 결과는 플레이어가 알아볼 수 있어야 한다. (O)
 
 ## 3. 만드는 순서
 
@@ -121,6 +124,17 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 
 - 32×32 RGBA 그림을 코드로 그려 `Cursor.SetCursor`에 가운데를 기준점으로 넘겼다. 흰 선에 어두운 테두리를 둘러 밝은 벽과 어두운 바닥에서 모두 보이게 한다. 화면 캡처에는 커서가 찍히지 않으므로 운영체제의 현재 커서를 따로 읽어 확인했다.
 
+### 보고 듣고 알아채기
+
+- 상태는 셋이다. 배회 → 수색(소리 난 곳이나 마지막 본 곳으로 감) → 추격. 추격 중에만 플레이어 위치를 쓴다.
+- **시야:** 0.1초마다 거리, 시야각(앞 120도), 레이 순서로 본다. 보이면 의심이 차오르고 가득 차면 쫓는다. 시제품은 3m에서 0.3초, 8m에서 0.8초 걸렸다.
+- 레이의 목표 높이를 선 자세 1.15m, 웅크린 자세 0.65m로 두면 따로 규칙을 만들지 않아도 창턱(0.9m) 아래로 숨는다.
+- **소리:** 걸음·총·폭발·무너지는 잔해가 같은 함수 하나로 '들리는 거리'를 낸다. 사이에 벽이 있으면 그 거리의 60%까지만 들린다. 멀리서 들은 소리일수록 찾아가는 자리를 흐리게 한다.
+- 놓친 뒤 1초는 실제 위치를 계속 따라간다. 이것이 없으면 모퉁이만 돌아도 멍하니 선다.
+- **시야 거리는 화면에 보이는 넓이에 맞춘다.** 처음에는 화면 밖 11m의 좀비가 먼저 알아봤다. 시야를 9m로 줄이고 카메라를 뒤로 뺀 뒤, 화면 밖 좀비의 표시는 가장자리에 띄웠다.
+- 들켰는지는 표시(?, !)와 팔 자세로 보여 준다.
+- **목적지가 여럿이면 거리표도 여럿이다.** 설 수 있는 칸의 지도는 하나를 나눠 쓰고, 거리표는 8장을 돌려쓴다. 가까운 목적지끼리는 합치고, 한 프레임에 두 장까지만 만든다. 집이 막 바뀌었을 때는 잠깐 옛 길로 간다.
+
 ## 7. 물자·허기·밤낮
 
 ### 뒤질 수 있는 가구
@@ -186,6 +200,15 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 | 밤 전투 | 1.6ms | 12ms | 0장 |
 | 다시 시작(집을 새로 지음) | - | 64ms | 2장 |
 
+감각을 넣은 뒤(최종 상태에서 한 번 잰 값):
+
+| 상황 | 평균 | 가장 느린 프레임 | 16.7ms 초과 |
+|---|---|---|---|
+| 14마리가 배회 | 1.0ms | 11ms | 0장 |
+| 104마리가 배회 | 2.3ms | 5.9ms | 0장 |
+| 104마리가 듣는 가운데 8초 연사 | 4.1ms | 18ms | 1950장 중 1장 |
+| 같은 무리 옆 벽에 폭발 24번 | 6.6ms | 24ms | 953장 중 17장 |
+
 - 거리표 다시 만들기: 최대 2.6ms(집이 바뀌지 않으면 더 짧다). 한 번에 10마리 만들기는 13ms 이하였다.
 - 100마리일 때 무엇이 가장 오래 걸리는지는 나눠 재지 않았다.
 
@@ -214,6 +237,8 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - 걸어갈 수 있는 자리에서 모든 가구에 손이 닿는다. 벽 너머 가구는 못 뒤진다.
 - 가구는 총 한 방을 견디고, 폭발을 여러 번 맞으면 못 쓰게 된다.
 - 날짜는 해 뜰 때 바뀌고, 한밤의 밝기는 0이다.
+- 벽 너머는 못 보고 창으로는 본다. 웅크리면 창턱이 가린다. 등 뒤는 코앞만 느낀다.
+- 벽 뒤의 발소리는 안 들리고 총소리는 들린다.
 - 가는 기둥 하나면 무너지고, 넓은 기둥 둘이면 선다.
 
 눈으로 확인할 것: 무너지는 순서가 보이는지, 조각이 튕기거나 바닥을 뚫지 않는지, 공중에 뜬 부분이 없는지.
@@ -233,6 +258,7 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - 길 찾기는 집만 장애물로 본다. 떨어진 큰 잔해가 문을 막으면 좀비가 그 앞에서 걸릴 수 있다. 격자는 40m×40m이고 밖은 장애물 없는 벌판으로 본다.
 - 좀비는 벽을 부수지 못하고, 기어가는 좀비도 선 몸과 같은 길만 쓴다.
 - 무너지는 집 안에 좀비가 많을 때는 재지 않았다.
+- 들키는 속도와 소리 거리는 사람이 해 보고 맞추지 않았다. 소리는 벽이 몇 겹이든 똑같이 60%로 줄고, 열린 문으로 돌아가는 소리는 따지지 않는다.
 - 허기·총알·밤 좀비 수의 균형은 사람이 해 보고 맞추지 않았다. 플레이 시험에서는 캐릭터가 죽지 않게 해 두었다.
 - 총알이 떨어졌을 때 쓸 근접 무기가 없다.
 - 집이 한 채라 물자를 아침마다 다시 채운다. 여러 채가 생기면 없앨 임시 규칙이다.
@@ -252,6 +278,7 @@ Unity 포럼·Steam·Roblox 포럼 글은 검색 결과 요약만 보았으므�
 - L: https://www.pcgamer.com/uk/how-survival-games-get-hunger-and-thirst-wrong-and-how-to-fix-it
 - M: https://gamedeveloper.com/design/long-dark-survival-game-hud-ui
 - N: https://docs.unity3d.com/6000.6/Documentation/ScriptReference/RenderSettings-ambientMode.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/RenderSettings-ambientLight.html · https://docs.unity3d.com/6000.6/Documentation/ScriptReference/RenderSettings-reflectionIntensity.html
+- O: https://www.gamedeveloper.com/programming/building-an-ai-sensory-system-examining-the-design-of-i-thief-the-dark-project-i-
 - E: https://playerassist.com/?p=438726
 - F: https://80.lv/articles/this-real-time-voxel-building-demolition-is-so-satisfying/
 

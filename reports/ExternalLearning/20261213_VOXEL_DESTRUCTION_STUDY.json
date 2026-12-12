@@ -91,11 +91,17 @@
       "title": "Unity 6000.6 RenderSettings ambientMode, ambientLight, reflectionIntensity",
       "url": "https://docs.unity3d.com/6000.6/Documentation/ScriptReference/RenderSettings-ambientMode.html",
       "read": "the three pages"
+    },
+    {
+      "id": "O",
+      "title": "Building an AI Sensory System: Examining the Design of Thief",
+      "url": "https://www.gamedeveloper.com/programming/building-an-ai-sensory-system-examining-the-design-of-i-thief-the-dark-project-i-",
+      "read": "body; figures not viewed"
     }
   ],
   "prototype_environment": "Unity 6000.6.12f1, URP 17.6.0, Burst 2.0.0, Ryzen 5 3600, RTX 3060, Windows player 1280x720, vsync off",
   "prototype_checks": {
-    "edit_mode_tests": "21/21 passed",
+    "edit_mode_tests": "23/23 passed",
     "wall_load_ms": 0.1,
     "house_load_ms": 1.4,
     "house_worst_frame_ms": 34,
@@ -109,7 +115,9 @@
     "zombies_100_crowd_24_blasts": "avg 14.3 ms, worst 35 ms, 36 of 324 frames over 16.7 ms",
     "crosshair": "operating system cursor read back over the running game",
     "survival_loop": "virtual input: searching, eating, bandage, night, morning refill, starvation and restart worked; player kept alive artificially for most of the run",
-    "night_worst_frame_ms": 15.4
+    "night_worst_frame_ms": 15.4,
+    "senses": "virtual input: sneaking from behind unnoticed, walking and running noticed, sight range, flashlight at night, losing and re-finding the player, gunshot attraction",
+    "wandering_104_avg_ms": 2.3
   },
   "not_verified": [
     "Independent review",
@@ -122,6 +130,7 @@
     "Large debris blocking a doorway for zombies",
     "House collapse with many zombies inside",
     "Cost breakdown with 100 zombies",
-    "Hunger, ammo and night difficulty balance with a human player"
+    "Hunger, ammo and night difficulty balance with a human player",
+    "Stealth balance with a human player"
   ]
 }

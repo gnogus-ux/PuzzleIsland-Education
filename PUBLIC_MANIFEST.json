@@ -101,7 +101,8 @@
     "Updated 2026-12-13 voxel destruction manual: breaking on impact (accumulated impulse, Voronoi split, staggering, smallest-first culling) with prototype measurements.",
     "Updated 2026-12-13 voxel destruction manual: walking inside a destructible house (roof hiding, aiming, silhouette, hole size, per-chunk rebuild) with prototype measurements.",
     "Updated 2026-12-13 voxel destruction manual: shared flow field through doors and breached walls, voxel limb severing, crosshair cursor, 100-zombie measurements.",
-    "Updated 2026-12-13 voxel destruction manual: searchable voxel furniture, hunger pacing, day-night lighting and flashlight shadow leak fix."
+    "Updated 2026-12-13 voxel destruction manual: searchable voxel furniture, hunger pacing, day-night lighting and flashlight shadow leak fix.",
+    "Updated 2026-12-13 voxel destruction manual: zombie sight, hearing, search states and pooled flow fields."
   ],
   "files": [
     {
@@ -111,8 +112,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 31397,
-      "sha256": "7469ef284c761c3986bf95ec79fffda5828e9f2ecd45b6f0f9659759486e3b06"
+      "bytes": 31413,
+      "sha256": "f43252fed29c33c118d45290a8300f08c22d6eedc3d88302436cec757651130d"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1401,13 +1402,13 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 25017,
-      "sha256": "4c3182fd6f1567f1fe36f60a87f961730ce42d96d9cb21cadd173acf3886d9a6"
+      "bytes": 27931,
+      "sha256": "171485f26a64701b760bb6150cb1ee428b3cf00eccdc8d61b61a0885b7bba3b5"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
-      "bytes": 5588,
-      "sha256": "fdcbd04963f42f62d84478f6318857d42849605a73c3c28de41eee2a3643f8a6"
+      "bytes": 6134,
+      "sha256": "0d10600ec8885d1ae2e0f50397b7365694779084e4147354b72176f0c199eecc"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
