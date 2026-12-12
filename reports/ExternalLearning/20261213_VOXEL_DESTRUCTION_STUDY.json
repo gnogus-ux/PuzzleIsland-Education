@@ -73,11 +73,29 @@
       "title": "howtorts: Basic Flow Fields",
       "url": "https://howtorts.github.io/2014/01/04/basic-flow-fields.html",
       "read": "body"
+    },
+    {
+      "id": "L",
+      "title": "PC Gamer: How survival games get hunger and thirst wrong",
+      "url": "https://www.pcgamer.com/uk/how-survival-games-get-hunger-and-thirst-wrong-and-how-to-fix-it",
+      "read": "most of the body; the ending not read"
+    },
+    {
+      "id": "M",
+      "title": "Game Developer blog: The Long Dark HUD analysis",
+      "url": "https://gamedeveloper.com/design/long-dark-survival-game-hud-ui",
+      "read": "about the first 7000 characters"
+    },
+    {
+      "id": "N",
+      "title": "Unity 6000.6 RenderSettings ambientMode, ambientLight, reflectionIntensity",
+      "url": "https://docs.unity3d.com/6000.6/Documentation/ScriptReference/RenderSettings-ambientMode.html",
+      "read": "the three pages"
     }
   ],
   "prototype_environment": "Unity 6000.6.12f1, URP 17.6.0, Burst 2.0.0, Ryzen 5 3600, RTX 3060, Windows player 1280x720, vsync off",
   "prototype_checks": {
-    "edit_mode_tests": "18/18 passed",
+    "edit_mode_tests": "21/21 passed",
     "wall_load_ms": 0.1,
     "house_load_ms": 1.4,
     "house_worst_frame_ms": 34,
@@ -89,7 +107,9 @@
     "zombie_paths": "one final run with virtual input: around through the door, then through a breached wall",
     "zombies_100_crowd_avg_ms": 11.4,
     "zombies_100_crowd_24_blasts": "avg 14.3 ms, worst 35 ms, 36 of 324 frames over 16.7 ms",
-    "crosshair": "operating system cursor read back over the running game"
+    "crosshair": "operating system cursor read back over the running game",
+    "survival_loop": "virtual input: searching, eating, bandage, night, morning refill, starvation and restart worked; player kept alive artificially for most of the run",
+    "night_worst_frame_ms": 15.4
   },
   "not_verified": [
     "Independent review",
@@ -101,6 +121,7 @@
     "Hands-on human play",
     "Large debris blocking a doorway for zombies",
     "House collapse with many zombies inside",
-    "Cost breakdown with 100 zombies"
+    "Cost breakdown with 100 zombies",
+    "Hunger, ammo and night difficulty balance with a human player"
   ]
 }
