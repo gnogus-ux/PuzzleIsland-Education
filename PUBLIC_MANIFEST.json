@@ -125,7 +125,8 @@
     "Updated 2026-12-13 voxel destruction manual: seeded loot.",
     "Updated 2026-12-13 voxel destruction manual: game screens.",
     "Updated 2026-12-13 voxel destruction manual: resizable window.",
-    "Updated 2026-12-13 voxel destruction manual: text size option."
+    "Updated 2026-12-13 voxel destruction manual: text size option.",
+    "Updated 2026-12-13 voxel destruction manual: quick slots and inventory."
   ],
   "files": [
     {
@@ -1425,8 +1426,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 69308,
-      "sha256": "2550db5082f6b06343540d89b94bb90908c3c0eb8d5321b22f50345422bc3e19"
+      "bytes": 70630,
+      "sha256": "33cd4fa534d824a95fffbee70a83b133a79f32b0a685b13182ee43801c3e0a0a"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
