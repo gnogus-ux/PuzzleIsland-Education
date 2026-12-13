@@ -116,7 +116,8 @@
     "Updated 2026-12-13 voxel destruction manual: growing crops on the game clock, fences that zombies break, and trampling.",
     "Updated 2026-12-13 voxel destruction manual: drivable cars that crush the voxels they pass through.",
     "Updated 2026-12-13 voxel destruction manual: house exteriors from street observation, roof load, signs, and a gas station.",
-    "Updated 2026-12-13 voxel destruction manual: measured rendering settings at three resolutions and frame limiting."
+    "Updated 2026-12-13 voxel destruction manual: measured rendering settings at three resolutions and frame limiting.",
+    "Updated 2026-12-13 voxel destruction manual: notes on an in-game options screen."
   ],
   "files": [
     {
@@ -1416,8 +1417,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 62035,
-      "sha256": "d042af07b6009734ce556c9662effe41ae79c7ac472feaba65363ab7178f5956"
+      "bytes": 62640,
+      "sha256": "13f7def6f1ffed4a6eb5e990862117f06f8131a763da89052268450326eeae3f"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
