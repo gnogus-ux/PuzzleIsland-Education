@@ -131,7 +131,8 @@
     "Updated 2026-12-13 voxel destruction manual: trimming unused code.",
     "Updated 2026-12-13 voxel destruction manual: weather, seasons and day length.",
     "Updated 2026-12-13 voxel destruction manual: sleep pace.",
-    "Updated 2026-12-13 voxel destruction manual: energy and fatigue."
+    "Updated 2026-12-13 voxel destruction manual: energy and fatigue.",
+    "Updated 2026-12-13 voxel destruction manual: title screen and difficulty."
   ],
   "files": [
     {
@@ -1431,8 +1432,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 77060,
-      "sha256": "1f3978ea7137b43e64ca694ca2fa7e3911c44299aae926df0ba5792be16dc1a2"
+      "bytes": 78451,
+      "sha256": "b46ba82e5eb5ef70125ecd4c6221ce4301cd08a8bdf22e1b469713c1ecc3f390"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
