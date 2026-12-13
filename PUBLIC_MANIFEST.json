@@ -130,7 +130,8 @@
     "Updated 2026-12-13 voxel destruction manual: zombie breeds and horde.",
     "Updated 2026-12-13 voxel destruction manual: trimming unused code.",
     "Updated 2026-12-13 voxel destruction manual: weather, seasons and day length.",
-    "Updated 2026-12-13 voxel destruction manual: sleep pace."
+    "Updated 2026-12-13 voxel destruction manual: sleep pace.",
+    "Updated 2026-12-13 voxel destruction manual: energy and fatigue."
   ],
   "files": [
     {
@@ -1430,8 +1431,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 76029,
-      "sha256": "e946aeb9c1bf7eef3efecd69ebff79b1575eaddcf0b7bd9954d1b5d9c91a9133"
+      "bytes": 77060,
+      "sha256": "1f3978ea7137b43e64ca694ca2fa7e3911c44299aae926df0ba5792be16dc1a2"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
