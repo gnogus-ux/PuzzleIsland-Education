@@ -105,7 +105,8 @@
     "Updated 2026-12-13 voxel destruction manual: zombie sight, hearing, search states and pooled flow fields.",
     "Updated 2026-12-13 voxel destruction manual: 2:1 dimetric camera and occluding wall cutaway.",
     "Updated 2026-12-13 voxel destruction manual: 2.5cm jointed bodies, wound sizing and measurements.",
-    "Updated 2026-12-13 voxel destruction manual: doors, planks, melee weapons and packed crowd cost."
+    "Updated 2026-12-13 voxel destruction manual: doors, planks, melee weapons and packed crowd cost.",
+    "Updated 2026-12-13 voxel destruction manual: multi-house town, window vaulting, carry weight and pause menu."
   ],
   "files": [
     {
@@ -1405,8 +1406,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 33777,
-      "sha256": "3c4a72ad9059e49256ad107877ea8a6c9a52b7553b588acb2ecd98bca4a0bc4b"
+      "bytes": 36712,
+      "sha256": "84566cc4efdce123c3849158026fa6dc67fc7839dab440434ce1d353fdf3c1e5"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
