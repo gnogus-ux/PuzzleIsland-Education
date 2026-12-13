@@ -112,7 +112,8 @@
     "Updated 2026-12-13 voxel destruction manual: reading and writing .vox files, shader mottling and same-colour face merging.",
     "Updated 2026-12-13 voxel destruction manual: waist, wrist and ankle joints, eight-key pose tables, foot grounding and an in-game pose editor.",
     "Updated 2026-12-13 voxel destruction manual: boarding wall holes, sleeping by speeding time up, and saving a destroyed town safely.",
-    "Updated 2026-12-13 voxel destruction manual: streaming a larger town around the player, uneven ground, and computing paths off the main thread."
+    "Updated 2026-12-13 voxel destruction manual: streaming a larger town around the player, uneven ground, and computing paths off the main thread.",
+    "Updated 2026-12-13 voxel destruction manual: growing crops on the game clock, fences that zombies break, and trampling."
   ],
   "files": [
     {
@@ -1412,8 +1413,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 53069,
-      "sha256": "205ca175c2c40657528e15ef35dd03925611a1a357b1ae6221b40d549dca9c46"
+      "bytes": 55401,
+      "sha256": "1b23258fb3c961ac21cda239f0ee758c768cbc039215e9304234da71a6639db5"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
