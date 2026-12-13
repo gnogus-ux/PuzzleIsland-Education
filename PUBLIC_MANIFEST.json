@@ -114,7 +114,8 @@
     "Updated 2026-12-13 voxel destruction manual: boarding wall holes, sleeping by speeding time up, and saving a destroyed town safely.",
     "Updated 2026-12-13 voxel destruction manual: streaming a larger town around the player, uneven ground, and computing paths off the main thread.",
     "Updated 2026-12-13 voxel destruction manual: growing crops on the game clock, fences that zombies break, and trampling.",
-    "Updated 2026-12-13 voxel destruction manual: drivable cars that crush the voxels they pass through."
+    "Updated 2026-12-13 voxel destruction manual: drivable cars that crush the voxels they pass through.",
+    "Updated 2026-12-13 voxel destruction manual: house exteriors from street observation, roof load, signs, and a gas station."
   ],
   "files": [
     {
@@ -1414,8 +1415,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 57944,
-      "sha256": "79cf2b4927a408dd23dc02d0a05e47a83b1c4e90e58e436a64a79b5395d4c164"
+      "bytes": 60475,
+      "sha256": "61c100cb9a5526307f0863d68d13832a1a0087eb73bd19b6d768bfda0c150417"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
