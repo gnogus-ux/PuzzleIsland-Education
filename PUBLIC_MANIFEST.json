@@ -118,7 +118,8 @@
     "Updated 2026-12-13 voxel destruction manual: house exteriors from street observation, roof load, signs, and a gas station.",
     "Updated 2026-12-13 voxel destruction manual: measured rendering settings at three resolutions and frame limiting.",
     "Updated 2026-12-13 voxel destruction manual: notes on an in-game options screen.",
-    "Updated 2026-12-13 voxel destruction manual: rebindable keys."
+    "Updated 2026-12-13 voxel destruction manual: rebindable keys.",
+    "Updated 2026-12-13 voxel destruction manual: sound effects."
   ],
   "files": [
     {
@@ -1418,8 +1419,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 63234,
-      "sha256": "84734e7a9e1da97710597eaa00146f4e5bd295459a3b451018659d7ec18764cf"
+      "bytes": 64252,
+      "sha256": "c198020e78cd818d5bb57aab86a7653a0e984556cbb55284f10aecaca04e11b4"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
