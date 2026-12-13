@@ -120,7 +120,8 @@
     "Updated 2026-12-13 voxel destruction manual: notes on an in-game options screen.",
     "Updated 2026-12-13 voxel destruction manual: rebindable keys.",
     "Updated 2026-12-13 voxel destruction manual: sound effects.",
-    "Updated 2026-12-13 voxel destruction manual: surface footsteps."
+    "Updated 2026-12-13 voxel destruction manual: surface footsteps.",
+    "Updated 2026-12-13 voxel destruction manual: items and crafting."
   ],
   "files": [
     {
@@ -1420,8 +1421,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 64740,
-      "sha256": "718821bb38bac262a50218e64b5a3fd32d97719e59a29ed19545c499ba52c8a5"
+      "bytes": 65980,
+      "sha256": "b0ccd2591c6df1a45a5be3da7c1a35bd31f39a08ed9a516484c5d8a29ecd6cb6"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
