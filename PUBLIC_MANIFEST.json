@@ -117,7 +117,8 @@
     "Updated 2026-12-13 voxel destruction manual: drivable cars that crush the voxels they pass through.",
     "Updated 2026-12-13 voxel destruction manual: house exteriors from street observation, roof load, signs, and a gas station.",
     "Updated 2026-12-13 voxel destruction manual: measured rendering settings at three resolutions and frame limiting.",
-    "Updated 2026-12-13 voxel destruction manual: notes on an in-game options screen."
+    "Updated 2026-12-13 voxel destruction manual: notes on an in-game options screen.",
+    "Updated 2026-12-13 voxel destruction manual: rebindable keys."
   ],
   "files": [
     {
@@ -1417,8 +1418,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 62640,
-      "sha256": "13f7def6f1ffed4a6eb5e990862117f06f8131a763da89052268450326eeae3f"
+      "bytes": 63234,
+      "sha256": "84734e7a9e1da97710597eaa00146f4e5bd295459a3b451018659d7ec18764cf"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
