@@ -108,7 +108,8 @@
     "Updated 2026-12-13 voxel destruction manual: doors, planks, melee weapons and packed crowd cost.",
     "Updated 2026-12-13 voxel destruction manual: multi-house town, window vaulting, carry weight and pause menu.",
     "Updated 2026-12-13 voxel destruction manual: injuries, bleeding and infection; corrected firing frame times.",
-    "Updated 2026-12-13 voxel destruction manual: two voxel sizes in one body and measured face merging."
+    "Updated 2026-12-13 voxel destruction manual: two voxel sizes in one body and measured face merging.",
+    "Updated 2026-12-13 voxel destruction manual: reading and writing .vox files, shader mottling and same-colour face merging."
   ],
   "files": [
     {
@@ -1408,8 +1409,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 40631,
-      "sha256": "cf77693c9bcd74ab127f7ad555f49543c048c6c852f60519cf642001e5660095"
+      "bytes": 43298,
+      "sha256": "3a4e9161a239fcc67fa74c282ec4d29a7f12547d315f473d9d25b36fd5e9abcb"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
