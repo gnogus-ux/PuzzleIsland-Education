@@ -122,7 +122,8 @@
     "Updated 2026-12-13 voxel destruction manual: sound effects.",
     "Updated 2026-12-13 voxel destruction manual: surface footsteps.",
     "Updated 2026-12-13 voxel destruction manual: items and crafting.",
-    "Updated 2026-12-13 voxel destruction manual: seeded loot."
+    "Updated 2026-12-13 voxel destruction manual: seeded loot.",
+    "Updated 2026-12-13 voxel destruction manual: game screens."
   ],
   "files": [
     {
@@ -1422,8 +1423,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 67022,
-      "sha256": "15c7c099a3b44cbfd3aa3e1ac7bdbca3a1e235560e53a6816cf3edd77f270e0a"
+      "bytes": 68209,
+      "sha256": "3104be14717dd0b8cd8ccdf6448926d1f1d6cde833cd591c99824b43f8febcb2"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
