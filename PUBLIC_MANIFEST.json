@@ -129,7 +129,8 @@
     "Updated 2026-12-13 voxel destruction manual: quick slots and inventory.",
     "Updated 2026-12-13 voxel destruction manual: zombie breeds and horde.",
     "Updated 2026-12-13 voxel destruction manual: trimming unused code.",
-    "Updated 2026-12-13 voxel destruction manual: weather, seasons and day length."
+    "Updated 2026-12-13 voxel destruction manual: weather, seasons and day length.",
+    "Updated 2026-12-13 voxel destruction manual: sleep pace."
   ],
   "files": [
     {
@@ -1429,8 +1430,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 75807,
-      "sha256": "b9f24c9d1cb0f3be773b1d4538b9c21251a7942762ea6462774434302f9983eb"
+      "bytes": 76029,
+      "sha256": "e946aeb9c1bf7eef3efecd69ebff79b1575eaddcf0b7bd9954d1b5d9c91a9133"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
