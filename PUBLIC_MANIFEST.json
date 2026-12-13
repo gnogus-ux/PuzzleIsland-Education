@@ -110,7 +110,8 @@
     "Updated 2026-12-13 voxel destruction manual: injuries, bleeding and infection; corrected firing frame times.",
     "Updated 2026-12-13 voxel destruction manual: two voxel sizes in one body and measured face merging.",
     "Updated 2026-12-13 voxel destruction manual: reading and writing .vox files, shader mottling and same-colour face merging.",
-    "Updated 2026-12-13 voxel destruction manual: waist, wrist and ankle joints, eight-key pose tables, foot grounding and an in-game pose editor."
+    "Updated 2026-12-13 voxel destruction manual: waist, wrist and ankle joints, eight-key pose tables, foot grounding and an in-game pose editor.",
+    "Updated 2026-12-13 voxel destruction manual: boarding wall holes, sleeping by speeding time up, and saving a destroyed town safely."
   ],
   "files": [
     {
@@ -1410,8 +1411,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 46906,
-      "sha256": "12f48a483389cd8112087a0e2909fc6a19c3f8c0174e10a05b1f0f52ba0672e3"
+      "bytes": 49491,
+      "sha256": "05e50f5c54759ed124fd707f53c1dfaca489c8fe88e42c918671cdf37b9193f2"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
