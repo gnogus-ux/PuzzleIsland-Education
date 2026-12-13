@@ -127,7 +127,8 @@
     "Updated 2026-12-13 voxel destruction manual: resizable window.",
     "Updated 2026-12-13 voxel destruction manual: text size option.",
     "Updated 2026-12-13 voxel destruction manual: quick slots and inventory.",
-    "Updated 2026-12-13 voxel destruction manual: zombie breeds and horde."
+    "Updated 2026-12-13 voxel destruction manual: zombie breeds and horde.",
+    "Updated 2026-12-13 voxel destruction manual: trimming unused code."
   ],
   "files": [
     {
@@ -1427,8 +1428,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 72860,
-      "sha256": "4ac9b4d6df4de83e3f861856f8ddc7e8c94024020891b3f72c32a7251d59fe82"
+      "bytes": 73901,
+      "sha256": "5ee724eca543b82f574931b9a5cd40badbd7506fd980ff678959bbc213a20431"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
