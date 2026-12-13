@@ -106,7 +106,8 @@
     "Updated 2026-12-13 voxel destruction manual: 2:1 dimetric camera and occluding wall cutaway.",
     "Updated 2026-12-13 voxel destruction manual: 2.5cm jointed bodies, wound sizing and measurements.",
     "Updated 2026-12-13 voxel destruction manual: doors, planks, melee weapons and packed crowd cost.",
-    "Updated 2026-12-13 voxel destruction manual: multi-house town, window vaulting, carry weight and pause menu."
+    "Updated 2026-12-13 voxel destruction manual: multi-house town, window vaulting, carry weight and pause menu.",
+    "Updated 2026-12-13 voxel destruction manual: injuries, bleeding and infection; corrected firing frame times."
   ],
   "files": [
     {
@@ -1406,8 +1407,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 36712,
-      "sha256": "84566cc4efdce123c3849158026fa6dc67fc7839dab440434ce1d353fdf3c1e5"
+      "bytes": 38453,
+      "sha256": "ad37db0ac7efe749428d5c2ee1a799ed951971b54f9ba3a334c032ea719f5e7d"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
