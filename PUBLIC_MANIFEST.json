@@ -140,7 +140,8 @@
     "Updated 2026-12-14 voxel destruction manual: zombie rules for temperature, darkness and habits.",
     "Updated 2026-12-14 voxel destruction manual: showing darkness on screen.",
     "Updated 2026-12-14 voxel destruction manual: body-shape variants without new models.",
-    "Added a Korean Photoshop Smart Sharpen Motion Blur guide and a three-source learning record; updated the education index and recorded the verified Photoshop 27.8 UI plus a canceled limited preview. No user photos or local paths published."
+    "Added a Korean Photoshop Smart Sharpen Motion Blur guide and a three-source learning record; updated the education index and recorded the verified Photoshop 27.8 UI plus a canceled limited preview. No user photos or local paths published.",
+    "Updated 2026-12-14 Photoshop study record after reviewing all 88 folder thumbnails and two 100% shortlist views; no consistent directional blur or corrected output was found. No personal paths or photos published."
   ],
   "files": [
     {
@@ -1455,8 +1456,8 @@
     },
     {
       "path": "reports/ExternalLearning/20261214_PHOTOSHOP_MOTION_BLUR_STUDY.json",
-      "bytes": 4039,
-      "sha256": "0a6b362ba9ca9af958ee0581f9abb85a9b765820fb411d3e8589c7ede8aa7923"
+      "bytes": 4504,
+      "sha256": "dff32970271481e5b2bb63b7361af891d7a2e6df8cd5cdb650f77fcf5203d0e4"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
@@ -1751,7 +1752,7 @@
   "photoshop_motion_blur_study_20261214": {
     "manual": "docs/PHOTOSHOP_MOTION_BLUR_REDUCTION.md",
     "study": "reports/ExternalLearning/20261214_PHOTOSHOP_MOTION_BLUR_STUDY.json",
-    "scope": "Three distinct resources read; Photoshop 2026 27.8.0.13 Smart Sharpen UI verified. One restrained 100% preview was canceled because no clear natural improvement was visible; no photo output was saved.",
+    "scope": "Three distinct resources read; Photoshop 2026 27.8.0.13 Smart Sharpen UI verified. One restrained 100% preview was canceled; all 88 folder thumbnails and two 100% shortlist inspections found no clear natural correction. No photo output was saved.",
     "relative_tracked_link_occurrences_checked": 2,
     "private_photo_or_local_path_published": false,
     "prior_manifest_entries_preserved": true

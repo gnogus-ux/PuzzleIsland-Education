@@ -1,7 +1,7 @@
 {
   "date_kst": "2026-12-14",
   "author": "Codex",
-  "status": "SOURCES_STUDIED_AND_LIMITED_PHOTOSHOP_UI_PREVIEW_REVIEWED",
+  "status": "SOURCES_STUDIED_PHOTOSHOP_UI_PREVIEW_AND_FOLDER_SCREENING_COMPLETE",
   "topic": "Photoshop Smart Sharpen Motion Blur for cautious local photo evaluation",
   "trigger": "User explicitly requested a reusable motion-blur manual; the existing shared education index had no Photoshop motion-blur reduction guide.",
   "existing_manual_gap": "The library covered photo-derived texture and 3D reconstruction but did not describe Photoshop Smart Sharpen Motion Blur, its constraints, or a version-checked evaluation workflow.",
@@ -41,10 +41,15 @@
     "cloud_or_paid_features": "No Select Subject, AI Sharpen/Topaz, generative feature, upload, credit feature, or account flow was used."
   },
   "not_verified": [
-    "Whether another photo in the user’s completed folder has mild, consistent directional motion blur.",
-    "Effectiveness on a broad photo set, print output, other Photoshop versions, or severe/variable blur.",
-    "A successful corrected output from the inspected sample.",
+    "Images outside the reviewed 88-item folder.",
+    "Effectiveness on other Photoshop versions, print output, severe blur, or spatially varying blur.",
+    "A successful corrected photo output; the Smart Sharpen preview was canceled.",
     "Independent review of the manual."
   ],
-  "privacy": "No personal photo, local file path, user identifier, or private project state is included."
+  "privacy": "No personal photo, local file path, user identifier, or private project state is included.",
+  "folder_review": {
+    "coverage": "All 88 thumbnail entries (indices 0–87) were reviewed in four overlapping icon-view ranges.",
+    "shortlist": "Two comparatively soft-looking entries were checked at 100%. The group image showed already smoothed/painterly texture; the close portrait was soft but showed no consistent directional trail.",
+    "decision": "No additional image showed convincing single-direction camera shake. No additional sharpening attempt or photo export was made."
+  }
 }
