@@ -135,7 +135,8 @@
     "Updated 2026-12-13 voxel destruction manual: title screen and difficulty.",
     "Updated 2026-12-14 voxel destruction manual: bringing a house down on zombies.",
     "Updated 2026-12-14 voxel destruction manual: car horn lure and debris on vehicles.",
-    "Updated 2026-12-14 voxel destruction manual: posts, progressive collapse and frame spikes."
+    "Updated 2026-12-14 voxel destruction manual: posts, progressive collapse and frame spikes.",
+    "Updated 2026-12-14 voxel destruction manual: first-use glyph hitches and how they were found."
   ],
   "files": [
     {
@@ -1435,8 +1436,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 83821,
-      "sha256": "e22b69b0b8435f2d58ac711272757e4ca5aa20857f921ab495bf2ffe622454c5"
+      "bytes": 85382,
+      "sha256": "fc8a456f6ee109956409126b11f582cc4b7cf05cee88663ded5fba8acc62faf6"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
