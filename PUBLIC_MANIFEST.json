@@ -137,7 +137,8 @@
     "Updated 2026-12-14 voxel destruction manual: car horn lure and debris on vehicles.",
     "Updated 2026-12-14 voxel destruction manual: posts, progressive collapse and frame spikes.",
     "Updated 2026-12-14 voxel destruction manual: first-use glyph hitches and how they were found.",
-    "Updated 2026-12-14 voxel destruction manual: zombie rules for temperature, darkness and habits."
+    "Updated 2026-12-14 voxel destruction manual: zombie rules for temperature, darkness and habits.",
+    "Updated 2026-12-14 voxel destruction manual: showing darkness on screen."
   ],
   "files": [
     {
@@ -1437,8 +1438,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 87792,
-      "sha256": "33d1d8bf101264fcd5a5375abd11238e1ad0fe33f25f7fd59b15f212fcbf75e6"
+      "bytes": 88139,
+      "sha256": "d6d65ad67695016ccde676292c2ca6f066bd3b7018376fa925f3f797fafe2d98"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
