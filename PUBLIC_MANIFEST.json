@@ -153,7 +153,8 @@
     "Updated 2026-12-14 voxel destruction manual: six distinct house floor plans.",
     "Updated 2026-12-14 voxel destruction manual: wall rim painted in the outer colour.",
     "Updated 2026-12-14 voxel destruction manual: window panes, curtains, locks and broken glass.",
-    "Updated 2026-12-14 voxel destruction manual: in-game furniture editor, swinging doors and drawers."
+    "Updated 2026-12-14 voxel destruction manual: in-game furniture editor, swinging doors and drawers.",
+    "Updated 2026-12-14 voxel destruction manual: wall, door and window editing, .vox furniture."
   ],
   "files": [
     {
@@ -1453,8 +1454,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 101874,
-      "sha256": "1c3a1e0bcd8d229e86fcb1cedbeefa761bc113a52c87830b83ebf3b4eb94f15a"
+      "bytes": 102344,
+      "sha256": "2be3191bf133a95f2ac67fc5626b3b206a63f5940a627abccbb0f2d0d6588b83"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
