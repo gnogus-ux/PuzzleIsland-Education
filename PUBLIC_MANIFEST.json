@@ -155,7 +155,8 @@
     "Updated 2026-12-14 voxel destruction manual: window panes, curtains, locks and broken glass.",
     "Updated 2026-12-14 voxel destruction manual: in-game furniture editor, swinging doors and drawers.",
     "Updated 2026-12-14 voxel destruction manual: wall, door and window editing, .vox furniture.",
-    "Updated 2026-12-14 voxel destruction manual: multi-storey buildings, stairs, per-storey cutaway, zombies using stairs."
+    "Updated 2026-12-14 voxel destruction manual: multi-storey buildings, stairs, per-storey cutaway, zombies using stairs.",
+    "Updated 2026-12-14 voxel destruction manual: five-storey apartment estate, switchback stairs, reinforced-concrete strength."
   ],
   "files": [
     {
@@ -1455,8 +1456,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 103434,
-      "sha256": "c3e49c14525c9d7d0e1511b464005784a4726cceebe87bcfa336c0e397baf98a"
+      "bytes": 104599,
+      "sha256": "0f1dd4cc9b81d3830b4fa04f4c11772d23f318c44b6efb984ad2e25d9c817738"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
