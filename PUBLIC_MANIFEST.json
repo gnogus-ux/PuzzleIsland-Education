@@ -160,6 +160,7 @@
     "Updated 2026-12-14 voxel destruction manual: crop kinds, craftable farm tools, tilling new plots.",
     "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces.",
     "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces.",
+    "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces.",
     "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces."
   ],
   "files": [
@@ -1460,8 +1461,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 105858,
-      "sha256": "d7001131e6c9fdd146f6dae29dff7cc1dc9963ef576cd2d1aa57a306fe8e711c"
+      "bytes": 106255,
+      "sha256": "58dfae5c5ee5c2896b7533cf8566dfb442fcbb80965113f96c205cd4b9a2536f"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
