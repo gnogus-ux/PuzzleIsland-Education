@@ -138,7 +138,8 @@
     "Updated 2026-12-14 voxel destruction manual: posts, progressive collapse and frame spikes.",
     "Updated 2026-12-14 voxel destruction manual: first-use glyph hitches and how they were found.",
     "Updated 2026-12-14 voxel destruction manual: zombie rules for temperature, darkness and habits.",
-    "Updated 2026-12-14 voxel destruction manual: showing darkness on screen."
+    "Updated 2026-12-14 voxel destruction manual: showing darkness on screen.",
+    "Updated 2026-12-14 voxel destruction manual: body-shape variants without new models."
   ],
   "files": [
     {
@@ -1438,8 +1439,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 88139,
-      "sha256": "d6d65ad67695016ccde676292c2ca6f066bd3b7018376fa925f3f797fafe2d98"
+      "bytes": 89633,
+      "sha256": "645271a91364093596737077ececd9eed10b09dbccd359d571f5ce7e1e9d75e8"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
