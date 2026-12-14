@@ -1,0 +1,50 @@
+{
+  "date_kst": "2026-12-14",
+  "author": "Codex",
+  "status": "SOURCES_STUDIED_AND_LIMITED_PHOTOSHOP_UI_PREVIEW_REVIEWED",
+  "topic": "Photoshop Smart Sharpen Motion Blur for cautious local photo evaluation",
+  "trigger": "User explicitly requested a reusable motion-blur manual; the existing shared education index had no Photoshop motion-blur reduction guide.",
+  "existing_manual_gap": "The library covered photo-derived texture and 3D reconstruction but did not describe Photoshop Smart Sharpen Motion Blur, its constraints, or a version-checked evaluation workflow.",
+  "manual": "docs/PHOTOSHOP_MOTION_BLUR_REDUCTION.md",
+  "reading_method": "Read the linked page sections and cross-checked the claims against the other two resources. No original videos, source assets, or user photos were published.",
+  "sources": [
+    {
+      "id": "A",
+      "title": "Adobe Photoshop: Sharpen controls with Smart Sharpen",
+      "url": "https://helpx.adobe.com/photoshop/desktop/effects-filters/smart-filters/sharpen-controls-with-smart-sharpen.html",
+      "read": "Smart Sharpen controls section (page lines 1882–1907): Smart Object workflow, 100% inspection, Filter > Sharpen > Smart Sharpen, Amount, Radius, Reduce Noise, and Remove methods; page updated 2026-02-23."
+    },
+    {
+      "id": "B",
+      "title": "Cambridge in Colour: Sharpening Using an Unsharp Mask",
+      "url": "https://cdn.cambridgeincolour.com/tutorials/unsharp-mask.htm",
+      "read": "Relevant article body, lines 48–149: edge-contrast/acutance, Amount, Radius, Threshold, noise/color effects and halo risks."
+    },
+    {
+      "id": "C",
+      "title": "MIT Computational Photography: Neighborhood operations and convolution",
+      "url": "https://people.csail.mit.edu/fredo/comp-photo-book/03-basic-image-processing-and-isp-06-neighborhood-operations-and-convolution.html",
+      "read": "Selected sections, lines 41–67 and 156–184: motion blur as a spatial imaging process, inversion/recoverability limits, spatially varying camera rotation, and sharpening/noise tradeoffs."
+    }
+  ],
+  "cross_checks_and_corrections": [
+    "Sharpening increases local edge contrast; it does not recreate information that the capture did not retain.",
+    "Adobe’s Remove: Motion Blur option is a method to evaluate only when the visible blur has a plausible, consistent direction; mixed directions or spatially varying blur can defeat a single global setting.",
+    "Higher Amount or Radius can create halos, edge overshoot, color/noise emphasis, or synthetic texture. Numeric values are image-dependent, not presets.",
+    "The Adobe page documents UI controls, not a guarantee for recovery of a particular photo; the MIT source explains the inverse problem but does not validate Adobe output."
+  ],
+  "photoshop_observation": {
+    "version": "Adobe Photoshop 2026 27.8.0.13 (executable 27.8)",
+    "observed_ui": "Filter > Sharpen > Smart Sharpen; Remove: Motion Blur; Amount, Radius, Reduce Noise and angle controls were visible.",
+    "limited_preview": "At 100% view, one restrained trial used Amount 100%, Radius 0.8 px, Reduce Noise 0%, angle 0°. The sample already showed strongly smoothed/painterly texture; toggling preview did not show a clear natural detail recovery. The dialog was canceled.",
+    "result": "No filter was committed; no image export was saved. This was a limited UI preview, not successful deblurring or a complete folder review.",
+    "cloud_or_paid_features": "No Select Subject, AI Sharpen/Topaz, generative feature, upload, credit feature, or account flow was used."
+  },
+  "not_verified": [
+    "Whether another photo in the user’s completed folder has mild, consistent directional motion blur.",
+    "Effectiveness on a broad photo set, print output, other Photoshop versions, or severe/variable blur.",
+    "A successful corrected output from the inspected sample.",
+    "Independent review of the manual."
+  ],
+  "privacy": "No personal photo, local file path, user identifier, or private project state is included."
+}

@@ -1,9 +1,9 @@
 {
   "export_date": "2026-11-01",
   "public_repository": "gnogus-ux/PuzzleIsland-Education",
-  "manuals": 72,
+  "manuals": 73,
   "diagrams": 16,
-  "checked_local_links": 367,
+  "checked_local_links": 369,
   "source_training_snapshot_commit": "cb1fd64193dd3e6704840c1731ee0345a913f4b5",
   "export_changes": [
     "Local absolute evidence paths omitted",
@@ -139,7 +139,8 @@
     "Updated 2026-12-14 voxel destruction manual: first-use glyph hitches and how they were found.",
     "Updated 2026-12-14 voxel destruction manual: zombie rules for temperature, darkness and habits.",
     "Updated 2026-12-14 voxel destruction manual: showing darkness on screen.",
-    "Updated 2026-12-14 voxel destruction manual: body-shape variants without new models."
+    "Updated 2026-12-14 voxel destruction manual: body-shape variants without new models.",
+    "Added a Korean Photoshop Smart Sharpen Motion Blur guide and a three-source learning record; updated the education index and recorded the verified Photoshop 27.8 UI plus a canceled limited preview. No user photos or local paths published."
   ],
   "files": [
     {
@@ -149,8 +150,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 31413,
-      "sha256": "f43252fed29c33c118d45290a8300f08c22d6eedc3d88302436cec757651130d"
+      "bytes": 31672,
+      "sha256": "dafb72825733e82410bfbd5991694e18338dd297050dad71f3f09d011cd79fa5"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -674,8 +675,8 @@
     },
     {
       "path": "docs/AVAILABLE_TOOLS.md",
-      "bytes": 40349,
-      "sha256": "0275de27f3855545865979afdd1b3dd83d73adf3cc8c9601963aea18972622bf"
+      "bytes": 40560,
+      "sha256": "1920d948b2fab33c22bfe7de5529337dca3534e5650e6838a20d912ec4671b84"
     },
     {
       "path": "docs/COMMON_TOOL_POLICY.md",
@@ -1446,6 +1447,16 @@
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
       "bytes": 6134,
       "sha256": "0d10600ec8885d1ae2e0f50397b7365694779084e4147354b72176f0c199eecc"
+    },
+    {
+      "path": "docs/PHOTOSHOP_MOTION_BLUR_REDUCTION.md",
+      "bytes": 5546,
+      "sha256": "d7dca2372ed4c95dd4ecb13c7174c6aabde9ee65bb0ff701bd784018b8905515"
+    },
+    {
+      "path": "reports/ExternalLearning/20261214_PHOTOSHOP_MOTION_BLUR_STUDY.json",
+      "bytes": 4039,
+      "sha256": "0a6b362ba9ca9af958ee0581f9abb85a9b765820fb411d3e8589c7ede8aa7923"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
@@ -1736,5 +1747,13 @@
   "quad_patch_runtime_20261113": {
     "receipt": "reports/ToolInventory/20261113_QUAD_PATCH_RUNTIME.json",
     "scope": "Existing add-on generic cube / background limitation and native independent coupon persistence tests only. No product or private data published."
+  },
+  "photoshop_motion_blur_study_20261214": {
+    "manual": "docs/PHOTOSHOP_MOTION_BLUR_REDUCTION.md",
+    "study": "reports/ExternalLearning/20261214_PHOTOSHOP_MOTION_BLUR_STUDY.json",
+    "scope": "Three distinct resources read; Photoshop 2026 27.8.0.13 Smart Sharpen UI verified. One restrained 100% preview was canceled because no clear natural improvement was visible; no photo output was saved.",
+    "relative_tracked_link_occurrences_checked": 2,
+    "private_photo_or_local_path_published": false,
+    "prior_manifest_entries_preserved": true
   }
 }
