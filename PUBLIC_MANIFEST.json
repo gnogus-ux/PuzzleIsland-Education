@@ -1,9 +1,9 @@
 {
   "export_date": "2026-11-01",
   "public_repository": "gnogus-ux/PuzzleIsland-Education",
-  "manuals": 73,
+  "manuals": 74,
   "diagrams": 16,
-  "checked_local_links": 369,
+  "checked_local_links": 373,
   "source_training_snapshot_commit": "cb1fd64193dd3e6704840c1731ee0345a913f4b5",
   "export_changes": [
     "Local absolute evidence paths omitted",
@@ -144,7 +144,8 @@
     "Updated 2026-12-14 Photoshop study record after reviewing all 88 folder thumbnails and two 100% shortlist views; no consistent directional blur or corrected output was found. No personal paths or photos published.",
     "Updated 2026-12-14 voxel destruction manual: changing clothes and torn clothes.",
     "Updated 2026-12-14 voxel destruction manual: clothing styles by paint and female body variant.",
-    "Updated 2026-12-14 voxel destruction manual: traps, sewing skill and selectable character."
+    "Updated 2026-12-14 voxel destruction manual: traps, sewing skill and selectable character.",
+    "Added 2026-12-14 Korean photo texture restoration manual and privacy-safe study record from three distinct GitHub sources; local model inference was unavailable; one separate private ImageGen reconstruction candidate was saved and reviewed."
   ],
   "files": [
     {
@@ -1461,6 +1462,16 @@
       "path": "reports/ExternalLearning/20261214_PHOTOSHOP_MOTION_BLUR_STUDY.json",
       "bytes": 4504,
       "sha256": "dff32970271481e5b2bb63b7361af891d7a2e6df8cd5cdb650f77fcf5203d0e4"
+    },
+    {
+      "path": "docs/PHOTO_TEXTURE_RESTORATION_KO.md",
+      "bytes": 9164,
+      "sha256": "122ed1e3cce4030518febbc0aab7a433f13e41f8e226aac28e93c84d61dff99a"
+    },
+    {
+      "path": "reports/ExternalLearning/20261214_PHOTO_TEXTURE_RESTORATION_STUDY.json",
+      "bytes": 5935,
+      "sha256": "92bdab415c383adc215821c0309efaa284821da69cdbc0334fb0e51e3936a914"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
@@ -1757,6 +1768,14 @@
     "study": "reports/ExternalLearning/20261214_PHOTOSHOP_MOTION_BLUR_STUDY.json",
     "scope": "Three distinct resources read; Photoshop 2026 27.8.0.13 Smart Sharpen UI verified. One restrained 100% preview was canceled; all 88 folder thumbnails and two 100% shortlist inspections found no clear natural correction. No photo output was saved.",
     "relative_tracked_link_occurrences_checked": 2,
+    "private_photo_or_local_path_published": false,
+    "prior_manifest_entries_preserved": true
+  },
+  "photo_texture_restoration_study_20261214": {
+    "manual": "docs/PHOTO_TEXTURE_RESTORATION_KO.md",
+    "study": "reports/ExternalLearning/20261214_PHOTO_TEXTURE_RESTORATION_STUDY.json",
+    "scope": "Three distinct upstream GitHub sources studied; one approved private ImageGen candidate saved separately and reviewed with identity/eyeglass differences retained as an AI reconstruction. No photo or private path published.",
+    "relative_tracked_link_occurrences_checked": 4,
     "private_photo_or_local_path_published": false,
     "prior_manifest_entries_preserved": true
   }

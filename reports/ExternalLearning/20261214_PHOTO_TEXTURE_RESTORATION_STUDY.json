@@ -1,0 +1,80 @@
+{
+  "date_kst": "2026-12-14",
+  "author": "Codex",
+  "status": "THREE_GITHUB_SOURCES_STUDIED_AND_ONE_SEPARATE_IMAGEGEN_CANDIDATE_SAVED",
+  "topic": "Photo texture smear restoration with identity and source fidelity checks",
+  "trigger": "User explicitly requested finding GitHub restoration guidance, a reusable manual, and actual separate photo restoration candidates.",
+  "existing_manuals_checked": [
+    {
+      "path": "docs/PHOTOSHOP_MOTION_BLUR_REDUCTION.md",
+      "finding": "Covers weak directional camera shake in Smart Sharpen, not already-smoothed or painterly texture."
+    },
+    {
+      "path": "docs/SEAMLESS_TEXTURE_WORKFLOW.md",
+      "finding": "Texture capture workflow is unrelated to restoring personal photographs."
+    },
+    {
+      "path": "local private person-retouch notes",
+      "finding": "Notes prior CodeFormer use altered face/eyeglass shape; not a public manual and not treated as model evidence."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Restormer: Efficient Transformer for High-Resolution Image Restoration",
+      "authors": "Syed Waqas Zamir et al.; CVPR 2022",
+      "url": "https://github.com/swz30/Restormer",
+      "checked_on_kst": "2026-12-14",
+      "branch_observed": "main",
+      "material_read": "README abstract, installation notice, demo examples, task table, and results description.",
+      "observed": "The repository lists single-image motion deblurring, defocus deblurring, deraining, and denoising as distinct tasks. It requires dependencies and pretrained task-specific weights for a local demo.",
+      "limit": "The README and example commands do not verify output on these personal images; this environment did not run Restormer or fetch weights."
+    },
+    {
+      "title": "Real-ESRGAN: Practical Algorithms for General Image/Video Restoration",
+      "authors": "Xintao Wang, Liangbin Xie, Chao Dong, Ying Shan",
+      "url": "https://github.com/xinntao/Real-ESRGAN",
+      "checked_on_kst": "2026-12-14",
+      "branch_observed": "master",
+      "material_read": "README usage, model and install sections; official inference_realesrgan.py argument description cross-checked.",
+      "observed": "The general realesr-general-x4v3 model supports denoising strength -dn; 0 means weak denoising and 1 strong, only for that model. The tool is an upscaler/general restorer, not a dedicated motion-blur inverse.",
+      "limit": "Code and weights were not present in the searched local workspace/model cache; no dependencies or weights were installed or downloaded."
+    },
+    {
+      "title": "Towards Robust Blind Face Restoration with Codebook Lookup Transformer (CodeFormer)",
+      "authors": "Shangchen Zhou, Kelvin C.K. Chan, Chongyi Li, Chen Change Loy; NeurIPS 2022",
+      "url": "https://github.com/sczhou/CodeFormer",
+      "checked_on_kst": "2026-12-14",
+      "branch_observed": "master",
+      "material_read": "README face restoration, whole-image enhancement, fidelity-weight explanation, and face/background fusion note.",
+      "observed": "The fidelity weight w ranges from 0 to 1; lower w favors stronger restoration, higher w favors fidelity. Whole-image face/background fusion can damage hair boundaries.",
+      "limit": "A high w does not guarantee exact identity, eyewear or expression; model weights were not available locally and no CodeFormer inference was performed."
+    }
+  ],
+  "cross_source_corrections": [
+    "Real-ESRGAN general x4v3 is documented for general restoration/upscaling and denoising control, not as the dedicated motion-deblurring task.",
+    "Restormer separates motion blur and defocus blur and requires task weights; a public repository is not an installed local executable.",
+    "CodeFormer restoration strength and input fidelity trade off; reduced fidelity can reconstruct face details and alter identity or glasses.",
+    "Generated texture is plausible synthesis rather than recovered original evidence."
+  ],
+  "local_inventory": {
+    "photoshop_observed": "Adobe Photoshop 2026 running; Camera Raw 18.7 child UI was present in accessibility state but showed no usable RAW preview.",
+    "local_model_search": "No CodeFormer, Restormer, or Real-ESRGAN executables/checkpoints were found in the searched workspace and user Torch checkpoint cache; absence outside those searched locations was not tested.",
+    "install_or_model_download": "None."
+  },
+  "practice": {
+    "task_type": "One private portrait restoration candidate, with the finished crop as target and same-scene camera-original JPEG as texture reference.",
+    "method": "Built-in ImageGen, one edit call; the user had previously explicitly authorized ImageGen for photo work.",
+    "candidate_dimensions_px": "1086x1448",
+    "target_dimensions_px": "2160x2880",
+    "visual_review": "The foliage and clothing texture looked more defined and the crop remained close. The coordinator's read-only review noted minor differences in eye/eyeglass outline, mouth and skin details. Candidate retained only as an explicitly named AI reconstruction; not an exact restoration.",
+    "output_and_source_handling": "One separate PNG copy was saved; the finished JPEG and camera-original JPEG hashes were unchanged. No photo was added to the public repository.",
+    "raw_attempt": "The second soft-looking DSLR portrait's ARW could not be inspected in the image viewer; Photoshop exposed a Camera Raw 18.7 child UI without a usable preview. No RAW development or output from that ARW is claimed."
+  },
+  "not_verified": [
+    "Local execution of Restormer, Real-ESRGAN, or CodeFormer.",
+    "A higher-resolution output or faithful recovery of missing sensor detail.",
+    "RAW development of the second soft-looking portrait.",
+    "Independent specialist approval or user acceptance of the AI reconstruction."
+  ],
+  "privacy": "No personal photo, filename, local path, user identifier, or photo content is included in this public study record."
+}
