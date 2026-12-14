@@ -133,7 +133,8 @@
     "Updated 2026-12-13 voxel destruction manual: sleep pace.",
     "Updated 2026-12-13 voxel destruction manual: energy and fatigue.",
     "Updated 2026-12-13 voxel destruction manual: title screen and difficulty.",
-    "Updated 2026-12-14 voxel destruction manual: bringing a house down on zombies."
+    "Updated 2026-12-14 voxel destruction manual: bringing a house down on zombies.",
+    "Updated 2026-12-14 voxel destruction manual: car horn lure and debris on vehicles."
   ],
   "files": [
     {
@@ -1433,8 +1434,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 80293,
-      "sha256": "d86aad6082d9bf4fa5255304a20e8a1d9edc5d6c5c740fe19548f428c199d69f"
+      "bytes": 81105,
+      "sha256": "f09d959452853195032a31b6026ee83acb60cbe04456d5dc310fbbcdf55272fa"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
