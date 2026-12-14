@@ -147,7 +147,8 @@
     "Updated 2026-12-14 voxel destruction manual: traps, sewing skill and selectable character.",
     "Added 2026-12-14 Korean photo texture restoration manual and privacy-safe study record from three distinct GitHub sources; local model inference was unavailable; one separate private ImageGen reconstruction candidate was saved and reviewed.",
     "Updated 2026-12-14 voxel destruction manual: giving a voxel figure a human silhouette.",
-    "Updated 2026-12-14 voxel destruction manual: joining shoulders to the torso."
+    "Updated 2026-12-14 voxel destruction manual: joining shoulders to the torso.",
+    "Updated 2026-12-14 voxel destruction manual: mixed voxel sizes, simple face, idle stance."
   ],
   "files": [
     {
@@ -1447,8 +1448,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 96335,
-      "sha256": "68bcb7b181cdd325bcd8196901140e7674212007608f6477c12ee6454d5144e7"
+      "bytes": 97795,
+      "sha256": "76b38af29ff5a032ce95d0af111b25b66e7c9cd09db6cf94c7fb327058ff71d0"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
