@@ -151,7 +151,8 @@
     "Updated 2026-12-14 voxel destruction manual: mixed voxel sizes, simple face, idle stance.",
     "Updated 2026-12-14 voxel destruction manual: house floor plans with entry, living room, kitchen and bedrooms.",
     "Updated 2026-12-14 voxel destruction manual: six distinct house floor plans.",
-    "Updated 2026-12-14 voxel destruction manual: wall rim painted in the outer colour."
+    "Updated 2026-12-14 voxel destruction manual: wall rim painted in the outer colour.",
+    "Updated 2026-12-14 voxel destruction manual: window panes, curtains, locks and broken glass."
   ],
   "files": [
     {
@@ -1451,8 +1452,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 99868,
-      "sha256": "f599a7f1ac438dfcb9c8f42f971d41960cd2799ba460d768a5694cc83b14d3ce"
+      "bytes": 100834,
+      "sha256": "84a10c37beabd6e962ed5037d8ff5f4503d3f888f70544672f0eb9a02e895168"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
