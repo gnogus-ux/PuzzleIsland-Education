@@ -142,7 +142,8 @@
     "Updated 2026-12-14 voxel destruction manual: body-shape variants without new models.",
     "Added a Korean Photoshop Smart Sharpen Motion Blur guide and a three-source learning record; updated the education index and recorded the verified Photoshop 27.8 UI plus a canceled limited preview. No user photos or local paths published.",
     "Updated 2026-12-14 Photoshop study record after reviewing all 88 folder thumbnails and two 100% shortlist views; no consistent directional blur or corrected output was found. No personal paths or photos published.",
-    "Updated 2026-12-14 voxel destruction manual: changing clothes and torn clothes."
+    "Updated 2026-12-14 voxel destruction manual: changing clothes and torn clothes.",
+    "Updated 2026-12-14 voxel destruction manual: clothing styles by paint and female body variant."
   ],
   "files": [
     {
@@ -1442,8 +1443,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 90916,
-      "sha256": "b24dda333505a4caf431f0cd130051f20aaed807d5535bff6a73953c12cf3a00"
+      "bytes": 92604,
+      "sha256": "4694c080c1a43cde8cd66dcf50d124fe69684ea4927d6537ef0464abe1b90a67"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
