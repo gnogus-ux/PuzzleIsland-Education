@@ -164,6 +164,7 @@
     "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces.",
     "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces.",
     "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces.",
+    "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces.",
     "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces."
   ],
   "files": [
@@ -1464,8 +1465,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 106959,
-      "sha256": "5b19e25687f385485464cf4a5d1d70782f51c87485c90eb40a7103f759a63a21"
+      "bytes": 107240,
+      "sha256": "de7e00bf22f757ae505aff231e54cb79f724f9e1f5270d4cea04b5a42ae8c9c8"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
