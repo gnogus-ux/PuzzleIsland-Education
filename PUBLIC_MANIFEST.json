@@ -145,7 +145,8 @@
     "Updated 2026-12-14 voxel destruction manual: changing clothes and torn clothes.",
     "Updated 2026-12-14 voxel destruction manual: clothing styles by paint and female body variant.",
     "Updated 2026-12-14 voxel destruction manual: traps, sewing skill and selectable character.",
-    "Added 2026-12-14 Korean photo texture restoration manual and privacy-safe study record from three distinct GitHub sources; local model inference was unavailable; one separate private ImageGen reconstruction candidate was saved and reviewed."
+    "Added 2026-12-14 Korean photo texture restoration manual and privacy-safe study record from three distinct GitHub sources; local model inference was unavailable; one separate private ImageGen reconstruction candidate was saved and reviewed.",
+    "Updated 2026-12-14 voxel destruction manual: giving a voxel figure a human silhouette."
   ],
   "files": [
     {
@@ -1445,8 +1446,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 94070,
-      "sha256": "06d544b7e42a1e6d7c3c8d4df65f33e6f8edb5f442fef0b4b9fd409f98cda5e5"
+      "bytes": 95944,
+      "sha256": "93cbe890a9af907fa84ebcca8718913f10e13780efeef20461cca756ce2a5f73"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
