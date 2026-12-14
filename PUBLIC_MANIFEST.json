@@ -154,7 +154,8 @@
     "Updated 2026-12-14 voxel destruction manual: wall rim painted in the outer colour.",
     "Updated 2026-12-14 voxel destruction manual: window panes, curtains, locks and broken glass.",
     "Updated 2026-12-14 voxel destruction manual: in-game furniture editor, swinging doors and drawers.",
-    "Updated 2026-12-14 voxel destruction manual: wall, door and window editing, .vox furniture."
+    "Updated 2026-12-14 voxel destruction manual: wall, door and window editing, .vox furniture.",
+    "Updated 2026-12-14 voxel destruction manual: multi-storey buildings, stairs, per-storey cutaway, zombies using stairs."
   ],
   "files": [
     {
@@ -1454,8 +1455,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 102344,
-      "sha256": "2be3191bf133a95f2ac67fc5626b3b206a63f5940a627abccbb0f2d0d6588b83"
+      "bytes": 103434,
+      "sha256": "c3e49c14525c9d7d0e1511b464005784a4726cceebe87bcfa336c0e397baf98a"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
