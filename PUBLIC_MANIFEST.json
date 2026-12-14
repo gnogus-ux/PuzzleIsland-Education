@@ -158,6 +158,7 @@
     "Updated 2026-12-14 voxel destruction manual: multi-storey buildings, stairs, per-storey cutaway, zombies using stairs.",
     "Updated 2026-12-14 voxel destruction manual: five-storey apartment estate, switchback stairs, reinforced-concrete strength.",
     "Updated 2026-12-14 voxel destruction manual: crop kinds, craftable farm tools, tilling new plots.",
+    "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces.",
     "Updated 2026-12-14 voxel destruction manual: smooth lighting normals for fine-voxel faces."
   ],
   "files": [
@@ -1458,8 +1459,8 @@
     },
     {
       "path": "docs/VOXEL_DESTRUCTION_UNITY.md",
-      "bytes": 105504,
-      "sha256": "24e54f142fb1bed99a8370ac1c753b07dc1a1c9b54c62075e9fcf3a210dda55b"
+      "bytes": 105583,
+      "sha256": "9328694bc5ccb7114b3e4dfc6ad85a9583e1585e36e9560ecbae6da21bc13ecf"
     },
     {
       "path": "reports/ExternalLearning/20261213_VOXEL_DESTRUCTION_STUDY.json",
