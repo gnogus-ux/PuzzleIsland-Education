@@ -1,0 +1,4 @@
+interface:
+  display_name: "한영 게임 음성 훈련"
+  short_description: "가상 음성 훈련 범위를 정하고 운율 보정과 발음 검증을 구분합니다"
+  default_prompt: "$kids-voice-training 기준으로 권리와 훈련 범위를 확인하고 한영 음성의 학습 전후를 검증해 줘."

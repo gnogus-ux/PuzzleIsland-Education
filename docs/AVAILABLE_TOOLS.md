@@ -1,5 +1,9 @@
 # 공통 사용 프로그램 목록
 
+## 한영 음성 실습 환경 · 2026-12-28
+
+프로젝트 전용 Python 3.10.6 환경에서 Supertonic 2 ONNX, onnxruntime 1.23.2, numpy 1.26.4, pyworld-prebuilt 0.3.6.post1, soundfile 0.14.0, FFmpeg 9.1로 CPU 합성과 운율 보정 훈련·재생을 확인했다. 전역 설치 및 GPU 훈련은 하지 않았다. [근거와 한계](skills/kids-voice-training/references/training.md)
+
 ## Euraika 선택 기능 설치 — 2026-11-04
 
 사용자 개별 지시로 [Euraika 고정 원본](https://github.com/Euraika-Labs/Codex-Code-Game-Studios/tree/9a182e29f8d9b46394851830ba27213fbe4da950)에서 진행 상태·작업 수행·코드 검수·버그 분류를 수정한 보조 스킬4개를 새 이름으로 설치했다. 기존 공통/프로젝트 규칙·모델·권한 설정은 보존하고 전체 bootstrap·원본 hooks·50개 에이전트 일괄 설치는 하지 않았다. 네 스킬 구조·링크·보호 파일8개 해시와 문서/산출물 상태 확인을 검증했다. 실제 자동 선택·게임 제작·Unity/기기·원본 hooks 런타임 검증과 구별한다. [도입 매뉴얼](EURAIKA_SELECTIVE_STUDIO.md) · [제한된 검증 기록](../reports/ToolInventory/20261104_EURAIKA_SELECTIVE.json).
