@@ -1542,8 +1542,13 @@
     },
     {
       "path": "docs/skills/kids-voice-training/SKILL.md",
-      "bytes": 3468,
-      "sha256": "ef6e0fc7492f3853cdcb6f0dc272dbcac9cb900100dd1f0ab311abdbfcb62bda"
+      "bytes": 3793,
+      "sha256": "4ff0e10d4c70b1a4765596330b61d3c27067b6da93ad9c1bfd6093406631f64d"
+    },
+    {
+      "path": "docs/skills/kids-voice-training/references/acting.md",
+      "bytes": 4121,
+      "sha256": "83418ea44de40a32288c3a70fd827007029bcded5556be7722ca15f544ad91a2"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
