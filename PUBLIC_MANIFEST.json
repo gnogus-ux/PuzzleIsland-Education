@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 31672,
-      "sha256": "dafb72825733e82410bfbd5991694e18338dd297050dad71f3f09d011cd79fa5"
+      "bytes": 32268,
+      "sha256": "d4dd49c30790b5df81c0ad48d3680e585466bf12e60faa2ee853f71181f12d95"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1494,6 +1494,26 @@
       "path": "reports/ExternalLearning/20261214_PHOTO_TEXTURE_RESTORATION_STUDY.json",
       "bytes": 5935,
       "sha256": "92bdab415c383adc215821c0309efaa284821da69cdbc0334fb0e51e3936a914"
+    },
+    {
+      "path": "docs/skills/kids-bilingual-acquisition/SKILL.md",
+      "bytes": 4230,
+      "sha256": "61980fad648397c3ac578554726fb271fe5668c5a6b45d7853943d97d0415470"
+    },
+    {
+      "path": "docs/skills/kids-bilingual-acquisition/agents/openai.yaml",
+      "bytes": 325,
+      "sha256": "9b35117e3da28ef8b092b0777acb612d8f7d1acd4e9a98fe273fe69ea42a8685"
+    },
+    {
+      "path": "docs/skills/kids-bilingual-acquisition/references/evidence.md",
+      "bytes": 3678,
+      "sha256": "cabeb1c7f3bdd4a2af3ed3074e016c3c22d8942a6c9ada6454b2104de1a2fe4d"
+    },
+    {
+      "path": "docs/skills/kids-bilingual-acquisition/references/examples.md",
+      "bytes": 3012,
+      "sha256": "456c81f58462e4d7511844fa25a0b108e60abcf240f292b776e452e248995b64"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",

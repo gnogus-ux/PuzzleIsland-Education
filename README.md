@@ -44,6 +44,8 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 
 ## 교육자료
 
+- [유아 이중언어 습득 전용 스킬](docs/skills/kids-bilingual-acquisition/SKILL.md) · [근거와 한계](docs/skills/kids-bilingual-acquisition/references/evidence.md) · [연령별 놀이와 검수 예시](docs/skills/kids-bilingual-acquisition/references/examples.md)
+
 | 주제 | 매뉴얼 |
 |---|---|
 | SOLIDWORKS 기존 세션 읽기 API | [ROT·동봉 PIA·typed getter와 초기 실패 구분](docs/SOLIDWORKS_READONLY_API_VERIFICATION.md) · [제한 실기·미검증 범위](reports/ToolInventory/20261111_SOLIDWORKS_READONLY_API_SCOPED_RUNTIME.json) |

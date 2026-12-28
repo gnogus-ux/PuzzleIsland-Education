@@ -1,0 +1,4 @@
+interface:
+  display_name: "유아 이중언어 습득"
+  short_description: "한영 놀이 속 의미 이해와 소리 인식, 자발 표현을 설계하고 검수합니다"
+  default_prompt: "$kids-bilingual-acquisition 기준으로 한영 놀이를 설계하고 언어별 관찰 기준과 검증 한계를 제시해 줘."
