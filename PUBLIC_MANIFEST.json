@@ -1527,8 +1527,8 @@
     },
     {
       "path": "docs/skills/kids-game-language-voice/SKILL.md",
-      "bytes": 4668,
-      "sha256": "988dd40cbe019d9c1ce9c39268f45d3861c68af78fa6abdf663fd309ba8b2d94"
+      "bytes": 4850,
+      "sha256": "3858646c86e75c2d1b591dbe3127f0c6821134724f87fcee401f77b8b52479fd"
     },
     {
       "path": "docs/skills/kids-voice-training/agents/openai.yaml",
@@ -1549,6 +1549,11 @@
       "path": "docs/skills/kids-voice-training/references/acting.md",
       "bytes": 4121,
       "sha256": "83418ea44de40a32288c3a70fd827007029bcded5556be7722ca15f544ad91a2"
+    },
+    {
+      "path": "docs/skills/kids-game-language-voice/references/english.md",
+      "bytes": 4956,
+      "sha256": "3960ddf4121bbc0e53ddf56feeb29cd0940aec3420bcdf15ac96b8ad415643a4"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
