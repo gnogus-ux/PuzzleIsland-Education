@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 32268,
-      "sha256": "d4dd49c30790b5df81c0ad48d3680e585466bf12e60faa2ee853f71181f12d95"
+      "bytes": 32449,
+      "sha256": "5c32ed2f7d9593640cd9557078f259e27bdd674a1ad1a2d827cfb4dcae6e91fe"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1514,6 +1514,21 @@
       "path": "docs/skills/kids-bilingual-acquisition/references/examples.md",
       "bytes": 3012,
       "sha256": "456c81f58462e4d7511844fa25a0b108e60abcf240f292b776e452e248995b64"
+    },
+    {
+      "path": "docs/skills/kids-game-language-voice/agents/openai.yaml",
+      "bytes": 325,
+      "sha256": "03c52ee55700485064556cab4f4c731c954ecdd65e4c38761454c36300908021"
+    },
+    {
+      "path": "docs/skills/kids-game-language-voice/references/scenes.md",
+      "bytes": 3780,
+      "sha256": "4ecb62b05ba0302c57a27a8abcc5330eb3bf6f4a48961150073d9b8c9f0c5035"
+    },
+    {
+      "path": "docs/skills/kids-game-language-voice/SKILL.md",
+      "bytes": 4668,
+      "sha256": "988dd40cbe019d9c1ce9c39268f45d3861c68af78fa6abdf663fd309ba8b2d94"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",

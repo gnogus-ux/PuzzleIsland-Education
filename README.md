@@ -44,6 +44,8 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 
 ## 교육자료
 
+- [아동 게임 언어와 목소리](docs/skills/kids-game-language-voice/SKILL.md) · [영상 장면과 청취 기록](docs/skills/kids-game-language-voice/references/scenes.md)
+
 - [유아 이중언어 습득 전용 스킬](docs/skills/kids-bilingual-acquisition/SKILL.md) · [근거와 한계](docs/skills/kids-bilingual-acquisition/references/evidence.md) · [연령별 놀이와 검수 예시](docs/skills/kids-bilingual-acquisition/references/examples.md)
 
 | 주제 | 매뉴얼 |
