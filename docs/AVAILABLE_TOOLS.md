@@ -118,3 +118,7 @@ Claude는 별도의 개별 모델링 지시로 기존 설치의 조회·사용�
 - [Sancerio 사진 편집 스킬 4종](https://github.com/Sancerio/codex-photo-editing-skills/tree/be3bc673ea4da399bf066b9da2329877923d8f10/skills) MIT. 사용자 범위에 identity-safe-photo-editing, identity-safe-photo-retouching, conservative-photo-upscaling, photo-delivery-export 등록 및 형식 검사 통과.
 - Python 3.10 사용자 환경에 Pillow 12.3.0 설치. 합성·확대·내보내기 도움말 실행 확인. 실제 사진 결과 및 외부 업로드 미검증.
 - 편집 전 단계별 지침과 필요한 경우 [흔들림](PHOTOSHOP_MOTION_BLUR_REDUCTION.md), [질감 복원](PHOTO_TEXTURE_RESTORATION_KO.md) 매뉴얼 확인. 원본과 기존 완성본 보존.
+
+## 2026-12-29 Memento 사진 앨범
+- Windows용 로컬 앨범 생성기. Python 3.10과 Pillow, 사용자 범위 qrcode 8.3.1, PyInstaller 6.22.3, Playwright 1.66.1 사용. 내장 사진 7장으로 실행 파일의 ZIP·콜라주·감상용 HTML 생성 확인.
+- Chrome의 390px 화면과 데스크톱 폭에서 웹·오프라인 감상과 웹 다운로드 확인. 실제 모바일 메신저, 외부 게시, 실기 QR 스캔 미검증. 원본 포함 공유는 접근 권한 확인 필요.
