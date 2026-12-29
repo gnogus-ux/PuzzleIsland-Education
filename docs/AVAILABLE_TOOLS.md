@@ -126,3 +126,7 @@ Claude는 별도의 개별 모델링 지시로 기존 설치의 조회·사용�
 ## 2026-12-29 MementoDrive
 - MementoDrive.exe 별도 제작. 사용자 범위 google-auth-oauthlib 1.6.0, google-api-python-client 2.204.1, pywin32 312. Windows 사용자 보호 저장 및 Drive 클라이언트 초기화, 모의 응답으로 링크·지정 계정 보기 권한과 원본 불일치 시 중단 점검. 실행 파일 7장 로컬 생성 확인.
 - 최초 [Drive API 데스크톱 OAuth 설정](https://developers.google.com/workspace/drive/api/quickstart/python) 및 본인 로그인 필요. drive.file 범위. 선택 폴더의 지원 사진과 ZIP, 콜라주를 새 폴더에 저장 후 보기 권한 부여. Drive 폴더 링크와 QR 생성. 실제 계정 업로드·모바일 접속 미검증.
+## Lightroom Classic 로컬 현상 도구 검증 · 2026-12-30
+
+- Windows Lightroom Classic 15.4.1에서 작업 전용 로컬 Lua 플러그인을 등록하고 기존 TIFF를 이동 없이 카탈로그에 추가했다. 컬렉션 구성, 사진별 현상 설정 적용과 재조회, 현상 기록 및 캐시 미리 보기 대조를 확인했다.
+- 초기화와 메뉴에 같은 작업을 지정하면 중복 호출될 수 있다. 실행은 메뉴로 한정하고 재진입을 막는다. 썸네일 콜백은 시간 내 일부만 반환되어 전체 성공 판정에 쓰지 않는다. 사진별 마스크 자동화는 검증하지 않았다. [편집 매뉴얼](LIGHTROOM_PORTRAIT_TRAVEL_KO.md)
