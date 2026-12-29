@@ -113,3 +113,8 @@ Claude는 별도의 개별 모델링 지시로 기존 설치의 조회·사용�
 
 - Python Launcher의 설치 기록과 실행 파일을 따로 확인했다. 기존 서명 검증된 설치본에서 사용자 범위 실행 파일을 복구하고 Python 3.10과 PyYAML 6.0.5 호출을 검증했다.
 - GIMP, Audacity, LMMS는 기본 경로 외 설치 파일을 확인했다. 이번 점검에서 편집 기능은 실행하지 않았다.
+
+## 2026-12-29 사진 편집 스킬
+- [Sancerio 사진 편집 스킬 4종](https://github.com/Sancerio/codex-photo-editing-skills/tree/be3bc673ea4da399bf066b9da2329877923d8f10/skills) MIT. 사용자 범위에 identity-safe-photo-editing, identity-safe-photo-retouching, conservative-photo-upscaling, photo-delivery-export 등록 및 형식 검사 통과.
+- Python 3.10 사용자 환경에 Pillow 12.3.0 설치. 합성·확대·내보내기 도움말 실행 확인. 실제 사진 결과 및 외부 업로드 미검증.
+- 편집 전 단계별 지침과 필요한 경우 [흔들림](PHOTOSHOP_MOTION_BLUR_REDUCTION.md), [질감 복원](PHOTO_TEXTURE_RESTORATION_KO.md) 매뉴얼 확인. 원본과 기존 완성본 보존.
