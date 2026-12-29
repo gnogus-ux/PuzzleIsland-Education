@@ -122,3 +122,7 @@ Claude는 별도의 개별 모델링 지시로 기존 설치의 조회·사용�
 ## 2026-12-29 Memento 사진 앨범
 - Windows용 로컬 앨범 생성기. Python 3.10과 Pillow, 사용자 범위 qrcode 8.3.1, PyInstaller 6.22.3, Playwright 1.66.1 사용. 내장 사진 7장으로 실행 파일의 ZIP·콜라주·감상용 HTML 생성 확인.
 - Chrome의 390px 화면과 데스크톱 폭에서 웹·오프라인 감상과 웹 다운로드 확인. 실제 모바일 메신저, 외부 게시, 실기 QR 스캔 미검증. 원본 포함 공유는 접근 권한 확인 필요.
+
+## 2026-12-29 MementoDrive
+- MementoDrive.exe 별도 제작. 사용자 범위 google-auth-oauthlib 1.6.0, google-api-python-client 2.204.1, pywin32 312. Windows 사용자 보호 저장 및 Drive 클라이언트 초기화, 모의 응답으로 링크·지정 계정 보기 권한과 원본 불일치 시 중단 점검. 실행 파일 7장 로컬 생성 확인.
+- 최초 [Drive API 데스크톱 OAuth 설정](https://developers.google.com/workspace/drive/api/quickstart/python) 및 본인 로그인 필요. drive.file 범위. 선택 폴더의 지원 사진과 ZIP, 콜라주를 새 폴더에 저장 후 보기 권한 부여. Drive 폴더 링크와 QR 생성. 실제 계정 업로드·모바일 접속 미검증.
