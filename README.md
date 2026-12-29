@@ -4,6 +4,8 @@
 
 Unity 매치3·Blender·Maya·RetopoFlow·Substance 3D Painter 강좌를 바탕으로 작성한 한국어 재사용 교육자료입니다. 이 저장소는 여러 프로젝트에서 공유하는 공개 교육 정본입니다. 새 매뉴얼은 이곳에서만 편집·게시하고 개발 저장소에는 정본 링크를 남깁니다. [편집·게시 규칙](CONTRIBUTING.md)을 따릅니다.
 
+- [Lightroom Classic 선택 사진 색감 맞추기](docs/LIGHTROOM_COLOR_MATCH_KO.md)
+
 ## 다른 GPT에서 사용하기
 
 다음 저장소 주소를 전달하고 이렇게 요청하세요.

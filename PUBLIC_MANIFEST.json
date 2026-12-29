@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 32616,
-      "sha256": "a8b7f97aaeeb42b79428a1c5b7df8f58e07edec39a900a2602efa276cba7ea88"
+      "bytes": 32704,
+      "sha256": "ee61f041812337ace55aceb82abaf26e4cd3b2a2e16bc523ccff3e5093191109"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1554,6 +1554,11 @@
       "path": "docs/skills/kids-game-language-voice/references/english.md",
       "bytes": 4956,
       "sha256": "3960ddf4121bbc0e53ddf56feeb29cd0940aec3420bcdf15ac96b8ad415643a4"
+    },
+    {
+      "path": "docs/LIGHTROOM_COLOR_MATCH_KO.md",
+      "bytes": 4205,
+      "sha256": "d9ab02605f4e325e0979ab1c5c529fda2c80b42d811b51f5bd3b49f8bc27a014"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
