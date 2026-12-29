@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 32704,
-      "sha256": "ee61f041812337ace55aceb82abaf26e4cd3b2a2e16bc523ccff3e5093191109"
+      "bytes": 32796,
+      "sha256": "28e5cc72c2d0c9ee9abb89e4426911281f55b12b2e422ec75b585431cf15291d"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1559,6 +1559,11 @@
       "path": "docs/LIGHTROOM_COLOR_MATCH_KO.md",
       "bytes": 4205,
       "sha256": "d9ab02605f4e325e0979ab1c5c529fda2c80b42d811b51f5bd3b49f8bc27a014"
+    },
+    {
+      "path": "docs/LIGHTROOM_PORTRAIT_TRAVEL_KO.md",
+      "bytes": 6312,
+      "sha256": "57ada5a43468454df32cf8fa13b30616d134cab41106c1393810270a863611dd"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
