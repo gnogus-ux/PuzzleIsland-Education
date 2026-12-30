@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 34442,
-      "sha256": "c63076ce9fc326848815853084ccf958ef4f2d71c2f52c15e12c6ccf8cd83148"
+      "bytes": 34513,
+      "sha256": "b06d263e8474a5c58fe883ef7ab9d230916efd44a03a7b374e3699582b5dc4c8"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1584,6 +1584,11 @@
       "path": "docs/KIDS_IDLE_INTERACTION.md",
       "bytes": 5165,
       "sha256": "b903df2f2f5087820fa7390646df5ea2a1c027e7061044ed704b8ab010cc5f8b"
+    },
+    {
+      "path": "docs/FAMILY_COLLAGE_51_75_KO.md",
+      "bytes": 7347,
+      "sha256": "c0a0ffd8de27173af6f634df5649bff47d7b859577b3f4b2cead7985a7a49623"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",

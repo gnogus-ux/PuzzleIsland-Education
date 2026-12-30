@@ -21,6 +21,7 @@ Unity 매치3·Blender·Maya·RetopoFlow·Substance 3D Painter 강좌를 바탕�
 - [여행사진 28~33차 · 주인공 중심 보정](docs/TRAVEL_SUBJECT_28_33_KO.md)
 - [여행사진 34~40차 · 인물과 앨범 검수](docs/TRAVEL_ALBUM_34_40_KO.md)
 - [여행사진 41~50차 · 구도와 크롭 검수](docs/TRAVEL_COMPOSITION_41_50_KO.md)
+- [Memento 가족 콜라주 51~75차](docs/FAMILY_COLLAGE_51_75_KO.md)
 
 ## 다른 GPT에서 사용하기
 
