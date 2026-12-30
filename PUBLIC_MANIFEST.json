@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 34600,
-      "sha256": "3d6a47efd3d75ec37e665a9333b805a96a7cdc3f80dc329df549c71163e0b2bc"
+      "bytes": 34668,
+      "sha256": "81ee1683eedb53e62d6b2b5d3769be924a8bfe04a0dc8e3f18f2318d4cfd05df"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1582,8 +1582,8 @@
     },
     {
       "path": "docs/KIDS_IDLE_INTERACTION.md",
-      "bytes": 5165,
-      "sha256": "b903df2f2f5087820fa7390646df5ea2a1c027e7061044ed704b8ab010cc5f8b"
+      "bytes": 5206,
+      "sha256": "6bca7ac05108b26c3563528d9e5b1ad63f1e1fb244519b260745e9643c89f545"
     },
     {
       "path": "docs/FAMILY_COLLAGE_51_75_KO.md",
@@ -1594,6 +1594,11 @@
       "path": "docs/MEMENTO_UI_76_120_KO.md",
       "bytes": 14427,
       "sha256": "80911473d4c278a8a068d5fc82439958e1156ff79318cc65b2223bc63b5a5a72"
+    },
+    {
+      "path": "docs/KIDS_BALL_PLAY.md",
+      "bytes": 5043,
+      "sha256": "db79435af8ee995969f5431acee80b4b16a4763a5a089d5adc74fe82c8bd2867"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",

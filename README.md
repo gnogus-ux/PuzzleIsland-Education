@@ -221,3 +221,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [유아 게임 캐릭터 감정 연기와 표정](docs/KIDS_CHARACTER_ACTING.md)
 
 - [유아 게임 대기 동작과 터치 반응](docs/KIDS_IDLE_INTERACTION.md)
+
+- [공놀이의 무게·탄성·충돌음](docs/KIDS_BALL_PLAY.md)
