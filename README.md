@@ -7,6 +7,7 @@ Unity 매치3·Blender·Maya·RetopoFlow·Substance 3D Painter 강좌를 바탕�
 - [Lightroom Classic 선택 사진 색감 맞추기](docs/LIGHTROOM_COLOR_MATCH_KO.md)
 
 - [Lightroom Classic 인물과 여행 사진 편집](docs/LIGHTROOM_PORTRAIT_TRAVEL_KO.md)
+- [가족 여행사진 보정 실전 가이드](docs/TRAVEL_RETOUCH_FIELD_KO.md)
 
 ## 다른 GPT에서 사용하기
 
