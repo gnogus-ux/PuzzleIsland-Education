@@ -15,6 +15,7 @@ Unity 매치3·Blender·Maya·RetopoFlow·Substance 3D Painter 강좌를 바탕�
 - [복잡한 배경에서 인물 마스크 다듬기](docs/TRAVEL_MASK_EDGES_KO.md)
 - [흔들림과 초점 흐림 진단](docs/TRAVEL_BLUR_TRIAGE_KO.md)
 - [AI 없이 인물 마스크 만들기](docs/TRAVEL_MANUAL_MASK_KO.md)
+- [가족 여행사진 09~15차](docs/TRAVEL_FINISH_09_15_KO.md)
 
 ## 다른 GPT에서 사용하기
 
