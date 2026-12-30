@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 34187,
-      "sha256": "6b25c89d878c7746ae9a4ebc8659aeee84cfeeee0f2791103557b4826a2db7e5"
+      "bytes": 34361,
+      "sha256": "243452e670bb7f741880624ba70f52483cda08e3320850cfee39a8347e598e90"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1572,8 +1572,13 @@
     },
     {
       "path": "docs/KIDS_GAME_VFX.md",
-      "bytes": 5956,
-      "sha256": "8d0a9805812804c849c1f7212f0552e177ce84e3b9e113ed7901799dd6811871"
+      "bytes": 6035,
+      "sha256": "c67278e539d92172e2e3ccac4c3c0895f335fb9461c91b5f47c1f961be8fbc02"
+    },
+    {
+      "path": "docs/KIDS_CHARACTER_ACTING.md",
+      "bytes": 4776,
+      "sha256": "f03bf6bfdab76f07c7bcd1bc7cdcb0e4880234eb0b688602a455c861a953acaa"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
