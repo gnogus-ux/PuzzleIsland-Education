@@ -210,3 +210,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 프로젝트별 승인 자료 준비는 [참고자료 안내](docs/PROJECT_REFERENCE_GUIDE.md)를 읽으세요.
 
 - [유아 게임 UI 검수 · 앱 8편과 강좌 4편](docs/UI_BUTTON_STATE_FEEDBACK.md#유아-게임-ui-검수)
+
+- [유아 게임 사운드와 음악 검수 · 8개 앱과 강좌 6편](docs/skills/kids-game-language-voice/references/game-audio.md)
