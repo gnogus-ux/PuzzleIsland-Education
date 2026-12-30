@@ -10,6 +10,7 @@ Unity 매치3·Blender·Maya·RetopoFlow·Substance 3D Painter 강좌를 바탕�
 - [가족 여행사진 보정 실전 가이드](docs/TRAVEL_RETOUCH_FIELD_KO.md)
 - [역광 단체사진의 피부 붉은기 보정](docs/TRAVEL_SKIN_LIGHT_KO.md)
 - [여행사진의 노이즈 감소와 질감 보존](docs/TRAVEL_NOISE_DETAIL_KO.md)
+- [포토샵 인물 리터칭과 피부 질감 보존](docs/PORTRAIT_DODGE_BURN_KO.md)
 
 ## 다른 GPT에서 사용하기
 
