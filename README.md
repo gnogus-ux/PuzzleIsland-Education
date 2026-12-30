@@ -17,6 +17,7 @@ Unity 매치3·Blender·Maya·RetopoFlow·Substance 3D Painter 강좌를 바탕�
 - [AI 없이 인물 마스크 만들기](docs/TRAVEL_MANUAL_MASK_KO.md)
 - [가족 여행사진 09~15차](docs/TRAVEL_FINISH_09_15_KO.md)
 - [가족 여행사진 16~26차 · 설정별 비교](docs/TRAVEL_CONTROLS_16_26_KO.md)
+- [여행사진 27차 · 주인공 초점과 안경 반사](docs/TRAVEL_GLARE_27_KO.md)
 
 ## 다른 GPT에서 사용하기
 
