@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 34111,
-      "sha256": "c4a65ac9aadc1d3912f5f7fd6673ce480deeff7ef3974219ee0c22ee11366756"
+      "bytes": 34187,
+      "sha256": "6b25c89d878c7746ae9a4ebc8659aeee84cfeeee0f2791103557b4826a2db7e5"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1197,8 +1197,8 @@
     },
     {
       "path": "docs/UI_BUTTON_STATE_FEEDBACK.md",
-      "bytes": 19175,
-      "sha256": "cf840e45c6b03ba131be80676e08215cd95e498462fbd15b218654f43a5b30ca"
+      "bytes": 19246,
+      "sha256": "6f4064253f93648559b3021217930f24d88d74d1e0fb0fd2ade892685dfd88cf"
     },
     {
       "path": "reports/ExternalLearning/20261109_UI_BUTTON_STATE_FEEDBACK_STUDY.json",
@@ -1569,6 +1569,11 @@
       "path": "docs/skills/kids-game-language-voice/references/game-audio.md",
       "bytes": 8515,
       "sha256": "e09af4d25f61dd41a11a3097af32ba903be1fa8f948c279df90ea9babaf78486"
+    },
+    {
+      "path": "docs/KIDS_GAME_VFX.md",
+      "bytes": 5956,
+      "sha256": "8d0a9805812804c849c1f7212f0552e177ce84e3b9e113ed7901799dd6811871"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
