@@ -88,3 +88,27 @@ selector는 위에서 아래로 **처음 일치하는 항목**을 사용한다. 
 ## 기능을 나누는 탭과 짧은 작업 안내
 
 [모바일 탭·현재 작업·다음 행동 매뉴얼](MOBILE_TABS_TASK_GUIDANCE.md)은 패널 구조·키보드 초점·얇은 고정 탐색·접히는 반복 설명·숨은 캔버스와 초안 보존의 설계 근거를 보강한다. 이 신규 탭 설계는 위 버튼 UI 제한 실기와 별개이며 아직 제품에서 실행/검증하지 않았다.
+## 유아 게임 UI 검수
+
+2026-12-30 · 읽기 전 아이의 그림 선택 과제를 위한 검수 지침. 아래 내용은 편집 영상의 무음 화면 표본과 설계 제안이다. 음성·전체 자막·아동의 시선·터치 인과를 확인한 결과가 아니다. 7편은 기존 표본 재검토, Lingokids 및 강좌 4편은 에고 브라우저에서 추가 확인했다. 원본 영상 및 앱 자산을 복제하지 않는다.
+
+- [Khan Academy Kids](https://www.youtube.com/watch?v=e70gilryUik&t=50s) · 50초 화분과 색 표식에서 60초 세 칸과 색 원으로 바뀐다. 제안 — 그림 선택지 둘의 크기를 유지하고 장식은 가장자리로 옮긴다.
+- [Lingokids](https://www.youtube.com/watch?v=opOenXjygnI&t=15s) · 15·25초 분홍 벽과 청록 수조가 보인다. 45·60초 도구가 위쪽 줄에 모인다. 제안 — 동물은 선명하게, 배경은 낮은 대비로 둔다. 색과 형태를 함께 쓴다.
+- [Duolingo ABC](https://www.youtube.com/watch?v=X4oMcWgaHDc&t=50s) · 50초 학교에서 60초 놀이공원으로 바뀌어도 하단 시작 버튼의 위치는 같다. 제안 — 한글 질문을 짧게 유지한다. 영어 이름은 실사 장면에서 별도 줄로 비교한다.
+- [Sago Mini World](https://www.youtube.com/watch?v=ZoXssejuMx0&t=23s) · 23초 풍선과 두 친구가 보인다. 26초 풍선이 사라지고 두 얼굴이 바뀐다. 제안 — 정답은 동물 반응으로 먼저 알리고 카드 획득은 완료 장면에 모은다.
+- [Bimi Boo](https://www.youtube.com/watch?v=2VzBgrZzdSU&t=15s) · 15초 배 가운데 큰 재생 버튼이 있고 20초에는 여러 섬이 보인다. 제안 — 시작과 보조 버튼의 크기와 높낮이를 구분한다. 눌림은 안쪽 그림만 움직인다.
+- [코코비 Baby Care 2](https://www.youtube.com/watch?v=wuvH6h5q5KQ&t=15s) · 15초 중앙 삼각형과 우측 상단 설정, 20초 여섯 아기 선택 화면이 보인다. 제안 — 소리와 홈은 고정한다. 다시 듣기는 귀와 음파를 조합해 상단 음량과 구별한다.
+- [BabyBus 슈퍼마켓](https://www.youtube.com/watch?v=DyV4TPPhpfY&t=46s) · 46초 재료와 도구가 크게 보이고 64초에는 채소 진열대가 나타난다. 제안 — 그림에서 실사로 옮길 때 동물의 중심을 맞춘다. 새 대기 시간은 더하지 않는다.
+- [Pok Pok Playroom](https://www.youtube.com/watch?v=-Sdb_ohErJA&t=92s) · 92초 건물과 108초 연못이 같은 거리의 다른 부분에 보인다. 제안 — 카드함은 스크롤로 확장한다. 문제 화면에서는 보기를 한 화면에 고정한다.
+
+### 제작 기술과 검수 범위
+
+- [Figma Auto Layout](https://www.youtube.com/watch?v=rgbnAsmPaZk&t=1173s) · 469·1173·1878초. 색 블록을 담은 프레임과 카드 배치 확인. 폭은 유동, 아이콘은 고정으로 구분한다.
+- [아이콘과 SVG](https://www.youtube.com/watch?v=yz3JzHa328o&t=481s) · 120·300·481초. 일러스트와 모바일 프레임을 확인했다. SVG 내보내기 설정은 미확인이다.
+- [CSS 입체 버튼](https://www.youtube.com/watch?v=EcnqLgCEGKU&t=111s) · 27·69·111초. 글자, 판, 두께 있는 버튼 순으로 보인다. 터치 영역은 유지하고 그림자만 줄인다.
+- [Canvas 시간 처리](https://www.youtube.com/watch?v=MOnF7sQli_k&t=932s) · 233·582·932초. 편집기와 자료 사이트가 보인다. 전환 구현은 확인하지 못해 기존 엔진의 시간 처리 기준을 쓴다.
+
+- [W3C WCAG 2.2 대상 크기](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)는 24×24 CSS px 또는 예외 조건을 설명한다. 유아가 쉽게 누르는지와 접근성 전체 적합성은 별도로 확인한다. CSS px과 Android dp를 동일시하지 않는다.
+- [Lucide 원문](https://github.com/lucide-icons/lucide/blob/aa2cb4d01ddbd1362ddc5d5e73e927067cbac9cb/icons/volume-2.svg)에서 24단위 좌표계, 2단위 선, 둥근 선 끝을 확인했다. 아이콘 그림과 누르는 영역을 분리한다. GitHub API의 라이선스 분류는 NOASSERTION이었다. 코드를 가져오지 않았으며 사용권 승인 근거로 쓰지 않는다.
+- 부모 프레임 폭을 바꾸면서 기본·누름·선택·비활성 상태 모두에서 라벨, 글자 잘림, 스크롤 폭, 서로 다른 동작 간 여백을 검사한다. 눌렀다 밖에서 놓으면 취소하고 실제 결과가 확정돼야 성공을 표시한다.
+- PC Chrome 159.0.8154.113의 오프라인 터치 모의 환경에서 568×320, 800×360, 1024×768, 360×800으로 시작과 첫 선택 화면의 버튼 경계 및 가로 넘침을 확인했다. 세로 회전에서는 가로와 세로 치수가 교환된다. 작은 화면은 버튼 자체가 커도 서로 맞닿을 수 있다. 최소 크기와 이웃 간격을 따로 측정한다. Android 실기·확대 글자·실제 유아 조작은 미검증이다.
