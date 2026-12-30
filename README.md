@@ -217,3 +217,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [유아 게임 정답 이펙트와 소리 검수](docs/KIDS_GAME_VFX.md)
 
 - [유아 게임 캐릭터 감정 연기와 표정](docs/KIDS_CHARACTER_ACTING.md)
+
+- [유아 게임 대기 동작과 터치 반응](docs/KIDS_IDLE_INTERACTION.md)
