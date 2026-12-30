@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 34513,
-      "sha256": "b06d263e8474a5c58fe883ef7ab9d230916efd44a03a7b374e3699582b5dc4c8"
+      "bytes": 34600,
+      "sha256": "3d6a47efd3d75ec37e665a9333b805a96a7cdc3f80dc329df549c71163e0b2bc"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1589,6 +1589,11 @@
       "path": "docs/FAMILY_COLLAGE_51_75_KO.md",
       "bytes": 7347,
       "sha256": "c0a0ffd8de27173af6f634df5649bff47d7b859577b3f4b2cead7985a7a49623"
+    },
+    {
+      "path": "docs/MEMENTO_UI_76_120_KO.md",
+      "bytes": 14427,
+      "sha256": "80911473d4c278a8a068d5fc82439958e1156ff79318cc65b2223bc63b5a5a72"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
