@@ -223,3 +223,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [유아 게임 대기 동작과 터치 반응](docs/KIDS_IDLE_INTERACTION.md)
 
 - [공놀이의 무게·탄성·충돌음](docs/KIDS_BALL_PLAY.md)
+
+- [캐릭터 관절과 날개 변형 비교](docs/KIDS_WING_RIG.md)
