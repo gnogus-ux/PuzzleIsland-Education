@@ -241,3 +241,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [각도와 표정에 따른 캐릭터 일관성 검수](docs/KIDS_MODEL_CHECK.md)
 
 - [네발동물 구조와 보행](docs/KIDS_QUADRUPED.md)
+
+- [네발 캐릭터의 감정과 행동 연기](docs/KIDS_ANIMAL_ACTING.md)
