@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 37511,
-      "sha256": "6a5adead044e467dc7d362ef2f7575f55da5d7e74896d835369d71427701154f"
+      "bytes": 37595,
+      "sha256": "09a901e4a6aa16d45b57c816fa28a42752cc71936438178abcc67d3a794ec49a"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1794,6 +1794,11 @@
       "path": "docs/KIDS_FACE_ACTING_03.md",
       "bytes": 1787,
       "sha256": "665d40eeec9aedd651bddb19429908c6f12c8c151dacbc6d2bcc68a6c593c4ee"
+    },
+    {
+      "path": "docs/KIDS_FACE_ACTING_04.md",
+      "bytes": 1862,
+      "sha256": "0002be9da061e7a544149a1c28660cfd38192e78b0b43ed6189dcfa630cd5c87"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
