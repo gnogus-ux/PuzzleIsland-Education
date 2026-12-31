@@ -231,3 +231,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [전신 리깅과 두 마디 역운동학](docs/KIDS_TWO_BONE_IK.md)
 
 - [보행 전환과 물건 집기](docs/KIDS_WALK_BLEND.md)
+
+- [캐릭터 구조와 8방향 회전](docs/KIDS_TURNAROUND.md)
