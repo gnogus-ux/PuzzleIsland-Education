@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 35058,
-      "sha256": "a43194583637c67448d06c3c343d5b040b23ef2837e368add06dd1299017cbd9"
+      "bytes": 35131,
+      "sha256": "b4e83510a9fdb7b7477d7262ed060d58f2e6fe7e21da5e574a8f29d244c5bdaa"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1627,8 +1627,13 @@
     },
     {
       "path": "docs/KIDS_SHOULDER_SHAPE.md",
-      "bytes": 3569,
-      "sha256": "268cb8d668ee5c571702abfbadd73c242e386a1093b5f8e79071cdc8c5cec976"
+      "bytes": 3627,
+      "sha256": "970679950cbf0cbf511fd3bcab913f9767362bd19961104db47087368aca1acc"
+    },
+    {
+      "path": "docs/KIDS_CHARACTER_DESIGN.md",
+      "bytes": 7253,
+      "sha256": "7af7d5b88904d5174d4557b989690f7c8990b5131ee53f847ac31d0c6bfb138a"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",

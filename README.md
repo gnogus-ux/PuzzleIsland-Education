@@ -235,3 +235,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [캐릭터 구조와 8방향 회전](docs/KIDS_TURNAROUND.md)
 
 - [캐릭터 어깨와 실루엣](docs/KIDS_SHOULDER_SHAPE.md)
+
+- [캐릭터 디자인과 후보 선정](docs/KIDS_CHARACTER_DESIGN.md)
