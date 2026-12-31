@@ -249,3 +249,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [2.5D 캐릭터 리깅부터 모바일 검수까지](docs/KIDS_RIG_TO_MOBILE.md)
 
 - [손그림 동물 연기와 타이밍](docs/KIDS_HAND_DRAWN_ACTING.md)
+
+- [옆으로 튀는 공의 타이밍](docs/KIDS_BALL_ARCS.md)
