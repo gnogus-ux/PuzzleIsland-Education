@@ -273,3 +273,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [제10원칙 · 과장](docs/KIDS_EXAGGERATION.md)
 
 - [제11원칙 · 입체적인 작화](docs/KIDS_SOLID_DRAWING.md)
+
+- [제12원칙 · 캐릭터의 매력](docs/KIDS_APPEAL.md)
