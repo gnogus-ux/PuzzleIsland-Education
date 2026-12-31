@@ -31,3 +31,5 @@ three.js r180 원문의 [격자 인덱스와 UV](https://github.com/mrdoob/three
 [Bimi Boo 90–96](https://www.youtube.com/watch?v=2VzBgrZzdSU&t=90s) | 배경이 어두워지고 풍선 바구니 등장 | 보상과 얼굴의 앞뒤 순서 지정 | -26 / -25 / -26 / -21 / -22 / -19
 [Duolingo ABC 125–131](https://www.youtube.com/watch?v=X4oMcWgaHDc&t=125s) | 책이 흩어지며 화면 밝기가 변함 | 밝기와 깊이 효과를 따로 비교 | -35 / -31 / -28 / -21 / -19 / -18
 [Khan Academy Kids 50–56](https://www.youtube.com/watch?v=e70gilryUik&t=50s) | 꽃이 화분 가까이 이동 | 접촉 위치는 화면으로 재투영 | -22 / -25 / -36 / -32 / -23 / -23
+
+- [역운동학 실험](KIDS_TWO_BONE_IK.md)

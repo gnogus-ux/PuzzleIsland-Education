@@ -227,3 +227,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [캐릭터 관절과 날개 변형 비교](docs/KIDS_WING_RIG.md)
 
 - [텍스처 메시와 2.5D 원근](docs/KIDS_UV_TURN.md)
+
+- [전신 리깅과 두 마디 역운동학](docs/KIDS_TWO_BONE_IK.md)
