@@ -323,3 +323,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [강아지 02 · 앞다리와 뒷다리의 접힘](docs/KIDS_DOG_JOINTS_02.md)
 
 - [비글 03 · 척추와 무게중심 이동](docs/KIDS_DOG_SPINE_03.md)
+
+- [비글 04 · 네 발 걷기](docs/KIDS_DOG_WALK_04.md)

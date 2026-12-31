@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 38474,
-      "sha256": "6e102b6e4214af2cba3bfebdb308319bb4d5af7b537d2a6fc87313e9abec3310"
+      "bytes": 38533,
+      "sha256": "797c5c0f5b431c3df06cafb4f4d28c2882a59153537d7ef33b828fa8b1b28afd"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1849,6 +1849,11 @@
       "path": "docs/KIDS_DOG_SPINE_03.md",
       "bytes": 3216,
       "sha256": "77223fd60972eeca343e0ab2f2e28fccbb9671b377b8eaee7caef5515032844d"
+    },
+    {
+      "path": "docs/KIDS_DOG_WALK_04.md",
+      "bytes": 2558,
+      "sha256": "6e6ae16415601038bf12785316d813c48bdefc7362f52507ba40f7e5189816d8"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
