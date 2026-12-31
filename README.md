@@ -281,3 +281,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [인체 구조 02 · 골격과 관절 위치](docs/KIDS_BODY_JOINTS_02.md)
 
 - [인체 구조 03 · 목과 쇄골, 견갑골의 연결](docs/KIDS_BODY_SHOULDER_03.md)
+
+- [인체 구조 04 · 흉곽과 척추, 골반](docs/KIDS_BODY_TORSO_04.md)
