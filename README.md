@@ -253,3 +253,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [옆으로 튀는 공의 타이밍 · 04 자연스러운 탄성 기준](docs/KIDS_BALL_ARCS.md)
 
 - [제2원칙 · 예비 동작](docs/KIDS_ANTICIPATION.md)
+
+- [제3원칙 · 무대 연출](docs/KIDS_STAGING.md)
