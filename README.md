@@ -285,3 +285,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [인체 구조 04 · 흉곽과 척추, 골반](docs/KIDS_BODY_TORSO_04.md)
 
 - [인체 구조 05 · 팔꿈치와 아래팔, 손목](docs/KIDS_BODY_ARM_05.md)
+
+- [인체 구조 06 · 허벅지와 무릎, 발의 접지](docs/KIDS_BODY_LEG_06.md)
