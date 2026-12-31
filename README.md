@@ -315,3 +315,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [데포르메 표정 09 · 방향 전환과 이동](docs/KIDS_FACE_ACTING_09.md)
 
 - [데포르메 표정 10 · 바나나 한입 종합 연기](docs/KIDS_FACE_ACTING_10.md)
+
+- [강아지 움직임 12단계](docs/KIDS_DOG_MOTION_12.md)
