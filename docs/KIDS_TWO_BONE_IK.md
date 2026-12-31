@@ -33,3 +33,5 @@ PC Chrome 오프라인 SVG 시험. 공 중심 x=250~407, y=32~199 범위 정수 
 [Bimi Boo 90–96](https://www.youtube.com/watch?v=2VzBgrZzdSU&t=90s) | 배경이 어두워지고 풍선 바구니 등장 | 보상 중 중복 입력 방지 | -26 / -25 / -26 / -21 / -22 / -19
 [Duolingo ABC 125–131](https://www.youtube.com/watch?v=X4oMcWgaHDc&t=125s) | 책이 흩어지며 화면 밝기가 변함 | 접촉음의 중복 재생 방지 | -35 / -31 / -28 / -21 / -19 / -18
 [Khan Academy Kids 50–56](https://www.youtube.com/watch?v=e70gilryUik&t=50s) | 꽃이 화분 가까이 이동 | 목표물 외곽을 기준으로 접촉 | -22 / -25 / -36 / -32 / -23 / -23
+
+- [보행 실험](KIDS_WALK_BLEND.md)
