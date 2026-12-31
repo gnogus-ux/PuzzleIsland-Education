@@ -297,3 +297,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [인체 구조 10 · 데포르메와 손 인사](docs/KIDS_BODY_DEFORM_10.md)
 
 - [데포르메 표정 01 · 같은 얼굴의 네 감정](docs/KIDS_FACE_ACTING_01.md)
+
+- [데포르메 표정 02 · 시선과 눈 깜빡임](docs/KIDS_FACE_ACTING_02.md)
