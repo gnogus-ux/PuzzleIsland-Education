@@ -27,3 +27,5 @@ Europe PMC 초록을 비교했다. 아동이 그림을 해석하는 방식은 �
 Godot 4.4 stable 소스의 [트랙 필터](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/scene/animation/animation_tree.cpp) set_filter_path, [상태 전환](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/scene/animation/animation_node_state_machine.cpp) travel과 set_xfade_time, [단발 동작](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/scene/animation/animation_blend_tree.cpp) set_fade_in_time과 set_fade_out_time 선언부를 확인했다. 기존 Canvas 엔진에서 눈·귀만 바꾸는 구간과 전신 동작을 구분하고, 입력이 들어오면 대기 연기와 예약된 소리를 함께 취소하는 설계에 참고한다. 코드 이식과 실행은 하지 않았다.
 
 검수는 같은 크기의 무음 화면에서 얼굴만, 실루엣만, 전체 순으로 비교한다. 아이에게 정답을 유도하지 않고 “이 친구 지금 뭐 해?”라고 묻는다. 관찰한 말과 다음 터치를 분리해 기록한다.
+
+- [네발 캐릭터의 무게감과 탄성](KIDS_SECONDARY_MOTION.md)

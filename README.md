@@ -243,3 +243,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [네발동물 구조와 보행](docs/KIDS_QUADRUPED.md)
 
 - [네발 캐릭터의 감정과 행동 연기](docs/KIDS_ANIMAL_ACTING.md)
+
+- [네발 캐릭터의 무게감과 탄성](docs/KIDS_SECONDARY_MOTION.md)
