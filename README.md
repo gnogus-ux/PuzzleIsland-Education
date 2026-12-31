@@ -237,3 +237,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [캐릭터 어깨와 실루엣](docs/KIDS_SHOULDER_SHAPE.md)
 
 - [캐릭터 디자인과 후보 선정](docs/KIDS_CHARACTER_DESIGN.md)
+
+- [각도와 표정에 따른 캐릭터 일관성 검수](docs/KIDS_MODEL_CHECK.md)

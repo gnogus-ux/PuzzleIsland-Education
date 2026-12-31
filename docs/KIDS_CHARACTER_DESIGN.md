@@ -46,3 +46,5 @@
 - [캐릭터 구상 과정](https://www.youtube.com/watch?v=pIIfwcqqYLQ&t=138s) 138·344·535초. 발표용 인물 그림 뒤로 원본과 선 스케치, 복장과 실루엣 변주가 나란히 나온다. 강좌 화면의 성인 비율을 유아 캐릭터에 그대로 적용하지 않는다. 각 세 시점의 화면을 확인했으며 강좌 버전과 전체 음성은 미확인이다.
 - Krita 5.3.0 설명서의 [참고 그림 관리](https://docs.krita.org/en/reference_manual/tools/reference_images_tool.html)와 [축소 보기](https://docs.krita.org/en/reference_manual/dockers/overview.html)를 검토했다. [좌우 반전 보기](https://github.com/KDE/krita/blob/f898a8ffc7fef3a6c7b55240934b11b31997f172/libs/ui/kis_mirror_manager.cpp)와 [채도 제거](https://github.com/KDE/krita/blob/f898a8ffc7fef3a6c7b55240934b11b31997f172/plugins/filters/colorsfilters/kis_desaturate_filter.cpp)는 GPL-2.0-or-later, [개요 패널](https://github.com/KDE/krita/blob/f898a8ffc7fef3a6c7b55240934b11b31997f172/plugins/dockers/overview/overviewdocker_page.cpp)은 LGPL-2.0-or-later로 표기된 소스다. 고정 커밋과 문서 버전은 구분했다. 소스 열람만 했으며 Krita를 설치하거나 코드를 가져오지 않았다.
 - 검수 예시로 PC Chrome에서 기존 교육 게임의 두 정지 자세를 같은 크기로 렌더링했다. 표지판과 그림자를 가린 검은 외곽의 캡처가 같았다. 두 상황이 같은 몸 자세를 공유한다는 제한된 관찰이다. 인물의 매력이나 아동의 이해 여부를 판정하지 않았다. 새 캐릭터 제작과 아동 평가, 음향 혼합 실험은 실시하지 않았다.
+
+- [설정화와 감정 시트 검수](KIDS_MODEL_CHECK.md)
