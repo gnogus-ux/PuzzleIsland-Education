@@ -247,3 +247,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [네발 캐릭터의 무게감과 탄성](docs/KIDS_SECONDARY_MOTION.md)
 
 - [2.5D 캐릭터 리깅부터 모바일 검수까지](docs/KIDS_RIG_TO_MOBILE.md)
+
+- [손그림 동물 연기와 타이밍](docs/KIDS_HAND_DRAWN_ACTING.md)
