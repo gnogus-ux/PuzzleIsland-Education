@@ -24,3 +24,5 @@ Python과 Pillow 12.3.0으로 만든 무음 GIF를 40ms 단위 113칸으로 다�
 - [Animation Mentor](https://www.animationmentor.com/blog/tutorial-animating-bouncing-ball-with-personality/)
 - [OpenToonz 노출표](https://github.com/opentoonz/opentoonz/blob/376c65e9994f3dcc5792e60306c773d391ffe76a/toonz/sources/toonzlib/txsheet.cpp)
 - [압축과 늘이기 강좌](https://www.youtube.com/watch?v=haa7n3UGyDc)
+
+- [제2원칙 · 예비 동작 연구](KIDS_ANTICIPATION.md)
