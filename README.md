@@ -257,3 +257,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [제3원칙 · 무대 연출](docs/KIDS_STAGING.md)
 
 - [걸음의 접지와 체중 이동](docs/KIDS_WALK_CONTACT.md)
+
+- [제4원칙 · 작화 순서](docs/KIDS_POSE_ORDER.md)
