@@ -233,3 +233,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [보행 전환과 물건 집기](docs/KIDS_WALK_BLEND.md)
 
 - [캐릭터 구조와 8방향 회전](docs/KIDS_TURNAROUND.md)
+
+- [캐릭터 어깨와 실루엣](docs/KIDS_SHOULDER_SHAPE.md)
