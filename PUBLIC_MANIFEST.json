@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 36119,
-      "sha256": "fc2f7e73b1698e35afeb8245c68a13e0dad5a586c3453e777d1468c856b9e292"
+      "bytes": 36183,
+      "sha256": "43faf0ef42d46833eba5b642a0d35e901a03e112d4363ef7907c2c61059f2d65"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1704,6 +1704,11 @@
       "path": "docs/KIDS_ARM_ARCS.md",
       "bytes": 1855,
       "sha256": "4fc925f19cb442cc1816e9fb64ffa9060180f646c962f317cb4c9e444c68e195"
+    },
+    {
+      "path": "docs/KIDS_SECONDARY_ACTION.md",
+      "bytes": 1794,
+      "sha256": "e635e10c107d1725bc5fc2a9c7d26aea7465c78481f46dcb8a0464ba4864f48f"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
