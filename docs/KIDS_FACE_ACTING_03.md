@@ -1,0 +1,5 @@
+# 데포르메 표정 03 · 한영 립싱크
+- [Bloop Animation 강의](https://www.youtube.com/watch?v=lanbndDl1lg&t=41s) 에고 브라우저 13·41·69·97·124·152·180·208·236·263·291·319·347·374·402·430·458·485초 검토. 41~69초 입 형태 변화, 97~152초 레이어, 180~374초 분리된 입과 타임라인, 430~458초 얼굴 합성을 관찰했다. 강좌는 음소거로 원음·음악 미청취.
+- [Adobe 입 모양 제어](https://helpx.adobe.com/adobe-character-animator/desktop/behaviors/learn-more-about-behaviors/body-directly-controlled.html)와 [MediaPipe 970ce830](https://github.com/google-ai-edge/mediapipe/blob/970ce83054012091b4844729142d1be3a55a5614/mediapipe/tasks/python/vision/face_landmarker.py)의 턱 열기 25, 입 닫기 27, 입술 모으기 32·38을 대조했다. [Cambridge banana](https://dictionary.cambridge.org/us/pronunciation/english/banana)의 발음 표기와 자체 시험 음성을 구분한다. 영어 예시의 긴 끝소리를 표준 발음으로 일반화하지 않는다.
+- 한국어 바나나와 영어 banana의 기존 내부 합성 샘플을 직접 듣고 20ms 구간 에너지와 주파수 대역 변화를 비교했다. 양입술 닫기, 모음 열기, ㄴ과 n에서 혀끝 올리기를 수동 키로 연결하고 턱과 볼을 함께 움직였다. 음절 전환은 원본 기준 한글 약 225·370ms, 영어 225·505ms로 추정했다. 화면 철자는 발음 기호가 아니다.
+- Pillow와 FFmpeg 9.1로 900×560, 50fps 200프레임 영상과 AAC 각 4초, 무음 GIF 100프레임 4초를 확인했다. 28·32·126·145번 그림 대조 및 완성 영상 추출음 재청취. 강제 정렬·원어민 검수·기기 실험은 하지 않았다. 음성은 내부 연습 전용으로 상업 배포하지 않는다.
