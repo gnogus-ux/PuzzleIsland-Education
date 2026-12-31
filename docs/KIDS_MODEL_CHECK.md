@@ -37,3 +37,5 @@ Krita 5.3.0 설명서와 KDE/krita 커밋 f898a8f의 다음 세 기능을 대조
 - [어니언 스킨](https://docs.krita.org/en/reference_manual/dockers/onion_skin.html)과 [구현](https://github.com/KDE/krita/blob/f898a8ffc7fef3a6c7b55240934b11b31997f172/libs/image/kis_onion_skin_compositor.cpp)에서 이전·다음 프레임의 불투명도 처리를 확인했다. 임의의 정지 이미지 두 장이 자동으로 정렬되는 기능으로 해석하지 않는다.
 
 가이드와 어니언 스킨은 GPL-2.0-or-later, 참고 그림 구현은 LGPL-2.0-or-later로 표시됐다. 코드와 강좌 그림은 복제하지 않았다. 실제 검토는 기존 정지 원화의 시각 대조까지이며 아동 선호, 작화 수정, 재생 및 청취 실험은 하지 않았다.
+
+- [네발동물 구조와 보행](KIDS_QUADRUPED.md)
