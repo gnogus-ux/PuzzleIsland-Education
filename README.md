@@ -337,3 +337,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [비글 06 · 점프와 착지](docs/KIDS_DOG_JUMP_06.md)
 
 - [비글 06 심화 · 도약과 착지의 속도 연결](docs/KIDS_DOG_LANDING_06.md)
+
+- [비글 06 · 점프 전과 착지 후 자세](docs/KIDS_DOG_POSTURE_06.md)
