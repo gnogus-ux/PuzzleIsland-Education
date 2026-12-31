@@ -271,3 +271,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [제9원칙 · 타이밍](docs/KIDS_TIMING.md)
 
 - [제10원칙 · 과장](docs/KIDS_EXAGGERATION.md)
+
+- [제11원칙 · 입체적인 작화](docs/KIDS_SOLID_DRAWING.md)
