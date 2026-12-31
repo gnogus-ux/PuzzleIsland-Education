@@ -261,3 +261,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [제4원칙 · 작화 순서](docs/KIDS_POSE_ORDER.md)
 
 - [제5원칙 · 후속 동작과 겹치는 동작](docs/KIDS_FOLLOW_THROUGH.md)
+
+- [제6원칙 · 가속과 감속](docs/KIDS_EASING.md)
