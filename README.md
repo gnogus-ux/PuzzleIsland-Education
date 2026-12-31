@@ -303,3 +303,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [데포르메 표정 03 · 한영 립싱크](docs/KIDS_FACE_ACTING_03.md)
 
 - [데포르메 표정 04 · 소품과 전신 연기](docs/KIDS_FACE_ACTING_04.md)
+
+- [데포르메 표정 05 · 호흡과 손목 후속 동작](docs/KIDS_FACE_ACTING_05.md)
