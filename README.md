@@ -307,3 +307,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [데포르메 표정 05 · 호흡과 손목 후속 동작](docs/KIDS_FACE_ACTING_05.md)
 
 - [데포르메 표정 06 · 바나나를 놓치고 두 손으로 잡기](docs/KIDS_FACE_ACTING_06.md)
+
+- [데포르메 표정 07 · 앞머리와 옷깃, 소품의 후속 동작](docs/KIDS_FACE_ACTING_07.md)
