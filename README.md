@@ -327,3 +327,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [비글 04 · 네 발 걷기](docs/KIDS_DOG_WALK_04.md)
 
 - [비글 04 보완 · 뒷발목이 펴지는 시점](docs/KIDS_DOG_HOCK_04.md)
+
+- [비글 04 보완 · 뒷발의 발끝 이탈](docs/KIDS_DOG_TOE_04.md)
