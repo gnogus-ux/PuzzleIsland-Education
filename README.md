@@ -269,3 +269,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [제8원칙 · 보조 동작](docs/KIDS_SECONDARY_ACTION.md)
 
 - [제9원칙 · 타이밍](docs/KIDS_TIMING.md)
+
+- [제10원칙 · 과장](docs/KIDS_EXAGGERATION.md)
