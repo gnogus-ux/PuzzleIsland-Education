@@ -293,3 +293,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [인체 구조 08 · 팔꿈치 근육과 피부 변형](docs/KIDS_BODY_MUSCLE_08.md)
 
 - [인체 구조 09 · 원근법과 팔의 단축 표현](docs/KIDS_BODY_PERSPECTIVE_09.md)
+
+- [인체 구조 10 · 데포르메와 손 인사](docs/KIDS_BODY_DEFORM_10.md)
