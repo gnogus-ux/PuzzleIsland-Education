@@ -214,6 +214,7 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 
 - [유아 게임 UI 검수 · 앱 8편과 강좌 4편](docs/UI_BUTTON_STATE_FEEDBACK.md#유아-게임-ui-검수)
 
+- [강아지 울음 단서와 이름 사이의 간격](docs/skills/kids-game-language-voice/references/game-audio.md#2027-01-01--강아지-울음-단서와-이름-사이의-간격)
 - [유아 게임 사운드와 음악 검수 · 8개 앱과 강좌 6편](docs/skills/kids-game-language-voice/references/game-audio.md)
 
 - [유아 게임 정답 이펙트와 소리 검수](docs/KIDS_GAME_VFX.md)
