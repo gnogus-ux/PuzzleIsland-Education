@@ -217,6 +217,7 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [강아지 울음 단서와 이름 사이의 간격](docs/skills/kids-game-language-voice/references/game-audio.md#2027-01-01--강아지-울음-단서와-이름-사이의-간격)
 - [유아 게임 사운드와 음악 검수 · 8개 앱과 강좌 6편](docs/skills/kids-game-language-voice/references/game-audio.md)
 
+- [유아 게임의 재미를 점검하는 16가지 질문](docs/KIDS_PLAY_16.md)
 - [유아 게임 정답 이펙트와 소리 검수](docs/KIDS_GAME_VFX.md)
 
 - [유아 게임 캐릭터 감정 연기와 표정](docs/KIDS_CHARACTER_ACTING.md)
