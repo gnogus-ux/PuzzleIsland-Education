@@ -108,6 +108,7 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 | 만화풍 게임 소품 텍스처·굽기·Painter 나무/쇠·Roblox SurfaceAppearance | [4개 영상 학습 매뉴얼](docs/STYLIZED_GAME_TEXTURE.md) · [자막 학습 범위](reports/ExternalLearning/20261203_STYLIZED_GAME_TEXTURE_STUDY.json) |
 | 모듈러 맵 전체 흐름 | [제작과 검수 시작점](docs/MODULAR_MAP_WORKFLOW.md) |
 | 단위·원점·스냅·직선/코너 | [그리드와 키트](docs/MODULAR_MAP_GRID_KIT.md) |
+| 강변 노을·열차 | [재질부터 주행 연출까지](docs/RIVER_LIGHTING.md) |
 | 바다·파도·항적 | [여덟 효과와 검수](docs/STYLIZED_OCEAN.md) |
 | 지형·LOD·절벽·해안 | [지형 연결과 시험](docs/MODULAR_MAP_TERRAIN.md) |
 | 벽·문·지붕·중첩 Prefab | [건물 조립](docs/MODULAR_MAP_BUILDINGS.md) |
