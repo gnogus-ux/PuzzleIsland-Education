@@ -343,3 +343,5 @@ Claude도 공통규칙과 기존 매뉴얼을 직접 읽고 제작에 적용합�
 - [비글 06 · 점프 전과 착지 후 자세](docs/KIDS_DOG_POSTURE_06.md)
 
 - [비글 07 · 앉기와 엎드리기](docs/KIDS_DOG_SIT_07.md)
+
+- [유아 단체 율동과 멈춤](docs/KIDS_DANCE.md)
