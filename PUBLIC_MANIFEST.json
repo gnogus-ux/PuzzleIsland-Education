@@ -1,7 +1,7 @@
 {
   "export_date": "2026-11-01",
   "public_repository": "gnogus-ux/PuzzleIsland-Education",
-  "manuals": 75,
+  "manuals": 76,
   "diagrams": 16,
   "checked_local_links": 373,
   "source_training_snapshot_commit": "cb1fd64193dd3e6704840c1731ee0345a913f4b5",
@@ -177,8 +177,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 39530,
-      "sha256": "e0d8e334e09792e96e2da15a61a52e57d36c0849632a720567dc7283500126f5"
+      "bytes": 39616,
+      "sha256": "1bdc40bf71e07427a940cff3ab4ac133c2b66ab47f51be4fbd92afa0346ef760"
     },
     {
       "path": "docs/BODY_CHARACTER_WORKFLOW.md",
@@ -1899,6 +1899,11 @@
       "path": "docs/STYLIZED_OCEAN.md",
       "bytes": 1674,
       "sha256": "c4f7e7d6697859d90dda04d38e44864d98ef77827e4093ec49431007ce4d109c"
+    },
+    {
+      "path": "docs/MODULAR_COLLAPSE.md",
+      "bytes": 2843,
+      "sha256": "2b342459d48b7c10598a3df777a4524f7d42bf743521b7d9ed82a765c1876b4a"
     }
   ],
   "hand_training_added": "2026-10-31: 3 public courses, 393 unique sampled source times, 24 native UI enlargements, public automatic captions; no production app reproduction",
